@@ -80,11 +80,6 @@ export function getProduct(slug: string): Product | undefined {
     return allProducts().find((p) => p.slug === slug);
 }
 
-/** 某分类下的产品（含子分类的归集由调用方决定，这里只做直属匹配） */
-export function productsInCategory(categorySlug: string): Product[] {
-    return allProducts().filter((p) => p.categories.some((c) => c.slug === categorySlug));
-}
-
 /** 分类的下级；parent 在清单里可能是 slug 字符串也可能来自 API 的数字 id */
 export function childCategories(parentSlug: string): ProductCategory[] {
     return productCategories
@@ -133,8 +128,13 @@ function descendantCats(slug: string): ProductCategory[] {
     return childCategories(slug).flatMap((k) => [k, ...descendantCats(k.slug)]);
 }
 
-/** 该分类（含后代）下的实际产品列表 */
-function productsUnder(slug: string): Product[] {
+/**
+ * 该分类（含后代）下的实际产品列表。分类页与 Mega 菜单共用这一个口径：
+ * 之前两处算法不同（分类页只匹配直属），菜单上写着立式加工中心有 N 台、
+ * 点进去只剩 1 台。层级关系在 product-categories.json 的 parent/trail 里
+ * 只定义一次，产品只挂最精确的那一级，上级页面靠这里递归后代汇总。
+ */
+export function productsUnder(slug: string): Product[] {
     const slugs = new Set([slug, ...descendantCats(slug).map((c) => c.slug)]);
     return allProducts().filter((p) => p.categories.some((c) => slugs.has(c.slug)));
 }

@@ -6,6 +6,10 @@
  * vertical-machining-centers-3-linear-guideway），且三级都返回 200 并被 index。
  * 用 [...tree] 通配剩余路径，避免为每种深度各写一个路由而漏掉某一层。
  *
+ * 产品列表按「含后代」汇总（productsUnder），与 Mega 菜单计数同口径。
+ * 产品只挂最精确的那一级分类，上级页面靠递归拿得到它 —— 否则只挂三级的机型
+ * 会从 VMC 页和顶级页同时消失（就是这个 bug 把 13 台机器做成了页面上 1 台）。
+ *
  * 空分类（源站有 4 个产品数为 0 的分类，Store API 不返回它们）也要出页面 ——
  * 它们已被 Google 收录，不建就是 404。
  */
@@ -14,7 +18,7 @@ import ProductCard from "@components/ui/ProductCard.astro";
 import {
     productCategories,
     childCategories,
-    productsInCategory,
+    productsUnder,
     categoryAncestors,
     type ProductCategory,
 } from "@lib/catalog.ts";
@@ -30,7 +34,8 @@ export async function getStaticPaths() {
 }
 
 const cat = Astro.props.cat as ProductCategory;
-const mine = productsInCategory(cat.slug);
+// 含后代：本级直接挂的产品 + 各子分类下递归上来的产品
+const mine = productsUnder(cat.slug);
 // 父分类页要能往下走，否则空分类页就成了死胡同
 const kids = childCategories(cat.slug);
 const ancestors = categoryAncestors(cat);
