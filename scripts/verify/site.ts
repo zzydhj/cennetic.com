@@ -151,6 +151,17 @@ async function main(): Promise<void> {
     }
 
     // ── sitemap ─────────────────────────────────────────────────
+    /*
+     * Search Console 是用「文件验证」接入的，所有权凭据就是仓库里那一个文件本身。
+     * 它被误删时：构建不报错、页面不坏、线上看不出任何异常，直到 Google 下次复查
+     * 直接判定站点失去所有权 —— 收录状态与 sitemap 提交记录一起没。这类事故只能
+     * 在发布闸里钉住，不能靠「记得别删它」。
+     */
+    const GSC_FILE = 'googlea0b100c3033918d9.html';
+    if (!existsSync(join(DIST, GSC_FILE))) {
+        fail.push(`缺 GSC 验证文件 ${GSC_FILE}：Search Console 所有权会失效，收录与 sitemap 提交一起没`);
+    }
+
     const indexPath = join(DIST, 'sitemap-index.xml');
     if (!existsSync(indexPath)) {
         console.error('✗ 缺 dist/sitemap-index.xml（@astrojs/sitemap 没产出？）');
