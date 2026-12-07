@@ -32,6 +32,19 @@ const ORIGIN = new URL(SITE_ORIGIN);
 const SKIP_PREFIX = ['/admin/'];
 const UTILITY = new Set(['/404.html']);
 
+/*
+ * 搜索引擎站长验证文件（Google / Bing / Yandex 的「文件验证」方式）。
+ * 它们虽然以 .html 结尾，内容却只有一行纯文本 —— Google 甚至要求正文逐字是
+ * 「google-site-verification: <文件名>」，既没有 <title>、H1，也没有 og:image。
+ * 按内容页的标准要求它们，验证当天整站发布闸会集体失败。
+ *
+ * 所以在收集阶段就排除，而不是塞进 UTILITY：UTILITY 页仍然要过 og:image 与
+ * 未插值模板检查（那两项对工具页同样适用），验证文件则连那些字段都不该有。
+ *
+ * 反过来说，这类文件必须公开可取：robots.txt 不得 Disallow 它，否则验证不通过。
+ */
+const VERIFICATION_FILES = /^\/(google[a-z0-9]{8,}\.html|[Bb]ingSiteAuth[0-9]*\.xml|yandex_[a-z0-9]+\.txt)$/;
+
 const fail: string[] = [];
 const warn: string[] = [];
 
@@ -166,7 +179,7 @@ async function main(): Promise<void> {
     // ── 逐页检查 ────────────────────────────────────────────────
     const found: string[] = [];
     await collectHtml(DIST, found);
-    const pages = found.filter((p) => !SKIP_PREFIX.some((s) => p.startsWith(s)));
+    const pages = found.filter((p) => !SKIP_PREFIX.some((s) => p.startsWith(s)) && !VERIFICATION_FILES.test(p));
     const indexable = new Set<string>();
 
     for (const p of pages) {
