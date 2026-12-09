@@ -42,10 +42,18 @@ const wa = waLink({
         </p>
 
         <ul class="links">
-            <li><a href="/">Home</a></li>
-            <li><a href="/products/">All CNC machines</a></li>
-            <li><a href="/blog/">Technical guides</a></li>
-            <li><a href="/contact-us/">Contact us</a></li>
+            <li>
+                <a href="/">Home</a>
+            </li>
+            <li>
+                <a href="/products/">All CNC machines</a>
+            </li>
+            <li>
+                <a href="/blog/">Technical guides</a>
+            </li>
+            <li>
+                <a href="/contact-us/">Contact us</a>
+            </li>
         </ul>
 
         <p class="actions">
@@ -53,25 +61,25 @@ const wa = waLink({
                 class="btn btn-wa"
                 href={wa}
                 rel="noopener noreferrer"
-                target="_blank">Ask us on WhatsApp</a
+                target="_blank"
             >
-            <a class="btn btn-ghost" href={`mailto:${siteConfig.email}`}
-                >Email {siteConfig.email}</a
-            >
+                Ask us on WhatsApp
+            </a>
+            <a class="btn btn-ghost" href={`mailto:${siteConfig.email}`}>
+                Email {siteConfig.email}
+            </a>
         </p>
 
-        {
-            latest.length > 0 && (
-                <section class="guess" aria-labelledby="guess-h">
-                    <h2 id="guess-h">Recent guides</h2>
-                    <div class="grid">
-                        {latest.map((a) => (
-                            <ArticleCard article={a} />
-                        ))}
-                    </div>
-                </section>
-            )
-        }
+        {latest.length > 0 && (
+            <section class="guess" aria-labelledby="guess-h">
+                <h2 id="guess-h">Recent guides</h2>
+                <div class="grid">
+                    {latest.map((a) => (
+                        <ArticleCard article={a} />
+                    ))}
+                </div>
+            </section>
+        )}
     </div>
 </BaseLayout>
 
