@@ -6,6 +6,7 @@
  * Pager 只按当前页数生成链接，不会指向不存在的页。
  */
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { htmlToText } from './html-text.ts';
 
 export const PER_PAGE = 12;
 
@@ -91,12 +92,16 @@ export function paginate<T>(items: T[], n: number, basePath: string): { items: T
     };
 }
 
-/** 从正文 HTML 里抽出目录项，避免在模板里做正则 */
+/**
+ * 从正文 HTML 里抽出目录项，避免在模板里做正则。
+ * 用 htmlToText 而不是自己抠标签：只抠标签不解实体，标题里的 &amp; 会被模板
+ * 再转义一次，页面上就成了“&amp;”（详见 html-text.ts 顶部）。
+ */
 export function headingsFromHtml(html: string): Array<{ id: string; text: string; level: 2 | 3 }> {
     const out: Array<{ id: string; text: string; level: 2 | 3 }> = [];
     const re = /<h([23])[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/h\1>/gi;
     for (const m of html.matchAll(re)) {
-        const text = m[3]!.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+        const text = htmlToText(m[3]);
         if (!text) continue;
         out.push({ id: m[2]!, text, level: Number(m[1]) as 2 | 3 });
     }

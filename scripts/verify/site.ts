@@ -9,6 +9,8 @@
  * 检查项（fail 即退出码 1，Action 会拒绝发布）：
  *   1. 每个内容页：title 非空、恰好一个 H1、canonical 存在且等于本站该路径
  *   1b. 属性值里残留的 {expr}（Astro 不插值，得到字面量，构建不报错）
+ *   1c. <main> 里必须有 .shell 宽度容器（漏了正文就贴视口左边缘，与页眉页脚对不齐）
+ *   1d. 不得出现二次转义（&amp;amp; 这类，页面上会直接显示成「&amp;」）
  *   2. noindex 页不得混进 sitemap；可索引页必须在 sitemap 里（少一条就是少收录）
  *   3. sitemap 里每条 URL 的域名必须是 SITE_ORIGIN，且产物里真有这个文件
  *   4. _redirects 语法：来源不得带 scheme（跨域名 301 在 Pages 层根本无效，必须去 Zone 配）
@@ -214,6 +216,38 @@ async function main(): Promise<void> {
         }
 
         await checkShareImage(p, html);
+
+        /*
+          左右基线。全站约定是 main 全出血、宽度只在 .shell 这一层加一次（见 global.css）。
+          内容页都经 PageLayout / ArticleLayout / ArchiveLayout 自动带上，而直接套 BaseLayout
+          的页（404，以及以后新增的独立页）需要自己加；漏掉后正文贴到视口左边缘。
+          这种错不破坏构建、不报错、只靠肉眼发现，2026-12-09 就是用户看截图报回来的。
+
+          排在 UTILITY 跳过之前：真踩坑的那页恰好就是 404。
+        */
+        const mainStart = html.indexOf('<main');
+        if (mainStart < 0) {
+            fail.push(`页面没有 <main> 主体区：${p}`);
+        } else {
+            const mainEnd = html.indexOf('</main>', mainStart);
+            const main = html.slice(mainStart, mainEnd < 0 ? html.length : mainEnd);
+            if (!/class="[^"]*\bshell\b/.test(main)) {
+                fail.push(`正文缺 .shell 宽度容器，内容会贴视口左边缘：${p}`);
+            }
+        }
+
+        /*
+          二次转义。纯文本字段（标题 / 分类名 / 摘要）本该是字面文本，转义由渲染层做一
+          次；只要数据里存了 &amp;，或 HTML 抠成纯文本时漏解实体，产出就写成 &amp;amp;，
+          页面上直接显示成「&amp;」。2026-12 实测 60 个页面的目录项中招。
+
+          只认几个典型双逃签名，不误伤正文里合法的 &amp;；真要展示「&amp;」这几个
+          字符本身（教程类文章），得在这里加白名单。
+        */
+        const dbl = html.match(/&amp;(?:amp|lt|gt|quot|apos|nbsp|hellip|#\d+);/gi) ?? [];
+        if (dbl.length > 0) {
+            fail.push(`疑似二次转义，页面会显示成字面实体：${p} → ${[...new Set(dbl)].slice(0, 3).join(' | ')}`);
+        }
 
         if (UTILITY.has(p)) continue;
 

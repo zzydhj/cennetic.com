@@ -25,6 +25,7 @@ import {
     productCategories,
 } from "@lib/catalog.ts";
 import { waLink } from "@lib/whatsapp.ts";
+import { htmlToText } from "@lib/html-text.ts";
 import { renderYoutubeEmbeds } from "@lib/youtube-facade.ts";
 import type { GetStaticPaths } from "astro";
 
@@ -79,11 +80,9 @@ const others = allProducts()
     })
     .slice(0, 3);
 
-const description = `${product.name} by Cennetic — ${product.summary
-    .replace(/<[^>]+>/g, " ")
-    .replace(/\s+/g, " ")
-    .trim()
-    .slice(0, 150)}`;
+/* summary 是迁移 HTML，走统一的 htmlToText（抠标签 + 解实体 + 压空白）：
+   自己只抠标签会把正文里的 &amp; 留给模板再转义一次，meta 描述里就成了 &amp;amp; */
+const description = `${product.name} by Cennetic — ${htmlToText(product.summary).slice(0, 150)}`;
 ---
 
 {/* 标题不再手动拼 "| CENNETIC CNC"：BaseLayout → formatTitle() 已经统一加了

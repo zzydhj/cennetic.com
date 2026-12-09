@@ -23,6 +23,7 @@ import {
     type ProductCategory,
 } from "@lib/catalog.ts";
 import { siteConfig } from "@lib/catalog.ts";
+import { htmlToText } from "@lib/html-text.ts";
 
 export const prerender = true;
 
@@ -47,10 +48,9 @@ const crumbs = [
     { name: cat.name, path: cat.canonical },
 ];
 
-const blurb = cat.description
-    .replace(/<[^>]+>/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
+// 分类 description 是迁移 HTML，抠成纯文本走共享的 htmlToText（连实体一起解），
+// 只抠标签会把 &amp; 留给模板再转义一次。
+const blurb = htmlToText(cat.description);
 
 // 分类图可能指向源站已删除的文件，读不到就不输出。
 // 图已统一存到图片存储，旧数据里可能还是站内相对路径，所以两种都要能接。

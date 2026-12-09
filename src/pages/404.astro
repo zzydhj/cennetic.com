@@ -27,7 +27,12 @@ const wa = waLink({
     robots="noindex, follow"
     pageType="page"
 >
-    <div class="nf">
+    {/*
+      .shell 不能省。全站约定是 main 全出血、宽度只在 .shell 这一层加一次（见 global.css），
+      其余页面都经由 PageLayout / ArticleLayout / ArchiveLayout 拿到它，而这页是直接套
+      BaseLayout 的，漏掉就会贴到视口左边缘 —— 左右基线与页眉页脚对不上。
+    */}
+    <div class="shell nf">
         <p class="code">404</p>
         <h1>We couldn't find that page</h1>
         <p class="lede">
