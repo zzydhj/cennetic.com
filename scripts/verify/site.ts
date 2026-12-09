@@ -115,9 +115,15 @@ async function checkShareImage(p: string, html: string): Promise<void> {
             fail.push(`${name} 指向第三方域名，分享图会被抓走：${p} → ${raw}`);
             continue;
         }
-        /* 资产域也不能乱指：路径必须守住 images/ 约定，否则多半是拼接写错了 */
-        if (isMedia && !u.pathname.startsWith('/images/')) {
-            fail.push(`${name} 在资产域下的路径不符合 images/ 约定：${p} → ${raw}`);
+        /*
+          资产域也不能乱指：路径必须落在桶里真实存在的两个命名空间之一，否则多半是拼接写错了。
+           - /images/  迁移与人工语义命名（images/YYYY/MM/… 与 images/products/<slug>/…）
+           - /uploads/ 后台媒体库上传（uploads/YYYY/MM/<内容slug>-<时间戳>.webp|jpg），
+                       运营新传的产品图就都在这里 —— 上一版只认 images/，
+                       于是「后台传完图再点发布」必卡回归闸（2026-12-09 真实遇到）。
+        */
+        if (isMedia && !/^\/(images|uploads)\//.test(u.pathname)) {
+            fail.push(`${name} 在资产域下的路径不在 images/ 或 uploads/ 里，多半是地址拼接错了：${p} → ${raw}`);
             continue;
         }
         if (u.pathname.endsWith('/')) {

@@ -52,6 +52,12 @@ export async function precheckPublish(): Promise<string[]> {
             if (!txt(r.heading)) out.push('页面 H1 是空的。');
             const d = txt(r.description);
             if (d.length < 30 || d.length > 255) out.push(`摘要需要 30–255 字（当前 ${d.length} 字）。`);
+            /*
+              发布日期不能空：库里 date 是 not null default ''，界面留空也能存下来，
+              但 frontmatter 里的空 date 会被内容契约判成 Invalid date → 构建崩 → 全站发布停摆。
+              最后修改反过来：留空是允许的，快照会自动按「修改日期 → 发布日期」回退。
+            */
+            if (!txt(r.date)) out.push('发布日期是空的，请写成 2026-10-30 这种形式（留空会让整站发布失败）。');
             for (const [k, name] of [['date', '发布日期'], ['lastmod', '最后修改'], ['modified', '修改日期']] as const) {
                 const v = txt(r[k]);
                 if (v && !DATE_RE.test(v)) out.push(`${name}「${v}」不是标准日期，请写成 2026-10-30 这种形式。`);

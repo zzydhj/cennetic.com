@@ -17,6 +17,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { toFrontmatter } from '../migrate/lib/frontmatter.ts';
+import { articleSchema } from '../../src/lib/content-schema.ts';
 import { ROOT, loadEnvFile, requireEnv } from './lib/env.ts';
 import { createRestClient } from './lib/rest.ts';
 
@@ -150,6 +151,54 @@ function assertDateText(table: string, col: string, v: unknown): void {
 }
 
 /*
+ * 文章 frontmatter 的字段形状，产出前直接拿前台的内容契约（articleSchema）自检。
+ *
+ * 为什么必须自检：快照把「库里留空」还原成「文件里没这一行」（与迁移脚本逐字对齐的
+ * 保真约定），而 articleSchema 里 lastmod 是必填 —— 于是后台「最后修改」留空的一篇新文章，
+ * frontmatter 会整个缺键，构建期 z.coerce.date() 把 undefined 判成 Invalid date 直接崩。
+ * 崩在 build 里 = 发布 Action 的回归闸红 = 快照永远进不了 main = 后台显示「已发布」而
+ * 前台 404，运营能看到的只有一句「发布已触发」（2026-12-09 真实事故，连续 10 次发布全废）。
+ * 自检放在这里，错误就变成「哪一行、哪个字段、为什么」，而且不再依赖数据必须填得完美。
+ */
+function articleFm(a: ArticleRow): Json {
+    const fm: Json = {
+        title: a.title,
+        heading: a.heading,
+        description: a.description,
+        slug: a.slug,
+        canonical: opt(a.canonical) ?? `/${a.slug}/`,
+        date: a.date,
+        /* 留空时回退：没记录过修改时间，那最后修改就等于发布日期（事实，不是编造） */
+        lastmod: opt(a.lastmod) ?? opt(a.modified) ?? opt(a.date),
+        modified: opt(a.modified),
+        categories: a.categories ?? [],
+        author: opt(a.author),
+        hero: opt(a.hero),
+        heroAlt: opt(a.hero_alt),
+        heroWidth: num(a.hero_width),
+        heroHeight: num(a.hero_height),
+        /*
+          这三列库里是 not null default，但绕过界面写库（表格编辑器/导入/脚本）
+          仍可能给成 NULL：null 传下去 zod 的 .default() 不会生效（default 只补 undefined），
+          所以统一走 opt/num —— 让「没有值」真的等于「用契约默认值」。
+        */
+        robots: opt(a.robots),
+        wordCount: num(a.word_count),
+        readingMinutes: num(a.reading_minutes),
+        faq: faqOf(a.faq),
+        sourceId: num(a.source_id),
+    };
+    const checked = articleSchema.safeParse(fm);
+    if (!checked.success) {
+        const bad = (checked.error.issues ?? [])
+            .map((i) => `${i.path.join('.') || '?'}：${i.message}`)
+            .join('；');
+        throw new Error(`articles「${a.slug}」产出的字段过不了内容契约（前台构建会因此崩，发布已中止）：${bad}`);
+    }
+    return fm;
+}
+
+/*
  * 这里不再读 pages 表，也不再有「代码自有页」守卫：后台的「页面」类型已整体取消，
  * 快照不往 src/content/ 写任何页面文件，所以「库里一行与代码路由抢同一个 URL
  * → 同页双渲染、样式清单错拿」这类事故在结构上已不可能发生。
@@ -202,28 +251,7 @@ async function collect(): Promise<Map<string, string>> {
 
     for (const a of articles) {
         assertSlug('articles', a.slug);
-        const fm = toFrontmatter({
-            title: a.title,
-            heading: a.heading,
-            description: a.description,
-            slug: a.slug,
-            canonical: opt(a.canonical) ?? `/${a.slug}/`,
-            date: a.date,
-            lastmod: opt(a.lastmod),
-            modified: opt(a.modified),
-            categories: a.categories ?? [],
-            author: opt(a.author),
-            hero: opt(a.hero),
-            heroAlt: opt(a.hero_alt),
-            heroWidth: num(a.hero_width),
-            heroHeight: num(a.hero_height),
-            robots: a.robots,
-            wordCount: a.word_count,
-            readingMinutes: a.reading_minutes,
-            faq: faqOf(a.faq),
-            sourceId: num(a.source_id),
-        });
-        out.set(`src/content/articles/${a.slug}.md`, `${fm}\n${mdBody(a.body)}\n`);
+        out.set(`src/content/articles/${a.slug}.md`, `${toFrontmatter(articleFm(a))}\n${mdBody(a.body)}\n`);
     }
 
     for (const p of products) {
