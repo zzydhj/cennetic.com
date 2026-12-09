@@ -64,8 +64,10 @@ const hero = catImg
 
 <ArchiveLayout
     title={cat.title || `${cat.name} - ${siteConfig.name}`}
-    description={blurb ||
-        `${cat.name} — direct from the Cennetic factory. Get specifications and a quote on WhatsApp.`}
+    description={
+        blurb ||
+        `${cat.name} — direct from the Cennetic factory. Get specifications and a quote on WhatsApp.`
+    }
     heading={cat.name}
     path={cat.canonical}
     robots={cat.robots}
@@ -73,14 +75,30 @@ const hero = catImg
     pageType="category"
     ogImage={hero ?? siteConfig.ogDefaultImage}
 >
-    {
-        mine.length > 0 ? (
-            <div class="grid">
-                {mine.map((p) => (
-                    <ProductCard product={p} />
-                ))}
-            </div>
-        ) : kids.length > 0 ? (
+    {mine.length > 0 ? (
+        <div class="grid">
+            {mine.map((p) => (
+                <ProductCard product={p} />
+            ))}
+        </div>
+    ) : kids.length > 0 ? (
+        <ul class="subs">
+            {kids.map((k) => (
+                <li>
+                    <a href={k.canonical}>{k.name}</a>
+                </li>
+            ))}
+        </ul>
+    ) : (
+        <p class="none">
+            This category is being updated. Tell us what you need to machine and
+            we will recommend a model directly.
+        </p>
+    )}
+
+    {mine.length > 0 && kids.length > 0 && (
+        <section class="nested" aria-labelledby="nested-h">
+            <h2 id="nested-h">Subcategories</h2>
             <ul class="subs">
                 {kids.map((k) => (
                     <li>
@@ -88,28 +106,8 @@ const hero = catImg
                     </li>
                 ))}
             </ul>
-        ) : (
-            <p class="none">
-                This category is being updated. Tell us what you need to machine
-                and we will recommend a model directly.
-            </p>
-        )
-    }
-
-    {
-        mine.length > 0 && kids.length > 0 && (
-            <section class="nested" aria-labelledby="nested-h">
-                <h2 id="nested-h">Subcategories</h2>
-                <ul class="subs">
-                    {kids.map((k) => (
-                        <li>
-                            <a href={k.canonical}>{k.name}</a>
-                        </li>
-                    ))}
-                </ul>
-            </section>
-        )
-    }
+        </section>
+    )}
 </ArchiveLayout>
 
 <style>

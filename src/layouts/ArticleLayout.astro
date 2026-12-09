@@ -14,6 +14,7 @@ import ArticleCard from "@components/ui/ArticleCard.astro";
 import Toc from "@components/ui/Toc.astro";
 import AuthorBox from "@components/ui/AuthorBox.astro";
 import { entryPath, headingsFromHtml, type Article } from "@lib/content.ts";
+import { renderYoutubeEmbeds } from "@lib/youtube-facade.ts";
 import { siteConfig, getAuthor } from "@lib/catalog.ts";
 import { waLinkForArticle } from "@lib/whatsapp.ts";
 
@@ -29,7 +30,10 @@ interface Props {
 const { article, html, related, categoryName, categoryPath } = Astro.props;
 const d = article.data;
 
-const toc = headingsFromHtml(html);
+/* 正文里的视频占位标记换成门面播放器（样式与点击逻辑在 BaseLayout） */
+const body = renderYoutubeEmbeds(html);
+
+const toc = headingsFromHtml(body);
 const author = getAuthor(d.author);
 // 统一由 entryPath 兜底：后台新建的文章可能没填 canonical
 const selfPath = entryPath(d);
@@ -85,44 +89,38 @@ const updatedText =
             <time datetime={d.date.toISOString()}>{dateText}</time>
             <span aria-hidden="true">·</span>
             <span>{d.readingMinutes} min read</span>
-            {
-                updatedText && (
-                    <>
-                        <span aria-hidden="true">·</span>
-                        <span>Updated {updatedText}</span>
-                    </>
-                )
-            }
+            {updatedText && (
+                <>
+                    <span aria-hidden="true">·</span>
+                    <span>Updated {updatedText}</span>
+                </>
+            )}
         </p>
     </PageHero>
 
     <div class="shell">
         <div class:list={["post-wrap", toc.length >= 3 && "has-rail"]}>
-            {
-                toc.length >= 3 && (
-                    <aside class="rail" aria-label="Table of contents">
-                        <Toc items={toc} />
-                    </aside>
-                )
-            }
+            {toc.length >= 3 && (
+                <aside class="rail" aria-label="Table of contents">
+                    <Toc items={toc} />
+                </aside>
+            )}
 
             <article class="post">
-                {
-                    d.hero && (
-                        <figure class="hero">
-                            <img
-                                src={d.hero}
-                                alt={d.heroAlt ?? d.heading}
-                                width={d.heroWidth ?? 1200}
-                                height={d.heroHeight ?? 686}
-                                fetchpriority="high"
-                                decoding="async"
-                            />
-                        </figure>
-                    )
-                }
+                {d.hero && (
+                    <figure class="hero">
+                        <img
+                            src={d.hero}
+                            alt={d.heroAlt ?? d.heading}
+                            width={d.heroWidth ?? 1200}
+                            height={d.heroHeight ?? 686}
+                            fetchpriority="high"
+                            decoding="async"
+                        />
+                    </figure>
+                )}
 
-                <div class="post-body qf-article-body" set:html={html} />
+                <div class="post-body qf-article-body" set:html={body} />
 
                 <aside class="cta-strip">
                     <p class="cta-title">
@@ -137,32 +135,30 @@ const updatedText =
                         class="btn btn-wa"
                         href={wa}
                         rel="noopener noreferrer"
-                        target="_blank">Talk to us on WhatsApp</a
+                        target="_blank"
                     >
+                        Talk to us on WhatsApp
+                    </a>
                 </aside>
 
-                {
-                    author && (
-                        <AuthorBox
-                            author={author}
-                            readingMinutes={d.readingMinutes}
-                            wordCount={d.wordCount}
-                        />
-                    )
-                }
+                {author && (
+                    <AuthorBox
+                        author={author}
+                        readingMinutes={d.readingMinutes}
+                        wordCount={d.wordCount}
+                    />
+                )}
 
-                {
-                    related.length > 0 && (
-                        <section class="related" aria-labelledby="related-h">
-                            <h2 id="related-h">Related reading</h2>
-                            <div class="rel-grid">
-                                {related.map((r) => (
-                                    <ArticleCard article={r} />
-                                ))}
-                            </div>
-                        </section>
-                    )
-                }
+                {related.length > 0 && (
+                    <section class="related" aria-labelledby="related-h">
+                        <h2 id="related-h">Related reading</h2>
+                        <div class="rel-grid">
+                            {related.map((r) => (
+                                <ArticleCard article={r} />
+                            ))}
+                        </div>
+                    </section>
+                )}
             </article>
         </div>
     </div>

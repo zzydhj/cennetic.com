@@ -8,14 +8,23 @@
  *  - CSS 走单一带长期缓存的产物，不再像源站那样把 100KB 样式内联进每个 head
  *  - LCP 图片由具体页面通过 preloadLcp 显式声明，不靠运行时猜测
  */
-import '../styles/global.css';
-import Seo from '@components/seo/Seo.astro';
-import Header from '@components/layout/Header.astro';
-import Footer from '@components/layout/Footer.astro';
-import ContactDock from '@components/ui/ContactDock.astro';
-import { siteConfig } from '@lib/catalog.ts';
-import { MEDIA_ORIGIN } from '@lib/media-url.ts';
-import type { SeoInput } from '@lib/seo.ts';
+import "../styles/global.css";
+/*
+ * 正文 YouTube 门面的样式与点击逻辑。
+ *
+ * 为什么不跟组件走 <style scoped> + <script>：正文是 CMS 存的 HTML 字符串，经
+ * set:html 注入，子元素没有 Astro 的作用域属性，组件脚本也绑不到后插入的节点上。
+ * 文章页 / 页面 / 产品详情三处都会出现这种标记，所以这套样式与一份委托监听
+ * 放在全站骨架里，一次搞定，各布局不必重复引入。
+ */
+import "../styles/youtube-facade.css";
+import Seo from "@components/seo/Seo.astro";
+import Header from "@components/layout/Header.astro";
+import Footer from "@components/layout/Footer.astro";
+import ContactDock from "@components/ui/ContactDock.astro";
+import { siteConfig } from "@lib/catalog.ts";
+import { MEDIA_ORIGIN } from "@lib/media-url.ts";
+import type { SeoInput } from "@lib/seo.ts";
 
 export interface Props extends SeoInput {
     isHome?: boolean;
@@ -23,11 +32,7 @@ export interface Props extends SeoInput {
     preloadLcpImage?: string;
 }
 
-const {
-    isHome = false,
-    preloadLcpImage,
-    ...seo
-} = Astro.props;
+const { isHome = false, preloadLcpImage, ...seo } = Astro.props;
 ---
 
 <!doctype html>
@@ -42,8 +47,18 @@ const {
           浏览器默认探测路径，而且它们应该跟代码一起回滚。旧版是红底 Q 的 favicon.svg，
           已随品牌更换删除；现在整套都是新的藏青 CN 字标图标。
         */}
-        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/favicon-32x32.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/favicon-16x16.png"
+        />
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/site.webmanifest" />
@@ -70,7 +85,9 @@ const {
     </head>
 
     <body>
-        <a class="skip-link" href="#main">Skip to content</a>
+        <a class="skip-link" href="#main">
+            Skip to content
+        </a>
 
         <Header />
 
@@ -81,23 +98,100 @@ const {
         <Footer />
         <ContactDock />
 
+        {/*
+          YouTube 门面：默认只有封面图，点一下才换成真 iframe。
+          用事件委托而不是逐个 addEventListener —— 这些按钮是构建期从 HTML 字符串
+          里替换出来的，跟页面脚本的执行顺序无关，谁先谁后都不会漏绑。
+        */}
+        <script>
+            document.addEventListener("click", (e) => {
+                const btn = (e.target as Element | null)?.closest?.(
+                    "button.ytf[data-yt-id]",
+                );
+                if (!btn) return;
+                const id = btn.getAttribute("data-yt-id");
+                if (!id) return;
+
+                const frame = document.createElement("iframe");
+                /* autoplay=1 让用户的这一次点击立即生效；不点就永远不拉第三方脚本 */
+                frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+                frame.title = btn.getAttribute("aria-label") ?? "YouTube video";
+                frame.allow =
+                    "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture";
+                frame.allowFullscreen = true;
+                frame.loading = "lazy";
+                btn.replaceWith(frame);
+                frame.focus({ preventScroll: true });
+            });
+
+            /*
+              封面降级：部分视频没有 maxresdefault（1280×720）。
+              实测不能只等 error：ytimg 对缺失的 maxres 返 404，但响应体是一张 120×90 的灰图，
+              图片照样解码成功 → error 根本不触发，门面上就是一张拉糊的灰块。
+              所以按解码宽度识别（真 maxres 是 1280），并接 load 而不只是 error；
+              两个事件都不冒泡，只能在捕获阶段接 document，接一次覆盖所有正文里的封面。
+              退回 hqdefault（4:3 带上下黑边），object-fit: cover 会把黑边裁掉。
+            */
+            const fixPoster = (el: EventTarget | null): void => {
+                const img = el as HTMLImageElement | null;
+                if (!img || img.tagName !== "IMG") return;
+                if (!img.classList.contains("ytf-poster")) return;
+                if (img.src.includes("/maxresdefault.jpg")) {
+                    /* 真 maxres 是 1280 宽；不足 400 就是 ytimg 那张 120×90 占位图 */
+                    if (img.naturalWidth >= 400) return;
+                    img.src = img.src.replace(
+                        "/maxresdefault.jpg",
+                        "/hqdefault.jpg",
+                    );
+                    return;
+                }
+                /*
+                  hqdefault 也拿不到（视频 ID 本身写错了）：再把它 cover 上来
+                  就是一张糊灰块，不如收掉 —— 按钮底色 + 播放键 + 下方直链仍能用。
+                */
+                if (
+                    img.src.includes("/hqdefault.jpg") &&
+                    img.naturalWidth < 200
+                ) {
+                    img.classList.add("ytf-noart");
+                }
+            };
+            for (const evt of ["load", "error"]) {
+                document.addEventListener(
+                    evt,
+                    (e) => fixPoster(e.target),
+                    true,
+                );
+            }
+            /* 缓存命中的图可能比这段脚本先到，事件已经错过 → 启动时再扫一次 */
+            document
+                .querySelectorAll<HTMLImageElement>("img.ytf-poster")
+                .forEach((img) => {
+                    if (img.complete) fixPoster(img);
+                });
+        </script>
+
         {/* GA4 / Google Tag：延后到空闲时注入，避免第三方脚本压 LCP 与 TBT */}
-        {siteConfig.analytics.gtagId && (
-            <script is:inline define:vars={{ id: siteConfig.analytics.gtagId }}>
-                const boot = () => {
-                    const s = document.createElement('script');
-                    s.async = true;
-                    s.src = `https://www.googletagmanager.com/gtag/js?id=${id}`;
-                    document.head.appendChild(s);
-                    window.dataLayer = window.dataLayer || [];
-                    window.gtag = function gtag() { window.dataLayer.push(arguments); };
-                    window.gtag('js', new Date());
-                    window.gtag('config', id);
+        {siteConfig.analytics.gtagId && <script
+            is:inline
+            define:vars={{ id: siteConfig.analytics.gtagId }}
+        >
+            const boot = () => {
+                const s = document.createElement("script");
+                s.async = true;
+                s.src = `https://www.googletagmanager.com/gtag/js?id=${id}`;
+                document.head.appendChild(s);
+                window.dataLayer = window.dataLayer || [];
+                window.gtag = function gtag() {
+                    window.dataLayer.push(arguments);
                 };
-                if ('requestIdleCallback' in window) requestIdleCallback(boot, { timeout: 5000 });
-                else setTimeout(boot, 3000);
-            </script>
-        )}
+                window.gtag("js", new Date());
+                window.gtag("config", id);
+            };
+            if ("requestIdleCallback" in window)
+                requestIdleCallback(boot, { timeout: 5000 });
+            else setTimeout(boot, 3000);
+        </script>}
     </body>
 </html>
 

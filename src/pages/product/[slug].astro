@@ -25,6 +25,7 @@ import {
     productCategories,
 } from "@lib/catalog.ts";
 import { waLink } from "@lib/whatsapp.ts";
+import { renderYoutubeEmbeds } from "@lib/youtube-facade.ts";
 import type { GetStaticPaths } from "astro";
 
 export const prerender = true;
@@ -39,6 +40,9 @@ const cover = product.images[0];
 const category = product.categories[0];
 const catRecord = productCategories.find((c) => c.slug === category?.slug);
 const ancestors = catRecord ? categoryAncestors(catRecord) : [];
+
+/* 详情区与文章同一套规则：视频占位标记换成门面播放器 */
+const bodyHtml = renderYoutubeEmbeds(product.body ?? "");
 
 const crumbs = [
     { name: "Home", path: "/" },
@@ -82,12 +86,10 @@ const description = `${product.name} by Cennetic — ${product.summary
     .slice(0, 150)}`;
 ---
 
-{
-    /* 标题不再手动拼 "| CENNETIC CNC"：BaseLayout → formatTitle() 已经统一加了
+{/* 标题不再手动拼 "| CENNETIC CNC"：BaseLayout → formatTitle() 已经统一加了
     " - Cennetic CNC Machine" 后缀，这里再拼一次等于 <title> 里品牌出现三遍；
     碰上 name 自带尾巴的产品（t-600、v-856）更是四遍，而且那段尾巴会跟着
-    product.name 一起进入 H1、面包屑与 JSON-LD 的 Product.name。 */
-}
+    product.name 一起进入 H1、面包屑与 JSON-LD 的 Product.name。 */}
 <BaseLayout
     title={product.name}
     description={description.slice(0, 255)}
@@ -118,22 +120,25 @@ const description = `${product.name} by Cennetic — ${product.summary
             <Gallery images={product.images} name={product.name} />
 
             <div class="info">
-                {
-                    product.summary && (
-                        <div class="sum" set:html={product.summary} />
-                    )
-                }
+                {product.summary && (
+                    <div class="sum" set:html={product.summary} />
+                )}
 
                 <p class="actions">
                     <a
                         class="btn btn-wa"
                         href={wa}
                         rel="noopener noreferrer"
-                        target="_blank">Get a Quote on WhatsApp</a
+                        target="_blank"
                     >
-                    <a class="btn btn-ghost" href={`mailto:${siteConfig.email}`}
-                        >Email us</a
+                        Get a Quote on WhatsApp
+                    </a>
+                    <a
+                        class="btn btn-ghost"
+                        href={`mailto:${siteConfig.email}`}
                     >
+                        Email us
+                    </a>
                 </p>
 
                 <ul class="assure">
@@ -144,38 +149,32 @@ const description = `${product.name} by Cennetic — ${product.summary
             </div>
         </div>
 
-        {
-            product.body && (
-                <section class="detail" aria-labelledby="detail-h">
-                    <h2 id="detail-h">Product details</h2>
-                    <div class="qf-article-body" set:html={product.body} />
-                </section>
-            )
-        }
+        {product.body && (
+            <section class="detail" aria-labelledby="detail-h">
+                <h2 id="detail-h">Product details</h2>
+                <div class="qf-article-body" set:html={bodyHtml} />
+            </section>
+        )}
 
         {(product.faq?.length ?? 0) > 0 && <Faq items={product.faq!} />}
 
-        {
-            /*
+        {/*
           公司通版内容区:与型号无关的工厂自我介绍(承诺/系列/车间/检测/全球合作/CTA),
           做成共享组件构建时渲染进每个产品页 —— 单一事实源、不写进各 products.body、
           零运行时。解决详情页内容太薄的问题。
-        */
-        }
+        */}
         <ProductCompanySections productName={product.name} />
 
-        {
-            others.length > 0 && (
-                <section class="also" aria-labelledby="also-h">
-                    <h2 id="also-h">Other models</h2>
-                    <div class="grid">
-                        {others.map((p) => (
-                            <ProductCard product={p} />
-                        ))}
-                    </div>
-                </section>
-            )
-        }
+        {others.length > 0 && (
+            <section class="also" aria-labelledby="also-h">
+                <h2 id="also-h">Other models</h2>
+                <div class="grid">
+                    {others.map((p) => (
+                        <ProductCard product={p} />
+                    ))}
+                </div>
+            </section>
+        )}
     </div>
 </BaseLayout>
 

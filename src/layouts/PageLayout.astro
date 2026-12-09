@@ -16,6 +16,7 @@ import "../styles/article.css";
 import "../styles/page.css";
 import { siteConfig } from "@lib/catalog.ts";
 import { entryPath } from "@lib/content.ts";
+import { renderYoutubeEmbeds } from "@lib/youtube-facade.ts";
 import { waLink } from "@lib/whatsapp.ts";
 import { DEFAULT_ROBOTS } from "@lib/content-schema.ts";
 import type { LockedPageData } from "@lib/locked-page.ts";
@@ -41,6 +42,8 @@ const selfPath = entryPath(d);
  * 两者共用本布局，靠内容标记自选；页头 PageHero 两种模式都用。
  */
 const wide = /class="pg-page"/.test(html);
+/* 正文里的视频占位标记换成门面播放器（样式与点击逻辑在 BaseLayout） */
+const bodyHtml = renderYoutubeEmbeds(html);
 
 /*
  * 页头差异化：公司类页面按 slug 指定对齐与背景图（写死在代码里，不受快照影响）。
@@ -88,28 +91,26 @@ const wa = waLink(
         align={hero.align}
         image={hero.image}
     >
-        {
-            wide && (
-                <p
-                    class:list={[
-                        "ph-cta",
-                        hero.align === "center" && "ph-cta-center",
-                    ]}
+        {wide && (
+            <p
+                class:list={[
+                    "ph-cta",
+                    hero.align === "center" && "ph-cta-center",
+                ]}
+            >
+                <a
+                    class="btn btn-light"
+                    href={wa}
+                    rel="noopener noreferrer"
+                    target="_blank"
                 >
-                    <a
-                        class="btn btn-light"
-                        href={wa}
-                        rel="noopener noreferrer"
-                        target="_blank"
-                    >
-                        Get a Quick Quote
-                    </a>
-                    <a class="btn btn-outline-light" href="/products/">
-                        Browse Products
-                    </a>
-                </p>
-            )
-        }
+                    Get a Quick Quote
+                </a>
+                <a class="btn btn-outline-light" href="/products/">
+                    Browse Products
+                </a>
+            </p>
+        )}
     </PageHero>
 
     <div class="shell page-body">
@@ -118,33 +119,29 @@ const wa = waLink(
 
         <div
             class={wide ? "body qf-article-body" : "body qf-article-body col"}
-            set:html={html}
+            set:html={bodyHtml}
         />
 
-        {
-            d.faq?.length && (
-                <div class={wide ? "faq-wrap" : "col"}>
-                    <Faq items={d.faq} />
-                </div>
-            )
-        }
+        {d.faq?.length && (
+            <div class={wide ? "faq-wrap" : "col"}>
+                <Faq items={d.faq} />
+            </div>
+        )}
 
         {/* 公司页与联系页是转化位，统一补一条 WhatsApp 出口 */}
-        {
-            !afterBody && (
-                <aside class={wide ? "strip" : "strip col"}>
-                    <p class="strip-title">Talk to the factory directly</p>
-                    <a
-                        class="btn btn-wa"
-                        href={wa}
-                        rel="noopener noreferrer"
-                        target="_blank"
-                    >
-                        WhatsApp {siteConfig.whatsapp.display}
-                    </a>
-                </aside>
-            )
-        }
+        {!afterBody && (
+            <aside class={wide ? "strip" : "strip col"}>
+                <p class="strip-title">Talk to the factory directly</p>
+                <a
+                    class="btn btn-wa"
+                    href={wa}
+                    rel="noopener noreferrer"
+                    target="_blank"
+                >
+                    WhatsApp {siteConfig.whatsapp.display}
+                </a>
+            </aside>
+        )}
     </div>
 </BaseLayout>
 

@@ -1,0 +1,188 @@
+/**
+ * 正文里的 YouTube 播放器样式（门面）。
+ *
+ * 结构的唯一来源是 src/lib/youtube-facade.ts —— 它把后台存的占位标记换成
+ * figure.yt-embed + button.ytf + img.ytf-poster。这里只负责长相。
+ *
+ * 为什么是全局文件而不是组件的 <style scoped>：正文是 set:html 注入的字符串，
+ * 子元素拿不到 Astro 的作用域属性，scoped 样式一条都命中不了（产品页那段
+ * :global(.detail .qf-article-body …) 就是同一个坑）。
+ *
+ * 选择器一律写成 .yt-embed .xxx（两个类，0,2,0）。迁移层里有一批
+ * .qf-article-body img / a / li 这类 (0,1,1) 的规则，单类名会被它压过去 ——
+ * 正文给所有 img 写了 margin:18px 0 与 height:auto，直接命中封面图就会把门面撑坏。
+ */
+
+.yt-embed {
+    margin: 1.9rem 0;
+}
+
+/* ── 未识别的链接：留一个可见的占位，而不是静默消失 ──
+   渲染器认不出视频 ID 时不会吞掉标记，而是标上 .yt-embed-broken。
+   正文里凭空出现一个警示框不好看，但比运营发布完完全不知道哪篇坏了要好。 */
+.yt-embed.yt-embed-broken {
+    display: block;
+    border: 1px dashed var(--color-bad);
+    border-radius: var(--radius);
+    background: var(--color-surface);
+    padding: 0.9rem 1.1rem;
+    min-height: 2.2rem;
+}
+
+.yt-embed.yt-embed-broken::before {
+    content: "⚠ YouTube link could not be read. Check the embed in the editor.";
+    color: var(--color-bad);
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+/* ── 门面（点击前）── */
+.yt-embed .ytf {
+    position: relative;
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-lg);
+    /* 封面还没到 / 视频缩略图取不到时不露白块 */
+    background: #0a1630;
+    overflow: hidden;
+    cursor: pointer;
+    aspect-ratio: 16 / 9;
+    line-height: 0;
+    text-align: left;
+}
+
+.yt-embed .ytf-poster {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    border-radius: 0;
+    background: none;
+    /*
+      封面默认是 maxresdefault（1280×720，原生 16:9），直接铺满这个框就行；
+      退回 hqdefault 时它是 4:3、16:9 视频上下各带一条黑边，cover 到 16/9 的框里
+      正好按等高裁掉那两条边 —— 两种尺寸共用一套规则，不需要脚本判断比例。
+    */
+    object-fit: cover;
+    display: block;
+    transition: transform 420ms var(--ease), opacity var(--dur) var(--ease);
+}
+
+.yt-embed .ytf:hover .ytf-poster {
+    transform: scale(1.03);
+}
+
+/* 连 hqdefault 都拿不到（视频 ID 写错）：脚本会标上这个类，把那张 120×90 灰图收起来，
+   留下按钮底色 + 播放键 + 下方直链，比一张拉糊的灰块诚实 */
+.yt-embed .ytf-poster.ytf-noart {
+    display: none;
+}
+
+/* 压暗一层，保证播放按钮在任何封面上都看得清 */
+.yt-embed .ytf::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgb(18 20 24 / 0.24);
+    transition: background-color var(--dur) var(--ease);
+}
+
+.yt-embed .ytf:hover::after {
+    background: rgb(18 20 24 / 0.1);
+}
+
+.yt-embed .ytf-play {
+    position: absolute;
+    inset: 50% auto auto 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    transition: transform var(--dur) var(--ease);
+    /*
+      宽度必须落在这一层。上一版写在 svg 上（width: clamp(52px, 18%, 76px)），
+      而 .ytf-play 是 shrink-to-fit 的绝对定位元素，它的宽度又由 svg 决定 ——
+      百分比遇到循环依赖，Chrome 直接退回 svg 的固有 48px（实测），
+      1480px 宽的播放器里按钮只占 3.2%，明显偏小。声明在这里，18% 的包含块就是按钮本身。
+    */
+    width: clamp(52px, 18%, 76px);
+}
+
+.yt-embed .ytf-play svg {
+    width: 100%;
+    height: auto;
+    filter: drop-shadow(0 4px 14px rgb(0 0 0 / 0.35));
+}
+
+.yt-embed .ytf:hover .ytf-play {
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+.yt-embed .ytf:focus-visible {
+    outline: 3px solid var(--color-brand);
+    outline-offset: 3px;
+}
+
+/* ── 播放器（点击后）── */
+.yt-embed iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-lg);
+    background: #0a1630;
+}
+
+/* ── 说明行：标题 + 无 JS 也能打开的直链 ── */
+.yt-embed .ytf-cap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1rem;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-top: 0.7rem;
+    font-size: 0.82rem;
+    line-height: 1.5;
+    color: var(--color-muted);
+}
+
+.yt-embed .ytf-title {
+    font-weight: 600;
+    color: var(--color-ink);
+}
+
+.yt-embed .ytf-link {
+    color: var(--color-brand);
+    text-decoration: none;
+}
+
+.yt-embed .ytf-link:hover {
+    color: var(--color-brand-dark);
+    text-decoration: underline;
+}
+
+/* 窄屏：说明行改成上下排列，避免标题与直链挤成三行 */
+@media (max-width: 480px) {
+    .yt-embed {
+        margin: 1.5rem 0;
+    }
+
+    .yt-embed .ytf-cap {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.2rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .yt-embed .ytf-poster,
+    .yt-embed .ytf-play,
+    .yt-embed .ytf::after {
+        transition: none;
+    }
+}
