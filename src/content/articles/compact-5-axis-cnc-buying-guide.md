@@ -28,11 +28,6 @@ faq:
 <div class="qf-article-body">
   Before choosing a compact 5-axis CNC machining center, check three things: the space needed to operate it, the route from unloading to installation, and the clearance around your part and fixture at the required machining angles. Start with a simple workshop layout and one representative part drawing. This guide uses the CENNETIC C300-5 to show what to check before requesting a quote.
 
-
-<div class="yt-embed" data-yt="https://youtu.be/lEyNWtM6MW4?si=Gd5SJk7c_kZrsiIM"></div>
-
-
-
   <h2>1. Plan the Space Around the Machine</h2>
 <p>  Mark the machine enclosure on your floor plan. Then walk through a typical job. Where will the operator stand to load parts? How much room do the doors need to open? Which panels need to remain accessible for maintenance? If your configuration includes a chip conveyor, allow room to remove the chip cart.</p>
 <p>  The C300-5 shown below has an overall height of <strong>2,595 mm</strong>. The drawing also shows a separate auxiliary unit beside the enclosure. If you plan to place the machine between a wall and another CNC, mark both units on your floor plan. Ask for the installation layout for your quoted configuration to confirm where the auxiliary unit will sit and how much operating and service space to allow.</p>
