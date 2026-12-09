@@ -28,7 +28,9 @@ faq:
 <div class="qf-article-body">
   Before choosing a compact 5-axis CNC machining center, check three things: the space needed to operate it, the route from unloading to installation, and the clearance around your part and fixture at the required machining angles. Start with a simple workshop layout and one representative part drawing. This guide uses the CENNETIC C300-5 to show what to check before requesting a quote.
 
-<div class="yt-embed" data-yt="https://youtu.be/xYmwCRrMLSI?si=gQWXQpu6rVWbqNFu"></div>
+
+<div class="yt-embed" data-yt="https://youtu.be/lEyNWtM6MW4?si=Gd5SJk7c_kZrsiIM"></div>
+
 
 
   <h2>1. Plan the Space Around the Machine</h2>
