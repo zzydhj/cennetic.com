@@ -74,3 +74,29 @@ export function htmlToText(html: string | null | undefined): string {
         .replace(/\s+/g, ' ')
         .trim();
 }
+
+/**
+ * 正文标题的形状：h2/h3 + 任意属性 + 非贪婪到同名闭合标签。
+ * 抽目录（headingsFromHtml）与补锚点（heading-ids.ts）共用这一条 —— 两处必须
+ * 看到完全相同的标题集合，否则目录项会指向正文里不存在的 id。
+ * 带 g 标志：matchAll 与 replace 都不留下 lastIndex，可安全共享。
+ */
+export const HEAD_RE = /<h([23])\b([^>]*)>([\s\S]*?)<\/h\1>/gi;
+
+/**
+ * 从正文 HTML 里抽出目录项（避免在模板里做正则）。
+ * 文本走 htmlToText：只抠标签不解实体，标题里的 &amp; 会被模板再转义一次，
+ * 页面上就成了“&amp;”（实测 60 个页面的目录项中招）。
+ */
+export function headingsFromHtml(html: string): Array<{ id: string; text: string; level: 2 | 3 }> {
+    const out: Array<{ id: string; text: string; level: 2 | 3 }> = [];
+    for (const m of html.matchAll(HEAD_RE)) {
+        /* 没有 id 的标题不能进目录：锚点跳不到任何地方 */
+        const id = (m[2]!.match(/\bid="([^"]+)"/i) ?? [])[1];
+        if (!id) continue;
+        const text = htmlToText(m[3]);
+        if (!text) continue;
+        out.push({ id, text, level: Number(m[1]) as 2 | 3 });
+    }
+    return out;
+}

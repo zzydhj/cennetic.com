@@ -11,6 +11,7 @@
  *   1b. 属性值里残留的 {expr}（Astro 不插值，得到字面量，构建不报错）
  *   1c. <main> 里必须有 .shell 宽度容器（漏了正文就贴视口左边缘，与页眉页脚对不齐）
  *   1d. 不得出现二次转义（&amp;amp; 这类，页面上会直接显示成「&amp;」）
+ *   1e. 文章正文里每个 h2/h3 都必须带锚点 id（漏了目录整块消失、阅读列塌成单轨贴左）
  *   2. noindex 页不得混进 sitemap；可索引页必须在 sitemap 里（少一条就是少收录）
  *   3. sitemap 里每条 URL 的域名必须是 SITE_ORIGIN，且产物里真有这个文件
  *   4. _redirects 语法：来源不得带 scheme（跨域名 301 在 Pages 层根本无效，必须去 Zone 配）
@@ -143,6 +144,34 @@ async function checkShareImage(p: string, html: string): Promise<void> {
     }
 }
 
+/**
+ * 切出文章正文那一段：从 class="post-body…" 的开始标签到与之配对的 </div>。
+ * 必须在产物里按 div 配对切：整页数标题会把布局自带的 h2（CTA 标题、
+ * Related reading）也算进来，它们本来就不该有锚点。
+ */
+function postBodyRegion(html: string): string | null {
+    const open = html.search(/<div\b[^>]*class="post-body[^"]*"/i);
+    if (open < 0) return null;
+    const tagEnd = html.indexOf('>', open);
+    if (tagEnd < 0) return null;
+    let depth = 1;
+    let pos = tagEnd + 1;
+    while (depth > 0) {
+        const nextOpen = html.indexOf('<div', pos);
+        const nextClose = html.indexOf('</div>', pos);
+        if (nextClose < 0) return null; // 产物结构已坏，交给其它检查报
+        if (nextOpen >= 0 && nextOpen < nextClose) {
+            depth++;
+            pos = nextOpen + 4;
+        } else {
+            depth--;
+            pos = nextClose + 6;
+            if (depth === 0) return html.slice(tagEnd + 1, nextClose);
+        }
+    }
+    return null;
+}
+
 async function collectHtml(dir: string, acc: string[]): Promise<void> {
     for (const name of await readdir(dir)) {
         const p = join(dir, name);
@@ -250,6 +279,18 @@ async function main(): Promise<void> {
         }
 
         if (UTILITY.has(p)) continue;
+
+        /*
+          正文锚点。运营在后台写的正文不带标题 id（只有迁移流水线批量补过），
+          靠渲染期 ensureHeadingIds 补上。漏了那一步的后果不是报错而是静默降级：
+          目录判定「标题不足 3 条」不输出 → 侧栏消失 → 阅读列塌成单轨贴左，
+          右侧空 553px（2026-12-09 就是用户看截图报回来的）。
+        */
+        const bodyHtml = postBodyRegion(html);
+        if (bodyHtml) {
+            const noId = (bodyHtml.match(/<h[23]\b(?![^>]*\bid=)/gi) ?? []).length;
+            if (noId > 0) fail.push(`正文有 ${noId} 个标题没得锚点 id，目录会整块消失：${p}`);
+        }
 
         if (!/<title>[^<]+<\/title>/.test(html)) fail.push(`标题为空：${p}`);
 

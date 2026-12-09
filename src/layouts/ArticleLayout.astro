@@ -13,7 +13,9 @@ import PageHero from "@components/layout/PageHero.astro";
 import ArticleCard from "@components/ui/ArticleCard.astro";
 import Toc from "@components/ui/Toc.astro";
 import AuthorBox from "@components/ui/AuthorBox.astro";
-import { entryPath, headingsFromHtml, type Article } from "@lib/content.ts";
+import { entryPath, type Article } from "@lib/content.ts";
+import { headingsFromHtml } from "@lib/html-text.ts";
+import { ensureHeadingIds } from "@lib/heading-ids.ts";
 import { renderYoutubeEmbeds } from "@lib/youtube-facade.ts";
 import { siteConfig, getAuthor } from "@lib/catalog.ts";
 import { waLinkForArticle } from "@lib/whatsapp.ts";
@@ -30,8 +32,16 @@ interface Props {
 const { article, html, related, categoryName, categoryPath } = Astro.props;
 const d = article.data;
 
-/* 正文里的视频占位标记换成门面播放器（样式与点击逻辑在 BaseLayout） */
-const body = renderYoutubeEmbeds(html);
+/*
+  正文两道处理，顺序不能倒：
+  1. 视频占位标记换成门面播放器（样式与点击逻辑在 BaseLayout）；
+  2. 给缺 id 的标题补上锚点 —— 后台新写的正文不会自带 id（只有迁移流水线
+     批量补过）。不补的现场：目录判定「标题不足 3 条」不输出 → 侧栏消失 →
+     阅读列塌成单轨贴左，右侧空出一整块，而且没人能用 #锚点 链到某一节。
+  补完 id 才能抽目录：两边用的是同一个 body 字符串，目录里的 #锚点
+  才不会指向正文里不存在的 id。
+*/
+const body = ensureHeadingIds(renderYoutubeEmbeds(html));
 
 const toc = headingsFromHtml(body);
 const author = getAuthor(d.author);
@@ -192,6 +202,16 @@ const updatedText =
         padding-bottom: 1rem;
         min-width: 0;
         max-width: 76ch;
+    }
+
+    /*
+      没侧栏时（正文里带锚点的标题不足 3 个）网格只有一条 1320px 的轨道，
+      而阅读列被 76ch 卡在 767px —— 不居中的话它就贴在轨道左边，右侧空 553px
+      （实测就是这个观感被当成「布局没居中」报回来的）。
+      有侧栏时不居中：那一列紧跟 240px 的目录轨，是迁移期 113 篇已验收过的样子。
+    */
+    .post-wrap:not(.has-rail) .post {
+        margin-inline: auto;
     }
 
     .ph-byline {
