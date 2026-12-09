@@ -61,7 +61,22 @@ export const onRequestPost = async (ctx: FnCtx): Promise<Response> => {
         const scope = String(form.get('scope') ?? '');
         const key = makeKey(scope, file.name);
         const contentType = file.type || 'application/octet-stream';
-        await ctx.env.MEDIA.put(key, buf, { httpMetadata: { contentType } });
+        /*
+          必须显式给缓存头。之前全站图片统一改到 30 天是用 CopyObject 重写已有对象做的，
+          而这里不写 cacheControl → 新上传的对象没元数据，只能吃 Zone 默认的 4 小时
+          （实测后台新传的图响应头里 cache-control 为空）。不补上，30 天策略会
+          随着运营一张一张传图逐渐被蚀掉。
+
+          cacheControl 只能放在 httpMetadata 里：R2 的 put 选项（R2PutOptions）只有
+          httpMetadata / customMetadata / onlyIf 这几项，缓存头是 HTTP 元数据的一种。
+          写在选项顶层不会报错，只会被静默丢掉 —— 那等于白改。
+        */
+        await ctx.env.MEDIA.put(key, buf, {
+            httpMetadata: {
+                contentType,
+                cacheControl: 'public, max-age=2592000, stale-while-revalidate=86400',
+            },
+        });
 
         const base = (ctx.env.R2_PUBLIC_BASE || 'https://media.cennetic.com').replace(/\/+$/, '');
         return json({ key, url: `${base}/${key}`, bytes: buf.byteLength, contentType });
