@@ -12,6 +12,7 @@
  *   1c. <main> 里必须有 .shell 宽度容器（漏了正文就贴视口左边缘，与页眉页脚对不齐）
  *   1d. 不得出现二次转义（&amp;amp; 这类，页面上会直接显示成「&amp;」）
  *   1e. 文章正文里每个 h2/h3 都必须带锚点 id（漏了目录整块消失、阅读列塌成单轨贴左）
+ *   1f. FAQPage 结构化数据里的每一条问答，页面上都必须读得到（否则是 Google 禁止的 FAQ 滥用）
  *   2. noindex 页不得混进 sitemap；可索引页必须在 sitemap 里（少一条就是少收录）
  *   3. sitemap 里每条 URL 的域名必须是 SITE_ORIGIN，且产物里真有这个文件
  *   4. _redirects 语法：来源不得带 scheme（跨域名 301 在 Pages 层根本无效，必须去 Zone 配）
@@ -26,6 +27,7 @@ import { existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SITE_ORIGIN } from '../migrate/lib/config.ts';
+import { htmlToText } from '../../src/lib/html-text.ts';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const DIST = join(ROOT, 'dist');
@@ -290,6 +292,35 @@ async function main(): Promise<void> {
         if (bodyHtml) {
             const noId = (bodyHtml.match(/<h[23]\b(?![^>]*\bid=)/gi) ?? []).length;
             if (noId > 0) fail.push(`正文有 ${noId} 个标题没得锚点 id，目录会整块消失：${p}`);
+        }
+
+        /*
+          结构化数据必须与可见内容一一对应。后台「FAQ 问答」面板过去只喂给了
+          FAQPage JSON-LD，文章页没渲染可见问答 —— 运营写的问答客户看不到，同时
+          构成 Google 明确禁止的 FAQ 富结果滥用（资格撤销/手动处罚风险）。
+
+          比对前先剔掉 script/style：JSON-LD 自己就写在 script 里，不剔就是自己匹配自己。
+        */
+        const visible = htmlToText(html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' '));
+        for (const block of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi)) {
+            let data: unknown;
+            try {
+                data = JSON.parse(block[1]!);
+            } catch {
+                fail.push(`JSON-LD 不是合法 JSON：${p}`);
+                continue;
+            }
+            const graph = (data as { '@graph'?: unknown[] })?.['@graph'];
+            for (const node of (Array.isArray(graph) ? graph : [data]) as Array<Record<string, unknown>>) {
+                if (node['@type'] !== 'FAQPage') continue;
+                const items = (node.mainEntity as Array<{ name?: string }>) ?? [];
+                for (const it of items) {
+                    const q = htmlToText(it.name ?? '');
+                    if (q && !visible.includes(q)) {
+                        fail.push(`FAQPage 里的问答在页面上看不到：${p} → ${q.slice(0, 60)}`);
+                    }
+                }
+            }
         }
 
         if (!/<title>[^<]+<\/title>/.test(html)) fail.push(`标题为空：${p}`);

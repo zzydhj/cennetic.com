@@ -12,6 +12,7 @@ import BaseLayout from "./BaseLayout.astro";
 import PageHero from "@components/layout/PageHero.astro";
 import ArticleCard from "@components/ui/ArticleCard.astro";
 import Toc from "@components/ui/Toc.astro";
+import Faq from "@components/ui/Faq.astro";
 import AuthorBox from "@components/ui/AuthorBox.astro";
 import { entryPath, type Article } from "@lib/content.ts";
 import { headingsFromHtml } from "@lib/html-text.ts";
@@ -44,6 +45,11 @@ const d = article.data;
 const body = ensureHeadingIds(renderYoutubeEmbeds(html));
 
 const toc = headingsFromHtml(body);
+/*
+  迁移来的文章正文里自带一份 .qf-faq-item 问答块（已经可见），这种就不重复渲染，
+  否则同一页会出现两份 FAQ。后台新写的正文没有那份块，由下面的组件补上。
+*/
+const bodyHasFaq = /qf-faq-item/i.test(body);
 const author = getAuthor(d.author);
 // 统一由 entryPath 兜底：后台新建的文章可能没填 canonical
 const selfPath = entryPath(d);
@@ -131,6 +137,16 @@ const updatedText =
                 )}
 
                 <div class="post-body qf-article-body" set:html={body} />
+
+                {/*
+                  问答区。后台的「FAQ 问答」面板以前只喂给了 Seo 生成 FAQPage
+                  结构化数据，页面里没有对应的可见内容 —— 运营写的问答客户看不到，
+                  而且结构化数据比可见内容多正是 Google 禁止的 FAQ 滥用。
+                  位置跟在正文后面、询盘入口前：读者看完内容再看问答。
+                */}
+                {(d.faq?.length ?? 0) > 0 && !bodyHasFaq && (
+                    <Faq items={d.faq!} />
+                )}
 
                 <aside class="cta-strip">
                     <p class="cta-title">
