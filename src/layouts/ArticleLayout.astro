@@ -17,6 +17,7 @@ import AuthorBox from "@components/ui/AuthorBox.astro";
 import { entryPath, type Article } from "@lib/content.ts";
 import { headingsFromHtml } from "@lib/html-text.ts";
 import { ensureHeadingIds } from "@lib/heading-ids.ts";
+import { dropDuplicateH1 } from "@lib/body-h1.ts";
 import { renderYoutubeEmbeds } from "@lib/youtube-facade.ts";
 import { siteConfig, getAuthor } from "@lib/catalog.ts";
 import { waLinkForArticle } from "@lib/whatsapp.ts";
@@ -34,15 +35,17 @@ const { article, html, related, categoryName, categoryPath } = Astro.props;
 const d = article.data;
 
 /*
-  正文两道处理，顺序不能倒：
-  1. 视频占位标记换成门面播放器（样式与点击逻辑在 BaseLayout）；
-  2. 给缺 id 的标题补上锚点 —— 后台新写的正文不会自带 id（只有迁移流水线
+  正文三道处理，顺序不能倒：
+  1. 删掉正文里与页头标题重复的 <h1>（页头 PageHero 已经输出 H1，粘模板带进来的
+     那份是纯重复，留着会让回归闸判两个 H1 而卡住整条发布）；
+  2. 视频占位标记换成门面播放器（样式与点击逻辑在 BaseLayout）；
+  3. 给缺 id 的标题补上锚点 —— 后台新写的正文不会自带 id（只有迁移流水线
      批量补过）。不补的现场：目录判定「标题不足 3 条」不输出 → 侧栏消失 →
      阅读列塌成单轨贴左，右侧空出一整块，而且没人能用 #锚点 链到某一节。
   补完 id 才能抽目录：两边用的是同一个 body 字符串，目录里的 #锚点
   才不会指向正文里不存在的 id。
 */
-const body = ensureHeadingIds(renderYoutubeEmbeds(html));
+const body = ensureHeadingIds(renderYoutubeEmbeds(dropDuplicateH1(html, d.heading)));
 
 const toc = headingsFromHtml(body);
 /*

@@ -17,6 +17,7 @@ import "../styles/page.css";
 import { siteConfig } from "@lib/catalog.ts";
 import { entryPath } from "@lib/content.ts";
 import { renderYoutubeEmbeds } from "@lib/youtube-facade.ts";
+import { dropDuplicateH1 } from "@lib/body-h1.ts";
 import { waLink } from "@lib/whatsapp.ts";
 import { DEFAULT_ROBOTS } from "@lib/content-schema.ts";
 import type { LockedPageData } from "@lib/locked-page.ts";
@@ -42,8 +43,12 @@ const selfPath = entryPath(d);
  * 两者共用本布局，靠内容标记自选；页头 PageHero 两种模式都用。
  */
 const wide = /class="pg-page"/.test(html);
-/* 正文里的视频占位标记换成门面播放器（样式与点击逻辑在 BaseLayout） */
-const bodyHtml = renderYoutubeEmbeds(html);
+/*
+ * 正文里的视频占位标记换成门面播放器（样式与点击逻辑在 BaseLayout）。
+ * 先去重 h1：页头 PageHero 已经用 d.heading 输出过一个 H1，正文里再带一个同文字
+ * 的 <h1> 是纯重复，会让回归闸判「两个 H1」而拦住发布（见 lib/body-h1.ts）。
+ */
+const bodyHtml = renderYoutubeEmbeds(dropDuplicateH1(html, d.heading));
 
 /*
  * 页头差异化：公司类页面按 slug 指定对齐与背景图（写死在代码里，不受快照影响）。
