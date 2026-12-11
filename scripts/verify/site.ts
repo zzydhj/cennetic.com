@@ -19,6 +19,7 @@
  *   4. _redirects 语法：来源不得带 scheme（跨域名 301 在 Pages 层根本无效，必须去 Zone 配）
  *   5. _redirects 的站内目标必须存在（或能被另一条规则接住），避免 301 打到 404
  *   6. 产物里不得出现不该外露的技术栈字样与内部术语（站主要求，防文案复发）
+ *   6b. 对外联系邮箱只有一个：sales@cenneticcnc.com（旧地址复发即拦）
  *   提示项（warn，不阻塞）：description 缺失/过短、无 JSON-LD
  *
  *   npm run verify:site
@@ -431,6 +432,16 @@ async function main(): Promise<void> {
         'verify:site', 'Pages Function', 'Pages 重建', 'Pages 上线', 'Cloudflare Pages',
         'R2 上传', 'R2 图片', 'R2 对象', 'R2 绑定', 'GH_API_TOKEN', 'GH_OWNER', 'content/*.yaml', '发布闸',
     ];
+    /*
+     * ── 6b. 对外联系邮箱只有一个 ─────────────────────────────
+     * 2026-12 站点决策：全站统一 sales@cenneticcnc.com。旧地址 bella@cennetic.com
+     * 曾散在 226 处文章正文/FAQ、17 处手工维护的 locked 页、2 处 service.astro ——
+     * 只改库拦不住复发：正文是从后台粘进来的，再粘一份旧素材就回来了。
+     * 不区分大小写：库里实测出现过 Bella@cennetic.com 这种首字母大写变体。
+     */
+    const RETIRED_EMAILS: Array<[RegExp, string]> = [
+        [/bella@cennetic\.com/gi, 'sales@cenneticcnc.com'],
+    ];
     async function* walkAssets(dir: string): AsyncGenerator<string> {
         for (const name of await readdir(dir)) {
             const p = join(dir, name);
@@ -447,6 +458,10 @@ async function main(): Promise<void> {
         for (const w of STACK_WORDS) {
             const n = text.split(w).length - 1;
             if (n > 0) fail.push(`${rel} 出现不该外露的技术栈字样「${w}」×${n}`);
+        }
+        for (const [re, want] of RETIRED_EMAILS) {
+            const n = (text.match(re) ?? []).length;
+            if (n > 0) fail.push(`${rel} 出现已停用的联系邮箱 ×${n}（全站应统一为 ${want}）`);
         }
     }
     if (!existsSync(join(DIST, 'admin'))) warn.push('dist/admin 不存在：本次未校验后台产物的技术栈字样（先跑 npm run build）');

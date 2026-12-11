@@ -43,6 +43,22 @@ function redirectTarget(relPath: string): string {
 const DEAD_TO_PRODUCTS = ['/cart/', '/checkout/', '/my-account/', '/product-cat/'];
 
 /**
+ * 产品线收缩（2026-12）：只保留五轴加工中心、数控车床（含瑞士型/自动车床）、
+ * 铣削为主的加工中心三条线，其余分类连同分类页一起从库里删除。
+ *
+ * 删前实测：这四个分类下挂 0 个产品（含草稿），库内容里 0 处链接指向它们，
+ * 分类页本身是 noindex 且不进 sitemap —— 看起来直接 404 也无害。
+ * 但仍要留 301：它们从 Mega Menu / 页脚 / 首页分类卡可点达，爬虫很可能已收过，
+ * 空页 404 会白丢那些入站链接的权重，301 到产品列表能把客户接住。
+ */
+const RETIRED_CATEGORY_PATHS = [
+    '/product-category/consumables-tooling/',
+    '/product-category/engraving-edm-wirecut/',
+    '/product-category/quality-control-inspection/',
+    '/product-category/uncategorized/',
+];
+
+/**
  * 跨目录的图片改名。上面那节 IMAGE_RENAMES 是「同目录内换文件名」（它遍历 IMAGE_DIRS
  * 拼前缀），盖不住这种旧路径与新路径不在同一目录的情况。
  *
@@ -204,6 +220,13 @@ export async function buildDeployFiles(): Promise<void> {
         '# ── 已下线的 WooCommerce 交易路径 → 产品列表 ──',
     );
     for (const p of DEAD_TO_PRODUCTS) lines.push(`${p} /products/ 301`);
+
+    lines.push(
+        '',
+        '# ── 产品线收缩后下线的分类页 → 产品列表（2026-12，分类行已从库里删除）──',
+        '# 这四个分类下 0 个产品、站内 0 处引用，但页面从导航可点达，旧收录靠 301 接住。',
+    );
+    for (const p of RETIRED_CATEGORY_PATHS) lines.push(`${p} /products/ 301`);
 
     const stalePages = await stalePaginationRules(manifest);
     if (stalePages.length) {

@@ -14,6 +14,14 @@
 /my-account/ /products/ 301
 /product-cat/ /products/ 301
 
+# ── 产品线收缩后下线的分类页 → 产品列表（2026-12，分类行已从库里删除）──
+# 这四个分类下 0 个产品、站内 0 处引用，但页面从导航可点达，旧收录靠 301 接住。
+# 本节与 08-deploy-files.ts 的 RETIRED_CATEGORY_PATHS 一一对应，重跑不会漂。
+/product-category/consumables-tooling/ /products/ 301
+/product-category/engraving-edm-wirecut/ /products/ 301
+/product-category/quality-control-inspection/ /products/ 301
+/product-category/uncategorized/ /products/ 301
+
 # ── 新站页数少于源站时的分页兜底（每页 12 篇 = 列表列数倍数，源站 10 篇）──
 # 源站有、新站不再生成的分页 301 回该列表首页，不让旧收录链接落 404。
 /blog/page/11/ /blog/ 301

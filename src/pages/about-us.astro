@@ -91,13 +91,17 @@ const html = /* html */ `
 
   <section class="pg-section">
     <p class="pg-eyebrow">Product Range</p>
-    <h2>Five Product Lines, One Responsible Factory</h2>
+    <!--
+      产品线只有三条（2026-12 站点决策：收缩到五轴、车床、铣削加工中心）。
+      分类页本身以 product-categories.json（库）为唯一来源，Mega Menu / 页脚 /
+      首页分类卡会自动跟着变；只有这里的卡片文案是写死的，所以删分类时必须同步这里。
+      顺序与导航一致（按 canonical），描述沿用分类自己的 description。
+    -->
+    <h2>Three Product Lines, One Responsible Factory</h2>
     <div class="pg-cards">
-      <div class="pg-card"><h3><a href="/product-category/machining-centers/">Machining Centers (Milling-Focused)</a></h3><p>Vertical machining centers for drilling, tapping and milling — view models &amp; specifications.</p></div>
+      <div class="pg-card"><h3><a href="/product-category/5-axis-machining-centers/">5-Axis Machining Centers</a></h3><p>Trunnion, gantry and compact 5-axis centres for simultaneous multi-face and complex-contour machining.</p></div>
       <div class="pg-card"><h3><a href="/product-category/cnc-lathes/">CNC Lathes, Swiss-Type &amp; Automatic Lathes</a></h3><p>Precision turning from standard CNC lathes to Swiss-type and automatic machines.</p></div>
-      <div class="pg-card"><h3><a href="/product-category/engraving-edm-wirecut/">Precision Engraving, EDM &amp; Wire Cut Machines</a></h3><p>Engraving, EDM and wire cutting for fine-feature and hard-material work.</p></div>
-      <div class="pg-card"><h3><a href="/product-category/consumables-tooling/">Machine Tool Consumables &amp; Tooling</a></h3><p>Consumables and tooling that keep your machines running at specification.</p></div>
-      <div class="pg-card"><h3><a href="/product-category/quality-control-inspection/">Quality Control &amp; Inspection Equipment</a></h3><p>Inspection equipment to verify what your machines produce.</p></div>
+      <div class="pg-card"><h3><a href="/product-category/machining-centers/">Machining Centers (Milling-Focused)</a></h3><p>Vertical machining centers for drilling, tapping and milling — view models &amp; specifications.</p></div>
     </div>
   </section>
 
