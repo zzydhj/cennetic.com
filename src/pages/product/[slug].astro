@@ -25,7 +25,7 @@ import {
     productCategories,
 } from "@lib/catalog.ts";
 import { waLink } from "@lib/whatsapp.ts";
-import { htmlToText } from "@lib/html-text.ts";
+import { htmlToText, stripHtmlComments } from "@lib/html-text.ts";
 import { renderYoutubeEmbeds } from "@lib/youtube-facade.ts";
 import type { GetStaticPaths } from "astro";
 
@@ -42,8 +42,11 @@ const category = product.categories[0];
 const catRecord = productCategories.find((c) => c.slug === category?.slug);
 const ancestors = catRecord ? categoryAncestors(catRecord) : [];
 
-/* 详情区与文章同一套规则：视频占位标记换成门面播放器 */
-const bodyHtml = renderYoutubeEmbeds(product.body ?? "");
+/*
+ * 详情区与文章同一套规则：剥掉粘模板带进来的编辑说明注释（不该进产物），
+ * 再把视频占位标记换成门面播放器。
+ */
+const bodyHtml = renderYoutubeEmbeds(stripHtmlComments(product.body ?? ""));
 
 const crumbs = [
     { name: "Home", path: "/" },

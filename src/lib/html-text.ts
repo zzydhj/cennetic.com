@@ -76,6 +76,25 @@ export function htmlToText(html: string | null | undefined): string {
 }
 
 /**
+ * 剥掉正文里的 HTML 注释（渲染前调用）。
+ *
+ * 为什么在渲染期统一做，而不是要求运营粘完再手动删：后台正文常是从 WordPress
+ * 发布模板整段粘进来的，模板自带一大段给编辑看的中文说明（「媒体占位」
+ * 「YOUR_FEATURED_IMAGE_URL」「如果网站主题已经输出文章 H1，删除以下 h1 标签」）。
+ * 这些字不会显示在页面上，却会原样进产物 —— 客户查看源码就能看到我们的内部流程
+ * （实测一篇 19 段、5398 字符）。注释不是内容，剥掉还能让每页少 5KB。
+ *
+ * 顺便消除一个隐患：注释里写的示例标签（如 <!-- <h2>…</h2> -->）不会再被
+ * 补锚点 / 抽目录 / FAQ 判定误当成真元素，所以这一步必须排在它们前面。
+ * 只剥闭合完整的注释；未闭合的注释本身就是残缺 HTML，留给闸门/人去看，
+ * 不在这里默默吞掉后半篇正文。
+ */
+export function stripHtmlComments(html: string | null | undefined): string {
+    if (!html) return '';
+    return html.replace(/<!--[\s\S]*?-->/g, '');
+}
+
+/**
  * 正文标题的形状：h2/h3 + 任意属性 + 非贪婪到同名闭合标签。
  * 抽目录（headingsFromHtml）与补锚点（heading-ids.ts）共用这一条 —— 两处必须
  * 看到完全相同的标题集合，否则目录项会指向正文里不存在的 id。

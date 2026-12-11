@@ -13,6 +13,7 @@
  *   1d. 不得出现二次转义（&amp;amp; 这类，页面上会直接显示成「&amp;」）
  *   1e. 文章正文里每个 h2/h3 都必须带锚点 id（漏了目录整块消失、阅读列塌成单轨贴左）
  *   1f. FAQPage 结构化数据里的每一条问答，页面上都必须读得到（否则是 Google 禁止的 FAQ 滥用）
+ *   1g. 正文区不得残留 HTML 注释（粘模板带进来的编辑说明会进页面源码）
  *   2. noindex 页不得混进 sitemap；可索引页必须在 sitemap 里（少一条就是少收录）
  *   3. sitemap 里每条 URL 的域名必须是 SITE_ORIGIN，且产物里真有这个文件
  *   4. _redirects 语法：来源不得带 scheme（跨域名 301 在 Pages 层根本无效，必须去 Zone 配）
@@ -147,12 +148,14 @@ async function checkShareImage(p: string, html: string): Promise<void> {
 }
 
 /**
- * 切出文章正文那一段：从 class="post-body…" 的开始标签到与之配对的 </div>。
+ * 切出正文那一段：从 class 含指定类名的 <div> 到与之配对的 </div>。
  * 必须在产物里按 div 配对切：整页数标题会把布局自带的 h2（CTA 标题、
  * Related reading）也算进来，它们本来就不该有锚点。
+ * 类名按「包含」匹配：布局写的是 class="post-body qf-article-body" 与
+ * class="body qf-article-body"，只认开头会漏掉政策页与产品详情区。
  */
-function postBodyRegion(html: string): string | null {
-    const open = html.search(/<div\b[^>]*class="post-body[^"]*"/i);
+function bodyRegion(html: string, className = 'post-body'): string | null {
+    const open = html.search(new RegExp(`<div\\b[^>]*class="[^"]*\\b${className}\\b[^"]*"`, 'i'));
     if (open < 0) return null;
     const tagEnd = html.indexOf('>', open);
     if (tagEnd < 0) return null;
@@ -288,10 +291,28 @@ async function main(): Promise<void> {
           目录判定「标题不足 3 条」不输出 → 侧栏消失 → 阅读列塌成单轨贴左，
           右侧空 553px（2026-12-09 就是用户看截图报回来的）。
         */
-        const bodyHtml = postBodyRegion(html);
+        const bodyHtml = bodyRegion(html);
         if (bodyHtml) {
             const noId = (bodyHtml.match(/<h[23]\b(?![^>]*\bid=)/gi) ?? []).length;
             if (noId > 0) fail.push(`正文有 ${noId} 个标题没得锚点 id，目录会整块消失：${p}`);
+        }
+
+        /*
+          正文注释。后台正文是从 WordPress 发布模板整段粘进来的，模板自带一大段
+          给编辑看的中文说明（「媒体占位」「YOUR_FEATURED_IMAGE_URL」「如果网站主题
+          已经输出文章 H1，删除以下 h1 标签」）。它们不显示在页面上，却会原样进产物，
+          客户查看源码就能看到我们的内部流程（实测 78 个页面共 2022 处）。
+          渲染期由 stripHtmlComments 剥掉，这条闸门保证它不再回来。
+          只查正文区：布局模板里自己的注释（如「主转化入口…」）是合法代码注释。
+        */
+        for (const cls of ['post-body', 'qf-article-body']) {
+            const seg = bodyRegion(html, cls);
+            if (!seg) continue;
+            const n = (seg.match(/<!--/g) ?? []).length;
+            if (n > 0) {
+                fail.push(`正文区残留 ${n} 处 HTML 注释（内部说明会进页面源码）：${p}`);
+                break;
+            }
         }
 
         /*
