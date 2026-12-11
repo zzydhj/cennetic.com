@@ -151,7 +151,7 @@ sourceId: 7316
     <p class="qf-cta-subtitle">Partner with Cennetic to implement advanced CNC cost modeling and reduce your production expenses. Contact our experts today.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Cost%20Modeling%3A%20Advanced%20Economics%20for%20Metrology%20Engineers%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-cost-modeling-guide%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get a Free Quote</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Us</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email Us</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call +86 15118243737</a>
     </div>
   </div>

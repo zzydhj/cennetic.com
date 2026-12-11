@@ -81,7 +81,7 @@ sourceId: 2852
   <p>Get a free, personalized ROI analysis from Cennetic’s automation experts — no obligation.</p>
   <div class="qf-cta-buttons">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22Automatic%20CNC%20Machine%3A%20The%20ROI%20of%20Automation%20for%20Factory%20Owners%22%20on%20https%3A%2F%2Fcennetic.com%2Fautomatic-cnc-machine-roi-factory-owners%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Request Free ROI Analysis</a>
-    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Us</a>
+    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email Us</a>
   </div>
 </div>
 
@@ -166,7 +166,7 @@ sourceId: 2852
   <p>Contact Cennetic today for a free factory assessment and personalized ROI analysis.</p>
   <div class="qf-cta-buttons">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22Automatic%20CNC%20Machine%3A%20The%20ROI%20of%20Automation%20for%20Factory%20Owners%22%20on%20https%3A%2F%2Fcennetic.com%2Fautomatic-cnc-machine-roi-factory-owners%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get Free Assessment</a>
-    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email: bella@cennetic.com</a>
+    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email: sales@cenneticcnc.com</a>
     <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call: +86 151 1824 3737</a>
   </div>
 </div>

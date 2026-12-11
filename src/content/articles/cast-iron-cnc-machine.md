@@ -373,7 +373,7 @@ sourceId: 2895
     by remote diagnostics and on-site service in covered regions. For
     warranty claims related to quality issues, full support including
     replacement parts or machine repair is provided. Contact
-    <a href="mailto:bella@cennetic.com" rel="noopener">bella@cennetic.com</a>
+    <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a>
     for warranty inquiries.
   </p>
 
@@ -389,8 +389,8 @@ sourceId: 2895
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22Cast%20Iron%20CNC%20Machine%3A%20The%20Ultimate%20Choice%20for%20Heavy%20Cutting%20Precision%22%20on%20https%3A%2F%2Fcennetic.com%2Fcast-iron-cnc-machine%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">
         Get Free Consultation
       </a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com" rel="noopener">
-        Email Bella Directly
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com" rel="noopener">
+        Email our sales team
       </a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737" rel="noopener">
         📞 +86 151 1824 3737

@@ -223,15 +223,15 @@ sourceId: 2883
   <p>Absolutely. Modern linear guide carriages have dynamic load capacities exceeding 35 kN, which surpasses most dovetail guide systems. The recirculating ball design distributes cutting loads across multiple bearing rows simultaneously, and preloading eliminates play under shock loads. Cennetic linear guide CNC machines are actively used for heavy roughing of steel, cast iron, and titanium alloys in automotive die shops and aerospace subcontract facilities.</p>
 
   <h3 id="q7-what-is-cennetics-warranty-and-return-policy">Q7: What is Cennetic’s warranty and return policy?</h3>
-  <p>All Cennetic CNC systems carry a <strong>2-year warranty</strong> covering manufacturing defects and component failures. Refunds are supported for verified quality issues. We do not offer no-reason returns, but our technical team is available to resolve any performance concern before a return is considered. Contact us at <a href="mailto:bella@cennetic.com">bella@cennetic.com</a> or <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
+  <p>All Cennetic CNC systems carry a <strong>2-year warranty</strong> covering manufacturing defects and component failures. Refunds are supported for verified quality issues. We do not offer no-reason returns, but our technical team is available to resolve any performance concern before a return is considered. Contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
 
   <!-- 11. CTA Box -->
   <div class="qf-cta-box">
     <h2 id="ready-to-upgrade-to-linear-guide-cnc">Ready to Upgrade to Linear Guide CNC?</h2>
-    <p>Whether you are evaluating a new machine purchase or planning a retrofit of your existing equipment, Cennetic’s engineering team will recommend the exact linear guide CNC configuration for your material, tolerance requirements, and production volume. Get a free technical consultation with Bella — no obligation, no sales pressure.</p>
+    <p>Whether you are evaluating a new machine purchase or planning a retrofit of your existing equipment, Cennetic’s engineering team will recommend the exact linear guide CNC configuration for your material, tolerance requirements, and production volume. Get a free technical consultation with our engineering team — no obligation, no sales pressure.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22Linear%20Guide%20CNC%20vs%20Dovetail%3A%20The%20Ultimate%20Rigidity%20Comparison%20for%20Technical%20Purchasers%22%20on%20https%3A%2F%2Fcennetic.com%2Flinear-guide-cnc-vs-dovetail%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get Free Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call +86 151 1824 3737</a>
     </div>
   </div>

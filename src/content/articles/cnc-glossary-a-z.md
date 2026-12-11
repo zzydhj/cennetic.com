@@ -640,7 +640,7 @@ sourceId: 7415
   <p>Yes. While designed with beginners in mind, this glossary includes advanced terms such as <strong>GD&amp;T, Kinematic Model, Probing, Nesting, Post-Processor,</strong> and <strong>Pallet Changers</strong> that even experienced machinists and engineers reference regularly. It serves as a comprehensive quick-reference for all skill levels.</p>
 
   <h3 id="what-is-cennetics-warranty-and-return-policy">What is Cennetic’s warranty and return policy?</h3>
-  <p>All CENNETIC equipment comes with a <strong>2-year manufacturer’s warranty</strong> covering defects in materials and workmanship. Returns are supported for confirmed quality issues. We do not support no-reason returns without a verified quality defect. Contact us at <a href="mailto:bella@cennetic.com" rel="noopener">bella@cennetic.com</a> or <a href="tel:+8615118243737" rel="noopener">+86 151 1824 3737</a> for any after-sales support.</p>
+  <p>All CENNETIC equipment comes with a <strong>2-year manufacturer’s warranty</strong> covering defects in materials and workmanship. Returns are supported for confirmed quality issues. We do not support no-reason returns without a verified quality defect. Contact us at <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or <a href="tel:+8615118243737" rel="noopener">+86 151 1824 3737</a> for any after-sales support.</p>
 
   <!-- ===== 11. CTA BOX ===== -->
   <div class="qf-cta-box">
@@ -648,7 +648,7 @@ sourceId: 7415
     <p>CENNETIC has been supplying precision CNC equipment to 750+ customers across Europe, North America, and Southeast Asia since 2010. Talk to our team for a personalized machine recommendation — or just ask us anything about CNC terminology.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Glossary%20A-Z%3A%20Complete%20CNC%20Terminology%20List%20for%20Beginners%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-glossary-a-z%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com" rel="noopener">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com" rel="noopener">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737" rel="noopener">📞 +86 151 1824 3737</a>
     </div>
   </div>

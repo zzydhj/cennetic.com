@@ -353,7 +353,7 @@ sourceId: 7442
     <p>With <strong>15+ years of CNC machining experience</strong> and <strong>750+ customers</strong> across Europe, North America, and Southeast Asia since 2010, Cennetic’s team can help you select, configure, and commission the right spindle for your exact application. All spindles come with a <strong>2-year warranty</strong> and full after-sales support from our Dongguan facility.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Spindle%20Explained%3A%20A%20Beginner's%20Ultimate%20Guide%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-spindle-explained%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call: +86 151 1824 3737</a>
     </div>
   </div>

@@ -173,7 +173,7 @@ sourceId: 2804
 <p>Get a free, no-obligation consultation from Cennetic’s engineering team. Tell us your materials, part sizes, and production volume — we’ll recommend the right machine based on 15 years of experience and 750+ factories served worldwide.</p>
 <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:18px;">
 <a href="/contact-us/" target="_blank" rel="noopener" style="display:inline-block;background:#fff;color:#012760;font-weight:bold;font-size:15px;padding:12px 28px;border-radius:4px;text-decoration:none;">📩 Get Free Consultation</a><br>
-<a href="mailto:bella@cennetic.com" style="display:inline-block;background:transparent;color:#fff;font-weight:bold;font-size:15px;padding:12px 28px;border-radius:4px;text-decoration:none;border:2px solid #fff;">✉️ bella@cennetic.com</a><br>
+<a href="mailto:sales@cenneticcnc.com" style="display:inline-block;background:transparent;color:#fff;font-weight:bold;font-size:15px;padding:12px 28px;border-radius:4px;text-decoration:none;border:2px solid #fff;">✉️ sales@cenneticcnc.com</a><br>
 <a href="tel:+8615118243737" style="display:inline-block;background:transparent;color:#fff;font-weight:bold;font-size:15px;padding:12px 28px;border-radius:4px;text-decoration:none;border:2px solid #fff;">📞 +86 151 1824 3737</a></div>
 </div>
 <p><!-- ===== Author Box ===== --></p>

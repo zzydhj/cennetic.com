@@ -148,6 +148,6 @@ A lighting manufacturer ran 100,000 aluminum heat sinks annually. The Brother Sp
 <p>Still weighing up the Fanuc Robodrill vs Brother Speedio for your shop? <strong>Contact Cennetic today</strong> for a personalized comparison and ROI analysis. Our engineers will help you select the best machine based on your specific parts, volumes, and budget—with no obligation.</p>
 <ul>
 <li>📞 <strong>Phone:</strong> +86 151 1824 3737</li>
-<li>📧 <strong>Email:</strong> <a href="mailto:Bella@cennetic.com">Bella@cennetic.com</a></li>
+<li>📧 <strong>Email:</strong> <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a></li>
 <li>🌐 <strong>More resources:</strong> <a href="/blog/">Browse our CNC machining guides</a> | <a href="/about-us/">Learn about Cennetic’s expertise</a></li>
 </ul>

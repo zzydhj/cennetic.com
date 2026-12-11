@@ -120,7 +120,7 @@ sourceId: 7148
     <p>Stop losing production time to chip conveyor overloads. Invest in Cennetic’s robust CNC machines, engineered for continuous, high-performance machining with smart chip management.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Chip%20Auger%20Alarm%3A%20Fix%20Conveyor%20Overload%20Jams%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-chip-auger-alarm-troubleshooting%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get a Free Quote</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Us</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email Us</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call +86 15118243737</a>
     </div>
   </div>

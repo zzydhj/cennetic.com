@@ -28,7 +28,7 @@ faq:
   - q: Can a hybrid CNC machine repair existing components?
     a: Yes — this is one of the most compelling and often overlooked applications of hybrid CNC machines. Worn or damaged components can be 3D-scanned, the hybrid machine deposits fresh material onto the worn areas via its DED or WAAM additive head, and the component is then re-machined to original dimensional specifications. This is particularly valuable for defense, aerospace, and heavy industry components where replacement parts have long lead times or high costs. Repair via hybrid CNC typically costs 40–60% less than replacement and can be completed in days rather than weeks.
   - q: What is Cennetic’s warranty and support policy on hybrid CNC machines?
-    a: All Cennetic CNC machines — including hybrid models — come with a 2-year warranty covering all major components including the additive deposition head, CNC spindle, and control system. Our team works closely with each client before purchase to ensure the right machine configuration is selected for their specific application — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims, technical support, or application consultation, contact us at bella@cennetic.com or call +86 151 1824 3737.
+    a: All Cennetic CNC machines — including hybrid models — come with a 2-year warranty covering all major components including the additive deposition head, CNC spindle, and control system. Our team works closely with each client before purchase to ensure the right machine configuration is selected for their specific application — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims, technical support, or application consultation, contact us at sales@cenneticcnc.com or call +86 151 1824 3737.
 sourceId: 2867
 ---
 
@@ -137,7 +137,7 @@ sourceId: 2867
   <p>Our engineers — with 15 years of advanced manufacturing experience — can evaluate your specific part requirements and recommend the optimal hybrid or traditional CNC configuration.</p>
   <div class="qf-cta-buttons">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22Hybrid%20CNC%20Machine%20vs%20Traditional%20CNC%3A%20A%20Comprehensive%20Comparison%20for%20R%26D%20Leaders%22%20on%20https%3A%2F%2Fcennetic.com%2Fhybrid-cnc-machine-vs-traditional-cnc%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get Free Application Assessment</a>
-    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Our Engineers</a>
+    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email Our Engineers</a>
   </div>
 </div>
 
@@ -234,7 +234,7 @@ sourceId: 2867
 
 <div class="qf-faq-item">
   <h3 id="what-is-cennetics-warranty-and-support-policy-on-hybrid-cnc-">What is Cennetic’s warranty and support policy on hybrid CNC machines?</h3>
-  <p>All Cennetic CNC machines — including hybrid models — come with a <strong>2-year warranty</strong> covering all major components including the additive deposition head, CNC spindle, and control system. Our team works closely with each client before purchase to ensure the right machine configuration is selected for their specific application — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims, technical support, or application consultation, contact us at <a href="mailto:bella@cennetic.com">bella@cennetic.com</a> or call <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
+  <p>All Cennetic CNC machines — including hybrid models — come with a <strong>2-year warranty</strong> covering all major components including the additive deposition head, CNC spindle, and control system. Our team works closely with each client before purchase to ensure the right machine configuration is selected for their specific application — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims, technical support, or application consultation, contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or call <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
 </div>
 
 <!-- ===== FINAL CTA ===== -->
@@ -243,7 +243,7 @@ sourceId: 2867
   <p>Cennetic has supported 750+ B2B manufacturing operations since 2010. Our engineers will guide you through a custom application analysis — evaluating your part complexity, material requirements, and development timelines to determine whether hybrid CNC is the right investment for your team.</p>
   <div class="qf-cta-buttons">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22Hybrid%20CNC%20Machine%20vs%20Traditional%20CNC%3A%20A%20Comprehensive%20Comparison%20for%20R%26D%20Leaders%22%20on%20https%3A%2F%2Fcennetic.com%2Fhybrid-cnc-machine-vs-traditional-cnc%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get Free Consultation</a>
-    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email: bella@cennetic.com</a>
+    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email: sales@cenneticcnc.com</a>
     <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call: +86 151 1824 3737</a>
   </div>
 </div>

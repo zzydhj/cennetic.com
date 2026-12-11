@@ -199,10 +199,10 @@ sourceId: 7395
   <!-- 10. CTA BOX -->
   <div class="qf-cta-box">
     <h3 id="ready-to-reduce-operator-fatigue-and-improve-part-consistenc">Ready to Reduce Operator Fatigue and Improve Part Consistency?</h3>
-    <p>Talk to Bella and our engineering team — 15 years in CNC manufacturing, 750+ global clients across Europe, North America, and Southeast Asia. Factory direct from Dongguan, China since 2010. Get a free process assessment and find out whether CNC self-optimizing machines are the right fit for your production environment.</p>
+    <p>Talk to our engineering team — 15 years in CNC manufacturing, 750+ global clients across Europe, North America, and Southeast Asia. Factory direct from Dongguan, China since 2010. Get a free process assessment and find out whether CNC self-optimizing machines are the right fit for your production environment.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Self-Optimizing%20Machines%3A%20AI%20%26%20Ergonomics%20Guide%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-self-optimizing-machines%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call +86 151 1824 3737</a>
     </div>
   </div>

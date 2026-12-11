@@ -232,7 +232,7 @@ sourceId: 7360
   <p>Cennetic’s <strong>CNC blockchain quality</strong> system is designed to support compliance with <strong>AS9100</strong> (aerospace), <strong>ISO 13485 / FDA 21 CFR Part 820</strong> (medical devices), <strong>IATF 16949</strong> (automotive), and <strong>ISO 9001:2015</strong> (general manufacturing). Smart contract templates for each standard are included, with customizable quality gate parameters to match your specific process requirements.</p>
 
   <h3 id="what-is-cennetics-warranty-and-return-policy">What is Cennetic’s warranty and return policy?</h3>
-  <p>All CENNETIC hardware comes with a <strong>2-year warranty</strong>. Returns are supported for confirmed quality issues — we do not support no-reason returns for non-defective products. For any quality concerns, contact our team at <a href="mailto:bella@cennetic.com" rel="noopener">bella@cennetic.com</a> or via WhatsApp at <a href="tel:+8615118243737" rel="noopener">+86 15118243737</a>.</p>
+  <p>All CENNETIC hardware comes with a <strong>2-year warranty</strong>. Returns are supported for confirmed quality issues — we do not support no-reason returns for non-defective products. For any quality concerns, contact our team at <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or via WhatsApp at <a href="tel:+8615118243737" rel="noopener">+86 15118243737</a>.</p>
 
   <!-- ⑩ CTA Box -->
   <div class="qf-cta-box">
@@ -240,7 +240,7 @@ sourceId: 7360
     <p class="qf-cta-subtitle">Join 750+ manufacturers worldwide who trust CENNETIC for precision CNC and quality assurance. Schedule a personalized demo with our engineering team in Dongguan — we will show you exactly how CNC blockchain quality can reduce your recall risk, accelerate audits, and strengthen your OEM relationships.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Blockchain%20Quality%3A%20Revolutionizing%20Traceability%20in%20Precision%20Manufacturing%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-blockchain-quality%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Request a Free Demo</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com" rel="noopener">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com" rel="noopener">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737" rel="noopener">Call +86 151 1824 3737</a>
     </div>
   </div>

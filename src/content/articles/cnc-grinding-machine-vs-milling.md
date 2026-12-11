@@ -28,7 +28,7 @@ faq:
   - q: Does Cennetic provide training and support for CNC grinding machines?
     a: Yes — every Cennetic CNC grinding machine purchase includes a comprehensive operator training program covering machine setup, grinding parameter selection for common mold steels, wheel dressing procedures, and preventive maintenance. We also provide ongoing technical support and process optimization services. Our team in Dongguan is available for remote diagnostics and troubleshooting to ensure you achieve consistent results from day one.
   - q: What is Cennetic’s warranty and return policy on CNC grinding machines?
-    a: All Cennetic CNC grinding machines come with a 2-year warranty covering all major components including the spindle, wheel dressing system, and CNC control. Warranty support is provided for confirmed quality defects. Returns without a verified quality issue are not accepted under our refund policy. For warranty claims or technical support, contact us at bella@cennetic.com or call +86 151 1824 3737.
+    a: All Cennetic CNC grinding machines come with a 2-year warranty covering all major components including the spindle, wheel dressing system, and CNC control. Warranty support is provided for confirmed quality defects. Returns without a verified quality issue are not accepted under our refund policy. For warranty claims or technical support, contact us at sales@cenneticcnc.com or call +86 151 1824 3737.
 sourceId: 2871
 ---
 
@@ -129,7 +129,7 @@ sourceId: 2871
 <div class="qf-cta-box">
 <h3 id="not-sure-whether-cnc-grinding-or-milling-is-right-for-your-m">Not Sure Whether CNC Grinding or Milling Is Right for Your Mold Application?</h3>
 <p>Our engineers — with 15 years of precision mold finishing experience — can review your surface finish requirements, material specs, and production volume to recommend the optimal process configuration.</p>
-<div class="qf-cta-buttons"><a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Grinding%20Machine%20vs%20Milling%3A%20Which%20Delivers%20the%20Surface%20Finish%20Your%20Mold%20Shop%20Needs%3F%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-grinding-machine-vs-milling%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get Free Process Consultation</a> <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Our Engineers</a></div>
+<div class="qf-cta-buttons"><a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Grinding%20Machine%20vs%20Milling%3A%20Which%20Delivers%20the%20Surface%20Finish%20Your%20Mold%20Shop%20Needs%3F%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-grinding-machine-vs-milling%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get Free Process Consultation</a> <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email Our Engineers</a></div>
 </div>
 <!-- ===== 5. USE CASES ===== -->
 <h2 id="4-when-a-cnc-grinding-machine-delivers-maximum-roi-real-worl">4. When a CNC Grinding Machine Delivers Maximum ROI: Real-World Use Cases</h2>
@@ -200,13 +200,13 @@ sourceId: 2871
 </div>
 <div class="qf-faq-item">
 <h3 id="what-is-cennetics-warranty-and-return-policy-on-cnc-grinding">What is Cennetic’s warranty and return policy on CNC grinding machines?</h3>
-<p>All Cennetic CNC grinding machines come with a <strong>2-year warranty</strong> covering all major components including the spindle, wheel dressing system, and CNC control. Warranty support is provided for confirmed quality defects. Returns without a verified quality issue are not accepted under our refund policy. For warranty claims or technical support, contact us at <a href="mailto:bella@cennetic.com">bella@cennetic.com</a> or call <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
+<p>All Cennetic CNC grinding machines come with a <strong>2-year warranty</strong> covering all major components including the spindle, wheel dressing system, and CNC control. Warranty support is provided for confirmed quality defects. Returns without a verified quality issue are not accepted under our refund policy. For warranty claims or technical support, contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or call <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
 </div>
 <!-- ===== 10. FINAL CTA ===== -->
 <div class="qf-cta-box">
 <h3 id="ready-to-eliminate-manual-polishing-and-elevate-your-mold-fi">Ready to Eliminate Manual Polishing and Elevate Your Mold Finishing?</h3>
 <p>Cennetic has supplied precision CNC grinding solutions to 750+ mold shops and manufacturing operations since 2010. Our engineers will help you determine the right grinding configuration for your materials, tolerances, and production volume — and calculate your exact polishing labor savings.</p>
-<div class="qf-cta-buttons"><a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Grinding%20Machine%20vs%20Milling%3A%20Which%20Delivers%20the%20Surface%20Finish%20Your%20Mold%20Shop%20Needs%3F%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-grinding-machine-vs-milling%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get Free Consultation</a> <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email: bella@cennetic.com</a> <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call: +86 151 1824 3737</a></div>
+<div class="qf-cta-buttons"><a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Grinding%20Machine%20vs%20Milling%3A%20Which%20Delivers%20the%20Surface%20Finish%20Your%20Mold%20Shop%20Needs%3F%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-grinding-machine-vs-milling%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get Free Consultation</a> <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email: sales@cenneticcnc.com</a> <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call: +86 151 1824 3737</a></div>
 </div>
 <!-- ===== 11. AUTHOR BOX ===== -->
 

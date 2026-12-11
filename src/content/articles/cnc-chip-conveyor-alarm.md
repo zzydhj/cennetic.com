@@ -178,7 +178,7 @@ sourceId: 7108
 <p>A: The highest-impact preventive actions are: (1) weekly sensor cleaning to eliminate false alarms, (2) monthly torque threshold calibration matched to your actual chip load, and (3) optimising chip breaker geometry in your CAM program to produce shorter chips — this single change can reduce auger jam frequency by 50–70% for difficult materials like stainless steel and titanium.</p>
 
 <h3 id="q-does-cennetic-offer-remote-diagnostics-support">Q: Does Cennetic offer remote diagnostics support?</h3>
-<p>A: Yes. Cennetic’s engineering team can connect to your machine’s PLC via secure remote access to analyse conveyor drive data, identify alarm root causes, and recommend parameter changes — typically resolving recurring faults within 24–48 hours without requiring an on-site visit. Contact us at <a href="mailto:bella@cennetic.com" rel="noopener">bella@cennetic.com</a> to arrange a session.</p>
+<p>A: Yes. Cennetic’s engineering team can connect to your machine’s PLC via secure remote access to analyse conveyor drive data, identify alarm root causes, and recommend parameter changes — typically resolving recurring faults within 24–48 hours without requiring an on-site visit. Contact us at <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> to arrange a session.</p>
 
 <!-- 11. CTA -->
 <div class="qf-cta-box">
@@ -186,7 +186,7 @@ sourceId: 7108
   <p class="qf-cta-sub">Cennetic has helped 750+ manufacturers across Europe, North America and Southeast Asia eliminate recurring auger jam and overload faults. Get a free consultation from our engineers today.</p>
   <div class="qf-cta-buttons">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Chip%20Conveyor%20Alarm%3A%20How%20to%20Diagnose%20and%20Resolve%20Auger%20Jam%20Errors%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-chip-conveyor-alarm%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Consultation</a>
-    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com" rel="noopener">Email bella@cennetic.com</a>
+    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com" rel="noopener">Email our team@cennetic.com</a>
     <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737" rel="noopener">Call +86 151 1824 3737</a>
   </div>
 </div>

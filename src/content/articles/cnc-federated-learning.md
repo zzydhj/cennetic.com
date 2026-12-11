@@ -257,7 +257,7 @@ sourceId: 7364
   <p>Join 750+ manufacturers worldwide who trust Cennetic for intelligent CNC solutions. Request a free feasibility assessment and let our engineers design a pilot CNC federated learning deployment tailored to your factory network.</p>
   <div class="qf-cta-btns">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Federated%20Learning%3A%20Revolutionize%20Collaborative%20Optimization%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-federated-learning%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Request Free Assessment</a>
-    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Bella Directly</a>
+    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>
     <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call +86 151 1824 3737</a>
   </div>
 </div>

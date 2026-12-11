@@ -217,7 +217,7 @@ sourceId: 7562
   <p>Routine maintenance includes cleaning the pallet receiver, checking hydraulic fluid levels monthly, and inspecting seals every 6 months. Cennetic’s APCs feature sealed bearings and self-lubricating bushings for low-maintenance operation, with a Mean Time Between Failures (MTBF) exceeding 10,000 hours. Most customers complete a 15-minute weekly inspection and a full service annually.</p>
 
   <h3 id="what-is-cennetics-warranty-and-return-policy">What is Cennetic’s warranty and return policy?</h3>
-  <p>All Cennetic CNC APC systems come with a <strong>2-year warranty</strong> covering manufacturing defects and component failures. Returns are supported in cases of confirmed quality issues. Please note that returns without a quality-related reason are not accepted. For warranty claims or quality concerns, contact <a href="mailto:bella@cennetic.com" rel="noopener">bella@cennetic.com</a> directly.</p>
+  <p>All Cennetic CNC APC systems come with a <strong>2-year warranty</strong> covering manufacturing defects and component failures. Returns are supported in cases of confirmed quality issues. Please note that returns without a quality-related reason are not accepted. For warranty claims or quality concerns, contact <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> directly.</p>
 
   <h3 id="how-do-i-choose-the-right-number-of-pallets-for-my-shop">How do I choose the right number of pallets for my shop?</h3>
   <p>As a general guide: a <strong>2-pallet APC</strong> suits shops running single-shift operations with moderate changeover frequency. A <strong>4–6 pallet system</strong> is ideal for shops targeting lights-out machining for 8–12 hours. A <strong>pallet pool of 8–10</strong> is recommended for 24/7 high-volume production. Cennetic offers free consultation to analyze your production requirements and recommend the optimal configuration.</p>
@@ -228,7 +228,7 @@ sourceId: 7562
     <p>Join 750+ manufacturers worldwide who trust Cennetic’s CNC APC systems. Get a free consultation and customized quote from our team in Dongguan — 15 years of CNC expertise, 2-year warranty included.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20APC%20Explained%3A%20What%20Is%20an%20Automatic%20Pallet%20Changer%20and%20Why%20You%20Need%20One%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-apc-explained%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Quote</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com" rel="noopener">Email Bella</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com" rel="noopener">Email our team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737" rel="noopener">Call +86 151 1824 3737</a>
     </div>
   </div>

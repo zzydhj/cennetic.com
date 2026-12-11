@@ -200,7 +200,7 @@ sourceId: 7566
 <p>Yes. Cennetic’s hinged belt conveyors feature a perforated belt that allows coolant to drain back into the machine sump during chip transport. For high-pressure or high-volume coolant applications, we offer an integrated drum filter or paper band filtration system that removes fine swarf particles before the coolant is recirculated — extending coolant service life and protecting pump components.</p>
 
 <h3 id="what-is-cennetics-warranty-and-return-policy">What is Cennetic’s warranty and return policy?</h3>
-<p>All Cennetic chip conveyors carry a <strong>2-year warranty</strong> covering manufacturing defects and component failures under normal operating conditions. Returns are supported for confirmed quality issues — we do not accept no-reason returns for correctly specified and undamaged units. For warranty claims or technical support, contact <a href="mailto:bella@cennetic.com" rel="noopener">bella@cennetic.com</a>.</p>
+<p>All Cennetic chip conveyors carry a <strong>2-year warranty</strong> covering manufacturing defects and component failures under normal operating conditions. Returns are supported for confirmed quality issues — we do not accept no-reason returns for correctly specified and undamaged units. For warranty claims or technical support, contact <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a>.</p>
 
 <!-- 11. CTA -->
 <div class="qf-cta-box">
@@ -208,7 +208,7 @@ sourceId: 7566
   <p class="qf-cta-sub">Cennetic has helped 750+ manufacturers across Europe, North America, and Southeast Asia automate chip removal and reclaim lost production hours. Get a free conveyor recommendation from our engineers — no obligation.</p>
   <div class="qf-cta-buttons">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Chip%20Conveyor%20Explained%3A%20The%20Beginner's%20Complete%20Guide%20to%20Chip%20Removal%20Systems%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-chip-conveyor-explained%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Consultation</a>
-    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com" rel="noopener">Email bella@cennetic.com</a>
+    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com" rel="noopener">Email our team@cennetic.com</a>
     <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737" rel="noopener">Call +86 151 1824 3737</a>
   </div>
 </div>

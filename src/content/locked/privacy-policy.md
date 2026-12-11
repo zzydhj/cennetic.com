@@ -16,7 +16,7 @@ isListing: false
 <p><strong>Last updated: October 2026.</strong> This policy explains what information cennetic.com collects and how it is used. cennetic.com is a static product brochure and inquiry website operated by <strong>Guangdong Cennetic Intelligent Equipment Co., Ltd.</strong> ("Cennetic", "we", "us") — it has no user accounts, no comments and no online checkout.</p>
 
 <h2 id="who-we-are">Who we are</h2>
-<p>Data controller: Guangdong Cennetic Intelligent Equipment Co., Ltd., Dalingshan Town, Dongguan, Guangdong, China. Questions about this policy can be sent to <a href="mailto:bella@cennetic.com">bella@cennetic.com</a> or WhatsApp <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
+<p>Data controller: Guangdong Cennetic Intelligent Equipment Co., Ltd., Dalingshan Town, Dongguan, Guangdong, China. Questions about this policy can be sent to <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or WhatsApp <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
 
 <h2 id="information-we-collect">Information we collect</h2>
 <ul>
@@ -52,7 +52,7 @@ isListing: false
 <p>We use reasonable technical and organisational measures to protect information. No method of transmission over the internet is completely secure, so we cannot guarantee absolute security.</p>
 
 <h2 id="your-rights">Your rights</h2>
-<p>You can ask us to access, correct or delete the personal information you have sent us by emailing <a href="mailto:bella@cennetic.com">bella@cennetic.com</a>. We will respond within a reasonable period. You can also opt out of analytics through your browser settings or Google's analytics opt-out tools.</p>
+<p>You can ask us to access, correct or delete the personal information you have sent us by emailing <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a>. We will respond within a reasonable period. You can also opt out of analytics through your browser settings or Google's analytics opt-out tools.</p>
 
 <h2 id="children">Children</h2>
 <p>The site is intended for business users and is not directed at children under 16. We do not knowingly collect their data.</p>
@@ -62,7 +62,7 @@ isListing: false
 
 <h2 id="contact">Contact</h2>
 <ul>
-    <li>📧 Email: <a href="mailto:bella@cennetic.com">bella@cennetic.com</a></li>
+    <li>📧 Email: <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a></li>
     <li>📞 Phone / WhatsApp: <a href="tel:+8615118243737">+86 151 1824 3737</a></li>
     <li>🏭 Address: Dalingshan Town, Dongguan, Guangdong, China</li>
 </ul>

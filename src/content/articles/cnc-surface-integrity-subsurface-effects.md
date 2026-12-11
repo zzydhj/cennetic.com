@@ -123,7 +123,7 @@ sourceId: 7229
 <h2 id="take-control-of-your-surface-integrity-today">Take Control of Your Surface Integrity Today</h2>
 <p>Don’t let hidden subsurface defects compromise your components. Get a personalized surface integrity audit and see how Cennetic’s machining can improve your part reliability.</p>
 <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Surface%20Integrity%3A%20The%20Hidden%20Subsurface%20Effects%20Every%20Process%20Engineer%20Must%20Master%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-surface-integrity-subsurface-effects%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Request a Consultation</a>
-<a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email bella@cennetic.com</a>
+<a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our team@cennetic.com</a>
 <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call +86 151 1824 3737</a>
 </div>
 

@@ -310,7 +310,7 @@ sourceId: 7463
     <p>Our engineering team — with 15+ years of CNC machining experience — can help you calculate the correct chip load for your specific material, tool, and tolerance requirements. <strong>750+ customers</strong> across Europe, North America, and Southeast Asia trust Cennetic for precision results. All machines come with a <strong>2-year warranty</strong> and full after-sales support.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Chip%20Load%3A%20Feed%20Per%20Tooth%20Guide%20for%20Beginners%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-chip-load-guide%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call: +86 151 1824 3737</a>
     </div>
   </div>

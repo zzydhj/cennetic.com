@@ -124,7 +124,7 @@ sourceId: 7324
     <p>Don’t let measurement variation undermine your precision machining. Partner with Cennetic for reliable equipment backed by a <strong>2-Year Warranty</strong>. (Note: We support refunds for any quality issues, ensuring your investment is safe).</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22Master%20CNC%20Measurement%20System%20Analysis%20%26%20Gauge%20R%26R%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-measurement-system-analysis%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get a Free Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Us</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email Us</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call +86 15118243737</a>
     </div>
   </div>

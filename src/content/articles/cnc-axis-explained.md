@@ -303,7 +303,7 @@ sourceId: 7445
 
   <h3 id="what-is-the-warranty-and-return-policy-for-cennetic-axis">What is the warranty and return policy for Cennetic axis systems?</h3>
   <p>
-    All Cennetic CNC machines and axis systems come with a <strong>2-year warranty</strong> covering manufacturing defects and premature component failure under normal operating conditions. In the event of a confirmed quality issue, we support full repair, replacement, or refund. Please note that returns are not accepted for non-quality reasons — our team conducts thorough pre-shipment inspection and functional testing on every machine to ensure it meets specification before dispatch. For any warranty or technical enquiry, contact Bella directly at <a href="mailto:bella@cennetic.com" rel="noopener">bella@cennetic.com</a> or <a href="tel:+8615118243737" rel="noopener">+86 151 1824 3737</a>.
+    All Cennetic CNC machines and axis systems come with a <strong>2-year warranty</strong> covering manufacturing defects and premature component failure under normal operating conditions. In the event of a confirmed quality issue, we support full repair, replacement, or refund. Please note that returns are not accepted for non-quality reasons — our team conducts thorough pre-shipment inspection and functional testing on every machine to ensure it meets specification before dispatch. For any warranty or technical enquiry, contact our team at <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or <a href="tel:+8615118243737" rel="noopener">+86 151 1824 3737</a>.
   </p>
 
   <!-- 11. CTA BOX -->
@@ -312,7 +312,7 @@ sourceId: 7445
     <p>With <strong>15+ years of CNC machining expertise</strong> and <strong>750+ customers</strong> across Europe, North America, and Southeast Asia since 2010, Cennetic’s engineering team can review your part family and recommend the optimal axis configuration for your application and budget. All machines come with a <strong>2-year warranty</strong> and full commissioning support from our Dongguan facility.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Axis%20Explained%3A%20Linear%20%26%20Rotary%20Axes%20Beginner%20Guide%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-axis-explained%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Axis Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call: +86 151 1824 3737</a>
     </div>
   </div>

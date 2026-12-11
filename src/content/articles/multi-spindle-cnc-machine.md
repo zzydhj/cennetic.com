@@ -125,7 +125,7 @@ sourceId: 2844
   <p>Get a free, customized ROI projection from Cennetic’s engineers—based on your actual production volume and part specifications. Trusted by 750+ manufacturers across the US, Europe, and Southeast Asia since 2010.</p>
   <div class="qf-cta-buttons">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22Multi-Spindle%20CNC%20Machine%3A%20The%20Ultimate%20Production%20Efficiency%20Showdown%22%20on%20https%3A%2F%2Fcennetic.com%2Fmulti-spindle-cnc-machine%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">📋 Request Free Consultation</a>
-    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">✉️ bella@cennetic.com</a>
+    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">✉️ sales@cenneticcnc.com</a>
     <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">📞 +86 151 1824 3737</a>
   </div>
 </div>

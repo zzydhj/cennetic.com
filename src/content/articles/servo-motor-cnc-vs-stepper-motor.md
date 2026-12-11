@@ -198,15 +198,15 @@ sourceId: 2879
   <p>For large-format routers, servo motors are strongly recommended. The longer travel distances amplify any step-loss errors, and the higher inertia of a large gantry demands consistent torque that steppers cannot maintain at speed. The majority of industrial 4×8 production routers use servo systems exclusively for this reason.</p>
 
   <h3 id="q6-what-is-cennetics-warranty-and-return-policy">Q6: What is Cennetic’s warranty and return policy?</h3>
-  <p>All Cennetic CNC systems come with a <strong>2-year warranty</strong> covering manufacturing defects and component failures. Refunds are supported for verified quality issues. We do not offer no-reason returns, but our technical team is available to resolve any performance concerns before a return is considered. Contact us at <a href="mailto:bella@cennetic.com">bella@cennetic.com</a> or <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
+  <p>All Cennetic CNC systems come with a <strong>2-year warranty</strong> covering manufacturing defects and component failures. Refunds are supported for verified quality issues. We do not offer no-reason returns, but our technical team is available to resolve any performance concerns before a return is considered. Contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
 
   <!-- 10. CTA Box -->
   <div class="qf-cta-box">
     <h2 id="ready-to-upgrade-to-servo-motor-cnc">Ready to Upgrade to Servo Motor CNC?</h2>
-    <p>Whether you’re a DIY enthusiast or running a small production facility, Cennetic’s servo motor kits deliver the precision, torque, and reliability your work demands. Get a free consultation with Bella and our engineering team — we’ll recommend the exact servo system for your machine size, material, and budget.</p>
+    <p>Whether you’re a DIY enthusiast or running a small production facility, Cennetic’s servo motor kits deliver the precision, torque, and reliability your work demands. Get a free consultation with our engineering team — we’ll recommend the exact servo system for your machine size, material, and budget.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22Servo%20Motor%20CNC%20vs%20Stepper%20Motor%20CNC%3A%20Precision%20and%20Torque%20Showdown%22%20on%20https%3A%2F%2Fcennetic.com%2Fservo-motor-cnc-vs-stepper-motor%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get Free Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call +86 151 1824 3737</a>
     </div>
   </div>

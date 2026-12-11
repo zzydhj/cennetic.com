@@ -317,7 +317,7 @@ END PGM DRILL_PROG MM</code></pre>
     <p>Get a custom CNC post processor built specifically for your machine and controller — backed by 15 years of experience, 750+ global customers, and a 2-year warranty. Free consultation and post verification for new customers.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Post%20Processor%20Explained%3A%20Beginner's%20Complete%20Guide%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-post-processor-explained%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get Free Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call: +86 151 1824 3737</a>
     </div>
   </div>

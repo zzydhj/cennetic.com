@@ -313,7 +313,7 @@ sourceId: 7438
   <p>The terms are often used interchangeably. Technically, a <strong>CNC controller</strong> refers to the core processing board and software that interprets G-code and calculates motion. A <strong>CNC control unit</strong> is the complete assembled system — including the controller board, power supply, I/O boards, servo interfaces, and operator panel. CENNETIC offers both integrated control units and modular controller boards for custom integration.</p>
 
   <h3 id="can-i-retrofit-an-old-cnc-machine-with-a-new-controller">Can I retrofit an old CNC machine with a new controller?</h3>
-  <p>Yes — retrofitting is one of the most cost-effective ways to modernize older machines. CENNETIC provides retrofit kits with adapters compatible with common servo motor brands including Yaskawa, Mitsubishi, and Delta. Many customers have upgraded machines from the 1990s to modern performance levels at a fraction of the cost of a new machine. We recommend a compatibility assessment before purchase — contact our technical team at <a href="mailto:bella@cennetic.com" rel="noopener">bella@cennetic.com</a> for a free evaluation.</p>
+  <p>Yes — retrofitting is one of the most cost-effective ways to modernize older machines. CENNETIC provides retrofit kits with adapters compatible with common servo motor brands including Yaskawa, Mitsubishi, and Delta. Many customers have upgraded machines from the 1990s to modern performance levels at a fraction of the cost of a new machine. We recommend a compatibility assessment before purchase — contact our technical team at <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> for a free evaluation.</p>
 
   <h3 id="which-cnc-controller-type-is-best-for-beginners">Which CNC controller type is best for beginners?</h3>
   <p>For beginners machining metals, a <strong>closed-loop controller</strong> with an intuitive touchscreen HMI offers the best balance of accuracy and ease of use. Look for built-in tutorials, plain-language alarm messages (not just error codes), and responsive manufacturer support. Avoid open-loop controllers for metal cutting — missed steps cause undetected dimensional errors that can scrap entire batches.</p>
@@ -325,7 +325,7 @@ sourceId: 7438
   <p>Look-ahead is the number of upcoming G-code blocks the controller pre-reads to calculate smooth velocity transitions before corners and direction changes. A controller with 20 look-ahead blocks must decelerate sharply at every corner, leaving marks and increasing cycle time. A controller with 1,000 look-ahead blocks maintains near-constant velocity through complex contours — dramatically improving surface finish and throughput on mold and aerospace work.</p>
 
   <h3 id="what-is-cennetics-warranty-and-return-policy">What is Cennetic’s warranty and return policy?</h3>
-  <p>All CENNETIC CNC controllers and machines come with a <strong>2-year manufacturer’s warranty</strong> covering defects in materials and workmanship. Returns are supported for confirmed quality issues. We do not support no-reason returns without a verified quality defect. For after-sales support, contact <a href="mailto:bella@cennetic.com" rel="noopener">bella@cennetic.com</a> or call <a href="tel:+8615118243737" rel="noopener">+86 151 1824 3737</a>.</p>
+  <p>All CENNETIC CNC controllers and machines come with a <strong>2-year manufacturer’s warranty</strong> covering defects in materials and workmanship. Returns are supported for confirmed quality issues. We do not support no-reason returns without a verified quality defect. For after-sales support, contact <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or call <a href="tel:+8615118243737" rel="noopener">+86 151 1824 3737</a>.</p>
 
   <!-- ===== 13. CTA BOX ===== -->
   <div class="qf-cta-box">
@@ -333,7 +333,7 @@ sourceId: 7438
     <p>CENNETIC has supplied CNC equipment to 750+ customers across Europe, North America, and Southeast Asia since 2010. Our team will assess your application and recommend the right controller type — at no cost. Get in touch today.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Controller%20Explained%3A%20Types%2C%20Functions%2C%20and%20How%20to%20Choose%20the%20Right%20One%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-controller-explained%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com" rel="noopener">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com" rel="noopener">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737" rel="noopener">📞 +86 151 1824 3737</a>
     </div>
   </div>

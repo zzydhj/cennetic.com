@@ -26,7 +26,7 @@ faq:
   - q: How do I maintain a small CNC machine?
     a: 'Maintenance is straightforward: keep linear ways lubricated, clean chips after each session, and periodically check belt tension and spindle runout. Many small CNCs use sealed bearings that require minimal attention. Cennetic provides a detailed maintenance guide with every purchase, and our support team is available for remote troubleshooting via email or video call.'
   - q: What is Cennetic’s warranty and return policy?
-    a: All Cennetic small CNC machines come with a 2-year warranty covering all major components. Our team works closely with each client before purchase to ensure the right machine configuration is matched to their specific needs — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims or technical issues, contact us at bella@cennetic.com or call +86 151 1824 3737.
+    a: All Cennetic small CNC machines come with a 2-year warranty covering all major components. Our team works closely with each client before purchase to ensure the right machine configuration is matched to their specific needs — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims or technical issues, contact us at sales@cenneticcnc.com or call +86 151 1824 3737.
   - q: Does Cennetic ship to Europe and Southeast Asia?
     a: Yes. Cennetic, headquartered in Daling Mountain Town, Dongguan, Guangdong, China, exports primarily to Europe, North America, and Southeast Asia. We handle international logistics, provide CE-certified documentation for EU import, and offer on-site commissioning support in major markets. Spare parts are dispatched from our Dongguan facility with fast international shipping.
 sourceId: 2855
@@ -141,7 +141,7 @@ sourceId: 2855
   <p>Tell us your space, budget, and production goals — our experts will recommend the best small CNC machine for your needs, at no cost.</p>
   <div class="qf-cta-buttons">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22Small%20CNC%20Machine%3A%20The%20Ultimate%20Space%20and%20Budget%20Solution%20for%20Small%20Workshops%22%20on%20https%3A%2F%2Fcennetic.com%2Fsmall-cnc-machine-small-workshop-guide%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get Free Recommendation</a>
-    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Us</a>
+    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email Us</a>
   </div>
 </div>
 
@@ -228,7 +228,7 @@ sourceId: 2855
 
 <div class="qf-faq-item">
   <h3 id="what-is-cennetics-warranty-and-return-policy">What is Cennetic’s warranty and return policy?</h3>
-  <p>All Cennetic small CNC machines come with a <strong>2-year warranty</strong> covering all major components. Our team works closely with each client before purchase to ensure the right machine configuration is matched to their specific needs — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims or technical issues, contact us at <a href="mailto:bella@cennetic.com">bella@cennetic.com</a> or call <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
+  <p>All Cennetic small CNC machines come with a <strong>2-year warranty</strong> covering all major components. Our team works closely with each client before purchase to ensure the right machine configuration is matched to their specific needs — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims or technical issues, contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or call <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
 </div>
 
 <div class="qf-faq-item">
@@ -242,7 +242,7 @@ sourceId: 2855
   <p>Don’t let space or budget hold back your business. Contact Cennetic today for a free consultation — our team, with 15 years of CNC industry experience, will help you find the right compact machine for your production goals.</p>
   <div class="qf-cta-buttons">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22Small%20CNC%20Machine%3A%20The%20Ultimate%20Space%20and%20Budget%20Solution%20for%20Small%20Workshops%22%20on%20https%3A%2F%2Fcennetic.com%2Fsmall-cnc-machine-small-workshop-guide%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get Free Consultation</a>
-    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email: bella@cennetic.com</a>
+    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email: sales@cenneticcnc.com</a>
     <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call: +86 151 1824 3737</a>
   </div>
 </div>

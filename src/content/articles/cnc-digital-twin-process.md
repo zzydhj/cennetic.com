@@ -206,7 +206,7 @@ sourceId: 7348
   <p>The CNC digital twin process is compatible with all major CNC controller brands including <strong>FANUC, Siemens, Mitsubishi, SYNTEC, and LNC</strong>. Custom controller integration is available upon request through our Dongguan engineering team.</p>
 
   <h3 id="what-is-cennetics-warranty-and-return-policy">What is Cennetic’s warranty and return policy?</h3>
-  <p>All CENNETIC equipment comes with a <strong>2-year warranty</strong>. Returns are supported for confirmed quality issues — we do not support no-reason returns for non-defective products. For any quality concerns, contact our team at <a href="mailto:bella@cennetic.com" rel="noopener">bella@cennetic.com</a> or via WhatsApp at <a href="tel:+8615118243737" rel="noopener">+86 15118243737</a>.</p>
+  <p>All CENNETIC equipment comes with a <strong>2-year warranty</strong>. Returns are supported for confirmed quality issues — we do not support no-reason returns for non-defective products. For any quality concerns, contact our team at <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or via WhatsApp at <a href="tel:+8615118243737" rel="noopener">+86 15118243737</a>.</p>
 
   <h3 id="which-industries-and-regions-does-cennetic-serve">Which industries and regions does CENNETIC serve?</h3>
   <p>CENNETIC serves customers across <strong>aerospace, automotive, electronics, medical devices, and precision contract manufacturing</strong> sectors. Our primary export markets include <strong>Europe</strong> (Germany, UK, Italy, France), <strong>North America</strong> (USA, Canada, Mexico), and <strong>Southeast Asia</strong> (Vietnam, Thailand, Malaysia, Indonesia). With 750+ global customers since 2010, we have deep experience in the regulatory and quality requirements of each region.</p>
@@ -217,7 +217,7 @@ sourceId: 7348
     <p class="qf-cta-subtitle">Join 750+ manufacturers worldwide who trust CENNETIC. Schedule a personalized demo with our engineering team in Dongguan — we’ll show you exactly how the CNC digital twin process can reduce your costs, improve quality, and accelerate time-to-market.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Digital%20Twin%20Process%3A%20Transform%20Your%20Machining%20Operations%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-digital-twin-process%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Request a Free Demo</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com" rel="noopener">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com" rel="noopener">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737" rel="noopener">Call +86 151 1824 3737</a>
     </div>
   </div>

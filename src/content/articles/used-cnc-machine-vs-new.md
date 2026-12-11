@@ -148,7 +148,7 @@ A Dutch manufacturer of oilfield valve bodies needed to machine 316 stainless st
 <h3 id="4-should-i-buy-a-used-cnc-machine-from-an-auction-or-a-deale">4. Should I buy a used CNC machine from an auction or a dealer?</h3>
 <p>Auctions can offer lower prices but come with no warranty and no inspection history — a significant risk for precision machines. Reputable dealers typically provide a 30–90 day warranty, inspection reports, and sometimes installation support. For budget-conscious buyers, a dealer purchase significantly reduces the risk of expensive surprises in the first months of operation.</p>
 <h3 id="5-does-cennetic-sell-used-cnc-machines">5. Does Cennetic sell used CNC machines?</h3>
-<p>Cennetic specializes in manufacturing and selling new CNC machines, including CNC lathes, vertical machining centers, horizontal machining centers, and turning centers. We do not sell used equipment. However, our team is happy to provide an objective consultation to help you evaluate whether a new Cennetic machine or a used alternative better fits your budget and production needs. Contact us at <a href="mailto:bella@cennetic.com">bella@cennetic.com</a> or <a href="tel:+8615118243737">+86 15118243737</a>.</p>
+<p>Cennetic specializes in manufacturing and selling new CNC machines, including CNC lathes, vertical machining centers, horizontal machining centers, and turning centers. We do not sell used equipment. However, our team is happy to provide an objective consultation to help you evaluate whether a new Cennetic machine or a used alternative better fits your budget and production needs. Contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or <a href="tel:+8615118243737">+86 15118243737</a>.</p>
 <h3 id="6-what-should-i-inspect-before-buying-a-used-cnc-machine">6. What should I inspect before buying a used CNC machine?</h3>
 <p>A thorough pre-purchase inspection should include: spindle runout and bearing condition, ball screw backlash on all axes, linear guide wear, control system diagnostics, coolant and lubrication system condition, and a test cut to verify positioning accuracy. If you cannot perform this inspection yourself, hire a qualified CNC technician or consider buying new to eliminate the risk entirely.</p>
 <h2 id="why-choose-cennetic-for-your-new-cnc-machine">Why Choose Cennetic for Your New CNC Machine?</h2>
@@ -157,7 +157,7 @@ A Dutch manufacturer of oilfield valve bodies needed to machine 316 stainless st
 <h2 id="ready-to-make-the-right-decision-contact-cennetic-today">Ready to Make the Right Decision? Contact Cennetic Today</h2>
 <p>Whether you’re still weighing a <strong>used CNC machine vs new</strong> or ready to invest in a reliable new machine, our team is here to help you make a confident, data-driven decision. Get a free consultation and personalized cost-benefit analysis tailored to your production needs.</p>
 <ul>
-<li>📧 Email: <a href="mailto:bella@cennetic.com">bella@cennetic.com</a></li>
+<li>📧 Email: <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a></li>
 <li>📞 Phone / WhatsApp: <a href="tel:+8615118243737">+86 15118243737</a></li>
 <li>🌐 Website: <a href="/" target="_blank" rel="noopener">cennetic.com</a></li>
 <li>📋 <a href="/contact-us/" target="_blank" rel="noopener">Fill out our contact form for a free quote →</a></li>

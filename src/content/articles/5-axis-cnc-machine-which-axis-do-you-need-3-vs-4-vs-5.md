@@ -25,7 +25,7 @@ sourceId: 2800
 <div style="flex-shrink:0;width:64px;height:64px;border-radius:50%;background:#1a3c8f;display:flex;align-items:center;justify-content:center;color:#fff;font-size:26px;font-weight:700;">B</div>
 <div>
 <p style="margin:0 0 4px 0;font-weight:700;font-size:16px;color:#1a3c8f;">Written by Bella &nbsp;|&nbsp; Founder, <a href="/" style="color:#1a3c8f;">CENNETIC.COM</a></p>
-<p style="margin:0;font-size:14px;color:#444;">Bella has 15+ years of hands-on experience in CNC machining equipment, based in Dongguan, Guangdong, China. Since founding Cennetic CNC in 2010, she has helped 750+ manufacturers across Europe, North America, and Southeast Asia select and deploy the right machining solutions. Questions? Reach her at <a href="mailto:bella@cennetic.com" style="color:#1a3c8f;">bella@cennetic.com</a> or <a href="tel:+8615118243737" style="color:#1a3c8f;">+86 151 1824 3737</a>.</p>
+<p style="margin:0;font-size:14px;color:#444;">Bella has 15+ years of hands-on experience in CNC machining equipment, based in Dongguan, Guangdong, China. Since founding Cennetic CNC in 2010, she has helped 750+ manufacturers across Europe, North America, and Southeast Asia select and deploy the right machining solutions. Questions? Reach us at <a href="mailto:sales@cenneticcnc.com" style="color:#1a3c8f;">sales@cenneticcnc.com</a> or <a href="tel:+8615118243737" style="color:#1a3c8f;">+86 151 1824 3737</a>.</p>
 </div>
 </div>
 <p><!-- ========== INTRO ========== --></p>
@@ -173,7 +173,7 @@ The machine base is made of Meehanite cast iron, stress-relieved for stability. 
 <h3 style="color:#fff;margin-top:0;" id="get-in-touch-with-cennetic-cnc">📞 Get in Touch with Cennetic CNC</h3>
 <ul style="list-style:none;padding:0;margin:0 0 18px 0;line-height:2;">
 <li>🌐 Website: <a href="/" style="color:#93c5fd;">https://www.cennetic.com/</a></li>
-<li>📧 Email: <a href="mailto:bella@cennetic.com" style="color:#93c5fd;">bella@cennetic.com</a></li>
+<li>📧 Email: <a href="mailto:sales@cenneticcnc.com" style="color:#93c5fd;">sales@cenneticcnc.com</a></li>
 <li>📱 Phone / WhatsApp: <a href="tel:+8615118243737" style="color:#93c5fd;">+86 151 1824 3737</a></li>
 <li>📍 Location: Daliang Mountain Town, Dongguan, Guangdong, China</li>
 </ul>

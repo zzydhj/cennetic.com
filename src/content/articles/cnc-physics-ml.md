@@ -124,7 +124,7 @@ sourceId: 7352
     <p>Get a free feasibility study from Cennetic’s engineers. We respond within 24 hours. Serving clients across the USA, Europe, and Southeast Asia since 2010.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Physics%20ML%3A%20Revolutionizing%20Machining%20with%20Physics-Informed%20Machine%20Learning%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-physics-ml%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get Free Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com" rel="noopener">Email Bella</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com" rel="noopener">Email our team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737" rel="noopener">+86 151 1824 3737</a>
     </div>
   </div>

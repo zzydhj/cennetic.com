@@ -215,7 +215,7 @@ sourceId: 7411
   <p>The dedicated <strong>Beginner Mode</strong> strips the interface down to three steps: Load Part → View → Simulate. Potential issues are flagged in plain language rather than cryptic alarm codes. Most users report successfully running their first job after just <strong>one hour of guided practice</strong>. CENNETIC also includes free onboarding sessions for every buyer.</p>
 
   <h3 id="what-is-the-warranty-and-return-policy">What is the warranty and return policy?</h3>
-  <p>All Cennetic CNC holographic displays come with a <strong>2-year manufacturer’s warranty</strong> covering defects in materials and workmanship. Returns are supported for confirmed quality issues. We do not support no-reason returns without a verified quality defect. For any concerns, contact our team at <a href="mailto:bella@cennetic.com" rel="noopener">bella@cennetic.com</a> or call <a href="tel:+8615118243737" rel="noopener">+86 151 1824 3737</a>.</p>
+  <p>All Cennetic CNC holographic displays come with a <strong>2-year manufacturer’s warranty</strong> covering defects in materials and workmanship. Returns are supported for confirmed quality issues. We do not support no-reason returns without a verified quality defect. For any concerns, contact our team at <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or call <a href="tel:+8615118243737" rel="noopener">+86 151 1824 3737</a>.</p>
 
   <h3 id="where-is-cennetic-located-and-how-long-have-you-been-in-">Where is CENNETIC located and how long have you been in business?</h3>
   <p>CENNETIC (Guangdong Cennetic Intelligent Equipment Co., Ltd.) has been manufacturing precision CNC equipment since <strong>2010</strong>, with our factory located in <strong>Dalingshan Town, Dongguan, Guangdong, China</strong>. We export primarily to Europe, North America, and Southeast Asia, and have served <strong>750+ customers</strong> globally across automotive, aerospace, mold &amp; die, and electronics industries.</p>
@@ -226,7 +226,7 @@ sourceId: 7411
     <p>Join 750+ satisfied customers worldwide. Get a personalized demo of the CNC holographic display — free shipping &amp; complimentary 3D model starter pack included for a limited time.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Holographic%20Display%3A%203D%20Machining%20Visualization%20Guide%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-holographic-display%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Request a Free Demo</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com" rel="noopener">Email Us Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com" rel="noopener">Email Us Directly</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737" rel="noopener">📞 +86 151 1824 3737</a>
     </div>
   </div>

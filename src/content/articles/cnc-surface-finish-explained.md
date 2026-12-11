@@ -498,7 +498,7 @@ sourceId: 7483
     machined components and machine systems against quality-related
     defects. Parts with documented surface finish non-conformances
     are replaced or reworked at no charge. Contact
-    <a href="mailto:bella@cennetic.com" rel="noopener">bella@cennetic.com</a>
+    <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a>
     for warranty or quality inquiries.
   </p>
 
@@ -515,8 +515,8 @@ sourceId: 7483
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Surface%20Finish%20Explained%3A%20Ra%2C%20Rz%20%26%20RMS%20%E2%80%94%20A%20Beginner's%20Guide%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-surface-finish-explained%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">
         Request Free Review &amp; Quote
       </a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com" rel="noopener">
-        Email Bella Directly
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com" rel="noopener">
+        Email our sales team
       </a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737" rel="noopener">
         📞 +86 151 1824 3737

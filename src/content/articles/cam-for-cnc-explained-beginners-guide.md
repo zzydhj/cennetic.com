@@ -170,7 +170,7 @@ sourceId: 7435
   <p>Ready to transform your CNC workflow? Our expert team in Dongguan, China has 15+ years of experience helping manufacturers optimize their CAM setup. Contact us today for a free consultation and discover how our machines can boost your productivity.</p>
   <div class="btn-group">
     <a href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CAM%20for%20CNC%20Explained%3A%20A%20Beginner's%20Guide%20to%20Computer-Aided%20Manufacturing%22%20on%20https%3A%2F%2Fcennetic.com%2Fcam-for-cnc-explained-beginners-guide%2F%20and%20would%20like%20your%20recommendation." class="qf-cta-btn qf-cta-btn-primary" rel="noopener noreferrer" target="_blank">Get Free Consultation</a>
-    <a href="mailto:bella@cennetic.com" class="qf-cta-btn qf-cta-btn-secondary" rel="noopener">Email: bella@cennetic.com</a>
+    <a href="mailto:sales@cenneticcnc.com" class="qf-cta-btn qf-cta-btn-secondary" rel="noopener">Email: sales@cenneticcnc.com</a>
     <a href="tel:+8615118243737" class="qf-cta-btn qf-cta-btn-secondary" rel="noopener">Call: +86 151 1824 3737</a>
   </div>
 </div>

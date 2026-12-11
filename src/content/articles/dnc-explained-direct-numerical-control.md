@@ -117,7 +117,7 @@ sourceId: 7427
   <p>Get a free consultation from Cennetic’s application engineers. We will assess your current setup, recommend the right DNC configuration, and provide a detailed ROI projection — at no cost and no obligation. Trusted by 750+ industrial clients across Europe, the USA, and Southeast Asia since 2010.</p>
   <div class="qf-cta-buttons">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22DNC%20Explained%3A%20What%20Is%20Direct%20Numerical%20Control%20%26%20Why%20It%20Matters%20for%20Your%20Workshop%22%20on%20https%3A%2F%2Fcennetic.com%2Fdnc-explained-direct-numerical-control%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get a Free Consultation</a>
-    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">bella@cennetic.com</a>
+    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a>
     <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">+86 151 1824 3737</a>
   </div>
 </div>

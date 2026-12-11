@@ -42,11 +42,11 @@ faq:
     <p class="pg-eyebrow">Contact Channels</p>
     <h2>Reach the Factory Directly</h2>
     <div class="pg-cards">
-      <div class="pg-card"><h3>Phone &amp; Email</h3><p><strong>Phone:</strong> +86 1511824 3737<br><strong>Email:</strong> <a href="mailto:bella@cennetic.com">bella@cennetic.com</a></p></div>
+      <div class="pg-card"><h3>Phone &amp; Email</h3><p><strong>Phone:</strong> +86 1511824 3737<br><strong>Email:</strong> <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a></p></div>
       <div class="pg-card"><h3>Factory Address</h3><p>Yueshan Road, Dalingshan, Dongguan, Guangdong, China</p></div>
       <div class="pg-card"><h3>Shipping</h3><p>Free standard shipping on all orders.</p></div>
       <div class="pg-card"><h3>Working Hours</h3><p>Mon–Sat 9:00–18:00 (GMT+8)<br>24/7 online troubleshooting for machines in service.</p></div>
     </div>
-    <p class="pg-note">Do you have questions about how we can help your business? <a href="mailto:bella@cennetic.com">Send us an email</a> and we'll get in touch shortly — or use the inquiry form above and we'll reply within one working day.</p>
+    <p class="pg-note">Do you have questions about how we can help your business? <a href="mailto:sales@cenneticcnc.com">Send us an email</a> and we'll get in touch shortly — or use the inquiry form above and we'll reply within one working day.</p>
   </section>
 </div>

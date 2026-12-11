@@ -135,7 +135,7 @@ sourceId: 7300
     <p>Don’t let machine geometry errors cause costly downtime. Partner with Cennetic for CNC machines and machining services backed by rigorous testing and a 2-year warranty.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Step%20Test%3A%20Machine%20Geometry%20Verification%20Guide%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-step-test-geometry-verification%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get a Free Quote</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Us</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email Us</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call +86 15118243737</a>
     </div>
   </div>

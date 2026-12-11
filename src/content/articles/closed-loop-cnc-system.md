@@ -262,7 +262,7 @@ sourceId: 2899
     <p>Eliminate step loss, reduce scrap, and achieve micron-level accuracy. Cennetic provides closed loop servo systems and retrofit solutions backed by 15 years of experience, 750+ global customers, and a 2-year warranty.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22Closed%20Loop%20CNC%20System%20vs%20Open%20Loop%3A%20Accuracy%20Showdown%22%20on%20https%3A%2F%2Fcennetic.com%2Fclosed-loop-cnc-system%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get Free Retrofit Assessment</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call: +86 151 1824 3737</a>
     </div>
   </div>

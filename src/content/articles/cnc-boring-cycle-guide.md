@@ -248,7 +248,7 @@ sourceId: 7530
     <p>Talk to our application engineers at CENNETIC — 15 years of CNC expertise, 750+ machines installed worldwide, 2-year warranty on every machine. Get a free consultation and cutting parameter guide today.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Boring%20Cycle%20Guide%3A%20G85%20G86%20G87%20G88%20G89%20%7C%20CENNETIC%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-boring-cycle-guide%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com" rel="noopener">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com" rel="noopener">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737" rel="noopener">Call: +86 151 1824 3737</a>
     </div>
   </div>

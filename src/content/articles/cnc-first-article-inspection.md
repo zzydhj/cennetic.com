@@ -201,7 +201,7 @@ sourceId: 7495
     <p>Get a free CNC first article inspection report with your first order. Our AS9102-trained team in Dongguan, Guangdong delivers precision parts with full FAIR documentation — typically within 24 hours. 750+ manufacturers trust Cennetic. 2-year warranty included.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20First%20Article%20Inspection%20Explained%20%E2%80%93%20Complete%20FAIR%20Guide%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-first-article-inspection%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free FAIR Quote</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call +86 151 1824 3737</a>
     </div>
   </div>

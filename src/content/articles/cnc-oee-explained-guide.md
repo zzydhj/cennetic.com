@@ -126,7 +126,7 @@ sourceId: 7499
     <p>Now that you have CNC OEE explained, it’s time to take action. Contact Cennetic today to discuss how our high-efficiency CNC machines can boost your shop’s profitability.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20OEE%20Explained%3A%20A%20Beginner's%20Guide%20to%20Efficiency%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-oee-explained-guide%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get a Free Quote</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Us</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email Us</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call +86 15118243737</a>
     </div>
   </div>

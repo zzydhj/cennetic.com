@@ -362,8 +362,8 @@ sourceId: 7558
     All Cennetic CNC machines come with a <strong>2-year warranty</strong> covering
     manufacturing defects and component failures. Returns are supported for
     <strong>confirmed quality issues</strong>; no-reason returns without a quality defect
-    are not accepted. Contact Bella at
-    <a href="mailto:bella@cennetic.com" rel="noopener">bella@cennetic.com</a>
+    are not accepted. Contact us at
+    <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a>
     for warranty claims or technical queries.
   </p>
 
@@ -379,7 +379,7 @@ sourceId: 7558
   <div class="qf-cta-box">
     <h3 id="ready-to-upgrade-your-shop-with-a-cnc-atc-machine">Ready to Upgrade Your Shop with a CNC ATC Machine?</h3>
     <p>
-      Get a free consultation from Bella and the Cennetic team. We’ll help you select the
+      Get a free consultation from the Cennetic team. We’ll help you select the
       right ATC type, capacity, and controller for your production needs — backed by
       15 years of CNC expertise and a 2-year warranty.
     </p>
@@ -387,8 +387,8 @@ sourceId: 7558
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20ATC%20Explained%3A%20A%20Beginner's%20Guide%20to%20Automatic%20Tool%20Changers%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-atc-explained%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">
         Get a Free Quote
       </a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com" rel="noopener">
-        Email Bella
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com" rel="noopener">
+        Email our team
       </a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737" rel="noopener">
         +86 151 1824 3737

@@ -227,14 +227,14 @@ sourceId: 7356
   <p>Based on data from 750+ customer deployments, typical ROI metrics include: <strong>40% reduction in experiment/setup time</strong>, <strong>25% improvement in machine utilization</strong>, <strong>35%+ reduction in scrap rate</strong>, and <strong>42% reduction in unplanned downtime</strong>. Most customers achieve break-even within <strong>6–12 months</strong> of go-live, depending on deployment scale and baseline OEE.</p>
 
   <h3 id="what-is-cennetics-warranty-and-return-policy">What is Cennetic’s warranty and return policy?</h3>
-  <p>All CENNETIC hardware comes with a <strong>2-year warranty</strong>. Returns are supported for confirmed quality issues — we do not support no-reason returns for non-defective products. For any quality concerns, contact our team at <a href="mailto:bella@cennetic.com" rel="noopener">bella@cennetic.com</a> or via WhatsApp at <a href="tel:+8615118243737" rel="noopener">+86 15118243737</a>.</p>
+  <p>All CENNETIC hardware comes with a <strong>2-year warranty</strong>. Returns are supported for confirmed quality issues — we do not support no-reason returns for non-defective products. For any quality concerns, contact our team at <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or via WhatsApp at <a href="tel:+8615118243737" rel="noopener">+86 15118243737</a>.</p>
 
   <div class="qf-cta-box">
     <p class="qf-cta-title">Ready to Deploy CNC Cloud Edge Intelligence in Your Facility?</p>
     <p class="qf-cta-subtitle">Join 750+ manufacturers and research institutions worldwide who trust CENNETIC. Schedule a personalized technical demo with our engineering team in Dongguan — we will walk you through a live CNC cloud edge deployment tailored to your specific use case.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Cloud%20Edge%20Manufacturing%3A%20The%20Future%20of%20Distributed%20AI-Driven%20CNC%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-cloud-edge-manufacturing%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Request a Free Demo</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com" rel="noopener">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com" rel="noopener">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737" rel="noopener">Call +86 151 1824 3737</a>
     </div>
   </div>

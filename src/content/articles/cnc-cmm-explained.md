@@ -477,7 +477,7 @@ sourceId: 7503
     probe system, drive motors, and control electronics. Warranty support
     includes remote diagnostics, replacement parts dispatch, and on-site
     service for quality-related issues. Contact
-    <a href="mailto:bella@cennetic.com" rel="noopener">bella@cennetic.com</a>
+    <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a>
     for warranty inquiries.
   </p>
 
@@ -494,8 +494,8 @@ sourceId: 7503
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20CMM%20Explained%3A%20Your%20Beginner's%20Guide%20to%20Coordinate%20Measuring%20Machines%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-cmm-explained%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">
         Request Free Consultation
       </a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com" rel="noopener">
-        Email Bella Directly
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com" rel="noopener">
+        Email our sales team
       </a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737" rel="noopener">
         📞 +86 151 1824 3737

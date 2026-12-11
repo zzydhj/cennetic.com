@@ -310,7 +310,7 @@ sourceId: 2910
     <p>Get a 5-axis CNC machine built for titanium, Inconel, and aluminum aerospace components — ±0.005mm accuracy, 70-bar coolant, Heidenhain or Siemens controller. Backed by 15 years of experience, 750+ global customers, and a 2-year warranty.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22Best%20CNC%20Machine%20for%20Aerospace%20Parts%20Manufacturing%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-machine-for-aerospace%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get Free Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call: +86 151 1824 3737</a>
     </div>
   </div>

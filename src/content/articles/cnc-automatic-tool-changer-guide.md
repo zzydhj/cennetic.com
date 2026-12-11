@@ -27,7 +27,7 @@ faq:
   - q: How much does a CNC with automatic tool changer cost compared to manual?
     a: ATC-equipped CNC machining centers typically carry a 15–25% premium over equivalent manual-change machines. The exact figure depends on tool capacity, magazine type, and spindle specifications. However, the productivity gain of 30–50% in spindle utilization means the payback period is typically 6–12 months for any operation running 5+ tool changes per cycle. Contact Cennetic for current pricing and a personalized ROI calculation based on your production data.
   - q: What is Cennetic’s warranty and support policy on CNC machines with ATC?
-    a: All Cennetic CNC machines — including ATC-equipped models — come with a 2-year warranty covering all major components, including the ATC mechanism, spindle, and control system. Our team works closely with each client before purchase to ensure the right ATC configuration is matched to their specific production requirements — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims, technical support, or spare parts, contact us at bella@cennetic.com or call +86 151 1824 3737.
+    a: All Cennetic CNC machines — including ATC-equipped models — come with a 2-year warranty covering all major components, including the ATC mechanism, spindle, and control system. Our team works closely with each client before purchase to ensure the right ATC configuration is matched to their specific production requirements — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims, technical support, or spare parts, contact us at sales@cenneticcnc.com or call +86 151 1824 3737.
 sourceId: 2863
 ---
 
@@ -162,7 +162,7 @@ sourceId: 2863
   <p>Our engineers will calculate your specific payback period based on your current tool change frequency, batch sizes, and labor costs — at no charge.</p>
   <div class="qf-cta-buttons">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Automatic%20Tool%20Changer%3A%20Why%20Your%20Plant%20Needs%20ATC%20for%20Maximum%20Productivity%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-automatic-tool-changer-guide%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get Free ROI Analysis</a>
-    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Our Engineers</a>
+    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email Our Engineers</a>
   </div>
 </div>
 
@@ -247,7 +247,7 @@ sourceId: 2863
 
 <div class="qf-faq-item">
   <h3 id="what-is-cennetics-warranty-and-support-policy-on-cnc-machine">What is Cennetic’s warranty and support policy on CNC machines with ATC?</h3>
-  <p>All Cennetic CNC machines — including ATC-equipped models — come with a <strong>2-year warranty</strong> covering all major components, including the ATC mechanism, spindle, and control system. Our team works closely with each client before purchase to ensure the right ATC configuration is matched to their specific production requirements — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims, technical support, or spare parts, contact us at <a href="mailto:bella@cennetic.com">bella@cennetic.com</a> or call <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
+  <p>All Cennetic CNC machines — including ATC-equipped models — come with a <strong>2-year warranty</strong> covering all major components, including the ATC mechanism, spindle, and control system. Our team works closely with each client before purchase to ensure the right ATC configuration is matched to their specific production requirements — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims, technical support, or spare parts, contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or call <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
 </div>
 
 <!-- ===== 10. FINAL CTA ===== -->
@@ -256,7 +256,7 @@ sourceId: 2863
   <p>Cennetic has equipped 750+ B2B machining operations with ATC solutions since 2010. Our engineers will help you select the right ATC configuration and calculate your exact payback period — at no cost.</p>
   <div class="qf-cta-buttons">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Automatic%20Tool%20Changer%3A%20Why%20Your%20Plant%20Needs%20ATC%20for%20Maximum%20Productivity%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-automatic-tool-changer-guide%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get Free Consultation</a>
-    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email: bella@cennetic.com</a>
+    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email: sales@cenneticcnc.com</a>
     <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call: +86 151 1824 3737</a>
   </div>
 </div>

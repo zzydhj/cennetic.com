@@ -283,7 +283,7 @@ sourceId: 7479
     <p>Our engineering team — with <strong>15+ years of precision CNC machining experience</strong> — can review your drawings, advise on optimal tolerance allocation, and deliver IT6-grade accuracy backed by full CMM inspection reports. <strong>750+ customers</strong> across Europe, North America, and Southeast Asia have trusted Cennetic since 2010. All machines come with a <strong>2-year warranty</strong> and full after-sales support.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Tolerance%20Explained%3A%20Precision%20Guide%20for%20Beginners%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-tolerance-explained%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call: +86 151 1824 3737</a>
     </div>
   </div>

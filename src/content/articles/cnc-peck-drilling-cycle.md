@@ -149,7 +149,7 @@ sourceId: 7526
     <p>Get expert advice on G73 &amp; G83 parameter setup for your specific material and machine. Our engineers respond within 24 hours. Trusted by 750+ clients across the USA, Europe, and Southeast Asia since 2010.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Peck%20Drilling%20Cycle%3A%20What%20It%20Is%20and%20How%20to%20Use%20G73%20%26%20G83%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-peck-drilling-cycle%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get Free Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com" rel="noopener">Email Bella</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com" rel="noopener">Email our team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737" rel="noopener">+86 151 1824 3737</a>
     </div>
   </div>

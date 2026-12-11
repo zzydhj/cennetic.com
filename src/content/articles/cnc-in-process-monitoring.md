@@ -235,7 +235,7 @@ sourceId: 7265
   <p class="qf-cta-sub">Get a free ROI analysis and sensor selection consultation from Cennetic’s engineering team — based on your actual scrap rates, machine costs, and tooling spend. 750+ customers across Europe, North America, and Southeast Asia trust our monitoring systems, backed by a 2-year warranty and lifetime technical support.</p>
   <div class="qf-cta-btns">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20In-Process%20Monitoring%3A%20Predictive%20Maintenance%20Guide%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-in-process-monitoring%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Request Free ROI Analysis</a>
-    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Bella Directly</a>
+    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>
     <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call +86 151 1824 3737</a>
   </div>
 </div>

@@ -278,7 +278,7 @@ G00 X100.0 Z50.0                  ; Retract</code></pre>
     <p>Our application engineers have helped 750+ machinists across Europe, North America, and Southeast Asia reduce scrap, extend tool life, and cut cycle time. Get a free consultation tailored to your specific material and thread specification.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Threading%20Cycle%3A%20Beginner's%20Guide%20to%20G76%20and%20G92%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-threading-cycle%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get Free Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call +86 151 1824 3737</a>
     </div>
   </div>

@@ -163,7 +163,7 @@ sourceId: 2840
 <div class="qf-cta-box">
 <h2 id="ready-to-bring-precision-machining-on-site">Ready to Bring Precision Machining On-Site?</h2>
 <p>Get a free consultation from Cennetic’s application engineers. We will assess your job mix, recommend the right portable CNC machine configuration, and provide a detailed ROI projection — at no cost and no obligation. Trusted by 750+ industrial clients across Europe, the USA, and Southeast Asia since 2010.</p>
-<div class="qf-cta-buttons"><a class="qf-cta-btn" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22Portable%20CNC%20Machine%20vs%20Fixed%20CNC%3A%20Why%20On-Site%20Maintenance%20Providers%20Choose%20Flexibility%22%20on%20https%3A%2F%2Fcennetic.com%2Fportable-cnc-machine-vs-fixed-cnc%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">📩 Get a Free Consultation</a> <a class="qf-cta-btn outline" href="mailto:bella@cennetic.com">✉ bella@cennetic.com</a> <a class="qf-cta-btn outline" href="tel:+8615118243737">📞 +86 151 1824 3737</a></div>
+<div class="qf-cta-buttons"><a class="qf-cta-btn" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22Portable%20CNC%20Machine%20vs%20Fixed%20CNC%3A%20Why%20On-Site%20Maintenance%20Providers%20Choose%20Flexibility%22%20on%20https%3A%2F%2Fcennetic.com%2Fportable-cnc-machine-vs-fixed-cnc%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">📩 Get a Free Consultation</a> <a class="qf-cta-btn outline" href="mailto:sales@cenneticcnc.com">✉ sales@cenneticcnc.com</a> <a class="qf-cta-btn outline" href="tel:+8615118243737">📞 +86 151 1824 3737</a></div>
 </div>
 
 <div class="qf-references">

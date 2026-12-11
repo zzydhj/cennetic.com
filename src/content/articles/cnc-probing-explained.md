@@ -242,7 +242,7 @@ M99
     <p>Cennetic has been helping 750+ manufacturers across Europe, North America, and Southeast Asia automate their CNC processes since 2010. Our team will help you select the right probing solution and integrate it into your workflow — with 2-year warranty and full technical support included.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Probing%20Explained%3A%20A%20Beginner's%20Guide%20to%20Touch%20Probe%20Systems%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-probing-explained%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get Free Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email: bella@cennetic.com</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email: sales@cenneticcnc.com</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">📞 +86 151 1824 3737</a>
     </div>
   </div>

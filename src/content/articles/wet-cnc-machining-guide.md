@@ -28,7 +28,7 @@ faq:
   - q: Can I retrofit my existing CNC machine for wet machining?
     a: Yes — most CNC machines can be retrofitted with a coolant system. You’ll need a coolant pump, sump tank, plumbing, nozzle holders, and compatible way covers or chip guards. Before retrofitting, verify that the machine’s way covers and seals are rated for coolant exposure to prevent corrosion of linear guides and ball screws. Contact Cennetic for retrofit guidance specific to your machine model.
   - q: What is Cennetic’s warranty and support policy on CNC machines?
-    a: All Cennetic CNC machines come with a 2-year warranty covering all major components. Our team works closely with each client before purchase to ensure the right machine and coolant configuration is matched to their specific application — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims or technical support, contact us at bella@cennetic.com or call +86 151 1824 3737.
+    a: All Cennetic CNC machines come with a 2-year warranty covering all major components. Our team works closely with each client before purchase to ensure the right machine and coolant configuration is matched to their specific application — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims or technical support, contact us at sales@cenneticcnc.com or call +86 151 1824 3737.
 sourceId: 2859
 ---
 
@@ -153,7 +153,7 @@ sourceId: 2859
   <p>Our engineers — with 15 years of CNC process experience — can review your material, tolerance, and volume requirements and recommend the optimal setup.</p>
   <div class="qf-cta-buttons">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22Wet%20CNC%20Machining%3A%20The%20Definitive%20Guide%20for%20Machining%20Technicians%22%20on%20https%3A%2F%2Fcennetic.com%2Fwet-cnc-machining-guide%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get Free Process Consultation</a>
-    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Our Engineers</a>
+    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email Our Engineers</a>
   </div>
 </div>
 
@@ -246,7 +246,7 @@ sourceId: 2859
 
 <div class="qf-faq-item">
   <h3 id="what-is-cennetics-warranty-and-support-policy-on-cnc-machine">What is Cennetic’s warranty and support policy on CNC machines?</h3>
-  <p>All Cennetic CNC machines come with a <strong>2-year warranty</strong> covering all major components. Our team works closely with each client before purchase to ensure the right machine and coolant configuration is matched to their specific application — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims or technical support, contact us at <a href="mailto:bella@cennetic.com">bella@cennetic.com</a> or call <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
+  <p>All Cennetic CNC machines come with a <strong>2-year warranty</strong> covering all major components. Our team works closely with each client before purchase to ensure the right machine and coolant configuration is matched to their specific application — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims or technical support, contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or call <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
 </div>
 
 <!-- ===== 9. FINAL CTA ===== -->
@@ -255,7 +255,7 @@ sourceId: 2859
   <p>Cennetic has supported 750+ B2B machining operations since 2010. Our engineers will help you configure the right machine and coolant system for your materials, tolerances, and production volume — at no cost.</p>
   <div class="qf-cta-buttons">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22Wet%20CNC%20Machining%3A%20The%20Definitive%20Guide%20for%20Machining%20Technicians%22%20on%20https%3A%2F%2Fcennetic.com%2Fwet-cnc-machining-guide%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get Free Consultation</a>
-    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email: bella@cennetic.com</a>
+    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email: sales@cenneticcnc.com</a>
     <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call: +86 151 1824 3737</a>
   </div>
 </div>

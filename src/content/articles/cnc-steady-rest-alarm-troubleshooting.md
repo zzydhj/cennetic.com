@@ -121,7 +121,7 @@ sourceId: 7164
     <p>Tired of constant machine alarms and downtime? Partner with Cennetic for robust CNC lathes and precision machining services backed by 15 years of industry expertise.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Steady%20Rest%20Alarm%3A%20Diagnose%20%26%20Resolve%20Errors%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-steady-rest-alarm-troubleshooting%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get a Free Quote</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Us</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email Us</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call +86 15118243737</a>
     </div>
   </div>

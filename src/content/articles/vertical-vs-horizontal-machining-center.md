@@ -226,13 +226,13 @@ directly impacting productivity, part quality, and ROI. In this comprehensive gu
 <h3 id="4-how-does-chip-evacuation-affect-tool-life">4. How does chip evacuation affect tool life?</h3>
 <p>In a VMC, chips can recut the workpiece, causing abrasive wear on the tool. In an HMC, chips fall away, reducing tool wear significantly. The US Cutting Tool Institute (USCTI) notes that proper chip evacuation is one of the primary levers for improving tool life predictability and enabling higher feeds and speeds. For carbide tools in steel or cast iron, this can mean thousands of dollars in savings per year.</p>
 <h3 id="5-what-maintenance-is-required-for-an-hmc-vs-vmc">5. What maintenance is required for an HMC vs VMC?</h3>
-<p>HMCs have more moving parts and require regular maintenance of the pallet system, coolant lines, and chip conveyors. VMCs are simpler but still need routine spindle and way lubrication. Cennetic provides comprehensive commissioning, operator training, and after-sales support from our Dongguan, Guangdong facility, with direct contact available via email at <a href="mailto:bella@cennetic.com">bella@cennetic.com</a> or phone at <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
+<p>HMCs have more moving parts and require regular maintenance of the pallet system, coolant lines, and chip conveyors. VMCs are simpler but still need routine spindle and way lubrication. Cennetic provides comprehensive commissioning, operator training, and after-sales support from our Dongguan, Guangdong facility, with direct contact available via email at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or phone at <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
 <h3 id="6-is-cennetic-able-to-support-customers-outside-china">6. Is Cennetic able to support customers outside China?</h3>
 <p>Yes. Cennetic has been exporting CNC machining centers since 2010 and currently serves 750+ customers across North America, Europe, and Southeast Asia. Our export team handles documentation, shipping, installation guidance, and remote technical support. For customers in the USA, Germany, Vietnam, Thailand, and other key markets, we offer localized commissioning coordination and English-language technical documentation.</p>
 <h2 id="call-to-action-make-the-right-choice-with-cennetic">Call to Action: Make the Right Choice with Cennetic</h2>
 <p>Still unsure whether a vertical machining center or horizontal machining center is right for your factory? Contact Cennetic’s technical team for a free consultation. With <strong>15 years of CNC industry experience</strong>, <strong>750+ customers served globally</strong>, and a manufacturing base in <strong>Dongguan, Guangdong</strong>, we have the expertise to analyze your part portfolio, production goals, and budget — and recommend the optimal solution.</p>
 <ul>
-<li>📧 Email: <a href="mailto:bella@cennetic.com">bella@cennetic.com</a></li>
+<li>📧 Email: <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a></li>
 <li>📞 Phone / WhatsApp: <a href="tel:+8615118243737">+86 151 1824 3737</a></li>
 <li>🌐 Website: <a href="/">cennetic.com</a></li>
 </ul>

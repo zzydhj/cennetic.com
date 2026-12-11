@@ -102,7 +102,7 @@ sourceId: 2848
   <p>Stop choosing between wood and metal. Get a free ROI analysis from Cennetic’s engineers and discover how our hybrid CNC machines can transform your factory’s efficiency. Trusted by 750+ global clients.</p>
   <div class="qf-cta-buttons">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Wood%20Router%20vs%20Metal%20Mill%3A%20Can%20One%20Machine%20Do%20Both%3F%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-wood-router-vs-metal-mill%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">📋 Request Free Consultation</a>
-    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">✉️ bella@cennetic.com</a>
+    <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">✉️ sales@cenneticcnc.com</a>
     <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">📞 +86 151 1824 3737</a>
   </div>
 </div>

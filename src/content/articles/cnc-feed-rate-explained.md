@@ -371,7 +371,7 @@ sourceId: 7449
 
   <h3 id="what-is-the-warranty-and-return-policy-for-cennetic-equi">What is the warranty and return policy for Cennetic equipment?</h3>
   <p>
-    All Cennetic machining centers come with a <strong>2-year warranty</strong> covering manufacturing defects and component failures under normal operating conditions. In the event of a confirmed quality issue, we support full replacement or refund. Please note that returns without a quality-related reason are not supported — our team will work with you to diagnose and resolve any performance issues before a return is considered. Contact Bella directly at <a href="mailto:bella@cennetic.com" rel="noopener">bella@cennetic.com</a> or <a href="tel:+8615118243737" rel="noopener">+86 151 1824 3737</a> for any warranty or after-sales enquiry.
+    All Cennetic machining centers come with a <strong>2-year warranty</strong> covering manufacturing defects and component failures under normal operating conditions. In the event of a confirmed quality issue, we support full replacement or refund. Please note that returns without a quality-related reason are not supported — our team will work with you to diagnose and resolve any performance issues before a return is considered. Contact our team at <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or <a href="tel:+8615118243737" rel="noopener">+86 151 1824 3737</a> for any warranty or after-sales enquiry.
   </p>
 
   <!-- 9. CTA BOX -->
@@ -380,7 +380,7 @@ sourceId: 7449
     <p>With <strong>15+ years of CNC machining experience</strong> and <strong>750+ customers</strong> across Europe, North America, and Southeast Asia since 2010, Cennetic’s engineering team can help you select the right machine, set up your first job, and dial in feeds and speeds for your specific material and tooling. All machines come with a <strong>2-year warranty</strong> and full after-sales support from our Dongguan facility.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Feed%20Rate%20Explained%3A%20IPM%2C%20IPR%20%26%20MMPM%20for%20Beginners%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-feed-rate-explained%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call: +86 151 1824 3737</a>
     </div>
   </div>

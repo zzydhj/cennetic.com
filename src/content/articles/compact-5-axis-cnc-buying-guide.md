@@ -76,6 +76,6 @@ faq:
   </div>
   <h2>Check Whether the C300-5 Fits Your Application</h2>
 <p>  The C300-5 is a compact bridge-type machining center with simultaneous 5-axis capability. If you are evaluating it for a specific job, share one representative part and the space available in your workshop. We can review the setup and identify the clearances to check before you order.</p>
-  <a href="/product/c300-5-trunnion-5-axis-machining-center/">View the CENNETIC C300-5 specifications</a>. For an application review, <a href="mailto:bella@cennetic.com?subject=C300-5%20Application%20Review">email us your part drawing</a> or <a href="https://wa.me/8615118243737">message us on WhatsApp</a> with a photo or sketch, the material, and the approximate part dimensions.
+  <a href="/product/c300-5-trunnion-5-axis-machining-center/">View the CENNETIC C300-5 specifications</a>. For an application review, <a href="mailto:sales@cenneticcnc.com?subject=C300-5%20Application%20Review">email us your part drawing</a> or <a href="https://wa.me/8615118243737">message us on WhatsApp</a> with a photo or sketch, the material, and the approximate part dimensions.
   <small>Technical references: C300-5 machine specifications, manufacturer exterior layout drawing, and Haozhi rotary table documentation.</small>
 </div>

@@ -219,10 +219,10 @@ sourceId: 7383
   <!-- 10. CTA BOX -->
   <div class="qf-cta-box">
     <h3 id="ready-to-apply-bio-inspired-strategies-to-your-cnc-productio">Ready to Apply Bio-Inspired Strategies to Your CNC Production?</h3>
-    <p>Talk to Bella and our engineering team (15 years in CNC manufacturing, 750+ global clients) for a free feasibility assessment and toolpath optimization consultation. Factory direct from Dongguan, China since 2010 — serving Europe, North America, and Southeast Asia.</p>
+    <p>Talk to our engineering team (15 years in CNC manufacturing, 750+ global clients) for a free feasibility assessment and toolpath optimization consultation. Factory direct from Dongguan, China since 2010 — serving Europe, North America, and Southeast Asia.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Bio-Inspired%20Manufacturing%3A%20Nature-Driven%20Guide%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-bio-inspired-manufacturing%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Bella Directly</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call +86 151 1824 3737</a>
     </div>
   </div>

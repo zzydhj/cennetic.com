@@ -194,7 +194,7 @@ sourceId: 2832
 <p>Get a free, no-obligation ROI analysis from Cennetic’s engineering team. We’ll evaluate your part mix, production volume, and budget — and give you an honest recommendation based on 15 years of experience and 750+ plants served worldwide.</p>
 <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:18px;">
     <a class="qf-cta-btn" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%223%2B2%20CNC%20Machining%20vs%205-Axis%3A%20When%20to%20Upgrade%3F%20(Expert%20Guide)%22%20on%20https%3A%2F%2Fcennetic.com%2F3plus2-cnc-machining-vs-5-axis%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">📩 Get Free ROI Analysis</a><br>
-    <a class="qf-cta-btn outline" href="mailto:bella@cennetic.com">✉️ bella@cennetic.com</a><br>
+    <a class="qf-cta-btn outline" href="mailto:sales@cenneticcnc.com">✉️ sales@cenneticcnc.com</a><br>
     <a class="qf-cta-btn outline" href="tel:+8615118243737">📞 +86 151 1824 3737</a></div>
 </div>
 

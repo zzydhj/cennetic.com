@@ -372,7 +372,7 @@ sourceId: 7082
     48 hours for critical cases in supported regions. Our technical team has
     resolved over <strong>5,000 overtravel-related incidents</strong> since
     2010. Contact us at
-    <a href="mailto:bella@cennetic.com" rel="noopener">bella@cennetic.com</a>
+    <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a>
     or call <a href="tel:+8615118243737" rel="noopener">+86 151 1824 3737</a>.
   </p>
 
@@ -388,8 +388,8 @@ sourceId: 7082
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Overtravel%20Alarm%3A%20Comprehensive%20Guide%20for%20Maintenance%20Engineers%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-overtravel-alarm%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">
         Get Free Consultation
       </a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com" rel="noopener">
-        Email Bella Directly
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com" rel="noopener">
+        Email our sales team
       </a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737" rel="noopener">
         📞 +86 151 1824 3737

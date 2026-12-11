@@ -214,7 +214,7 @@ sourceId: 7269
     <p>Discuss your critical machining operation, tool-failure risks, machine compatibility, and monitoring requirements with Cennetic. Established in 2010, we have served 750+ customers and support CNC projects for customers across Europe, North America, and Southeast Asia.</p>
     <div class="qf-cta-actions">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Tool%20Condition%20Monitoring%3A%20Detect%20Wear%20and%20Optimize%20Your%20Machining%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-tool-condition-monitoring%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Request a Consultation</a>
-      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:bella@cennetic.com">Email Bella</a>
+      <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our team</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="tel:+8615118243737">Call +86 15118243737</a>
     </div>
   </div>

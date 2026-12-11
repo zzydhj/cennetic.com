@@ -49,7 +49,7 @@ isListing: false
   </div>
 
   <h3 id="standard-non-custom-orders">Standard (Non-Custom) Orders</h3>
-  <p>Standard in-stock orders may be cancelled before shipment. Please contact us as soon as possible at <a href="mailto:bella@cennetic.com">bella@cennetic.com</a> or <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
+  <p>Standard in-stock orders may be cancelled before shipment. Please contact us as soon as possible at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
 
   <h3 id="custom-made-to-order-machines">Custom / Made-to-Order Machines</h3>
   <table class="qf-policy-table">
@@ -134,7 +134,7 @@ isListing: false
   <h3 id="how-to-submit-a-refund-request">How to Submit a Refund Request</h3>
   <ol class="qf-steps">
     <li><strong>Document the Issue</strong> — Take clear photos and/or video showing the quality defect or damage. This is required to process your claim.</li>
-    <li><strong>Contact Us Within 7 Days</strong> — Email <a href="mailto:bella@cennetic.com">bella@cennetic.com</a> with your order number, a description of the issue, and your photo/video evidence.</li>
+    <li><strong>Contact Us Within 7 Days</strong> — Email <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> with your order number, a description of the issue, and your photo/video evidence.</li>
     <li><strong>Await Review</strong> — Our after-sales team will review your submission and respond within <strong>3 business days</strong> with a resolution plan.</li>
     <li><strong>Return Arrangement (if applicable)</strong> — If a return is required, Cennetic will cover all return shipping costs. Do not ship the item back before receiving written authorization from us.</li>
     <li><strong>Refund Processed</strong> — Once the returned item is received and inspected, your refund will be processed within <strong>15 business days</strong> to your original payment method.</li>
@@ -172,7 +172,7 @@ isListing: false
     <p class="qf-cta-subtitle">Our team is ready to clarify any terms before you purchase. Reach out anytime.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I'm%20interested%20in%20CNC%20Machine%20Refund%20Policy%20%26%20Warranty%20Terms%20%7C%20Cennetic.%20https%3A%2F%2Fcennetic.com%2F" target="_blank" rel="noopener noreferrer">Contact Us</a>
-      <a class="qf-cta-btn-secondary" href="mailto:bella@cennetic.com">bella@cennetic.com</a>
+      <a class="qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a>
       <a class="qf-cta-btn-secondary" href="tel:+8615118243737">+86 151 1824 3737</a>
     </div>
   </div>
@@ -180,7 +180,7 @@ isListing: false
   <h2 id="terms-contact">8. Contact Us</h2>
   <p>For all warranty claims, refund requests, after-sales support, or general inquiries, please contact our team:</p>
   <ul>
-    <li>📧 <strong>Email:</strong> <a href="mailto:bella@cennetic.com">bella@cennetic.com</a></li>
+    <li>📧 <strong>Email:</strong> <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a></li>
     <li>📞 <strong>Phone / WhatsApp:</strong> <a href="tel:+8615118243737">+86 151 1824 3737</a></li>
     <li>🌐 <strong>Website:</strong> <a href="/contact-us/" target="_blank" rel="noopener noreferrer">cennetic.com/contact-us</a></li>
     <li>🏭 <strong>Factory Address:</strong> Dalingshan Town, Dongguan, Guangdong, China</li>
