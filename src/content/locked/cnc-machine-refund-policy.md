@@ -3,7 +3,7 @@ title: CNC Machine Refund Policy & Warranty Terms
 heading: CNC Machine Refund Policy & Warranty Terms
 slug: cnc-machine-refund-policy
 canonical: /cnc-machine-refund-policy/
-description: Cennetic's CNC machine refund policy and 2-year warranty explained. Quality-issue refunds supported, free return shipping. Read full terms before purchasing.
+description: Cennetic's CNC machine refund policy and 1-year warranty explained. Quality-issue refunds supported, free return shipping. Read full terms before purchasing.
 robots: follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large
 date: '2026-06-12T08:01:56'
 lastmod: '2026-06-17T14:41:58'
@@ -84,7 +84,7 @@ isListing: false
 
   <h2 id="terms-warranty">4. Warranty Policy</h2>
   <div class="qf-highlight">
-    <strong>Cennetic CNC provides a 2-year limited warranty</strong> on all machines, covering manufacturing defects and component failures under normal operating conditions.
+    <strong>Cennetic CNC provides a 1-year limited warranty</strong> on all machines, covering manufacturing defects and component failures under normal operating conditions.
   </div>
 
   <h3 id="warranty-coverage">Warranty Coverage</h3>
@@ -93,9 +93,9 @@ isListing: false
       <tr><th scope="col">Item</th><th scope="col">Coverage</th><th scope="col">Notes</th></tr>
     </thead>
     <tbody>
-      <tr><td>Main machine body &amp; frame</td><td><span class="qf-badge-yes">✔ Covered</span></td><td>2-year full coverage</td></tr>
-      <tr><td>Electrical components &amp; controllers</td><td><span class="qf-badge-yes">✔ Covered</span></td><td>2-year full coverage</td></tr>
-      <tr><td>Mechanical parts (motors, spindles, etc.)</td><td><span class="qf-badge-yes">✔ Covered</span></td><td>2-year full coverage</td></tr>
+      <tr><td>Main machine body &amp; frame</td><td><span class="qf-badge-yes">✔ Covered</span></td><td>1-year full coverage</td></tr>
+      <tr><td>Electrical components &amp; controllers</td><td><span class="qf-badge-yes">✔ Covered</span></td><td>1-year full coverage</td></tr>
+      <tr><td>Mechanical parts (motors, spindles, etc.)</td><td><span class="qf-badge-yes">✔ Covered</span></td><td>1-year full coverage</td></tr>
       <tr><td>Consumables (cutting tools, belts, filters)</td><td><span class="qf-badge-no">✘ Not Covered</span></td><td>Normal wear items, not included</td></tr>
       <tr><td>Damage from misuse or unauthorized modification</td><td><span class="qf-badge-no">✘ Not Covered</span></td><td>Voids warranty</td></tr>
       <tr><td>Accidental damage or improper operation</td><td><span class="qf-badge-no">✘ Not Covered</span></td><td>Operator responsibility</td></tr>
