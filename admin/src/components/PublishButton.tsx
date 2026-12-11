@@ -189,7 +189,7 @@ export function PublishButton({ drafts = 0 }: { drafts?: number }): JSX.Element 
                         }}
                         className="ml-0.5 rounded px-1 text-[10px] opacity-70 hover:opacity-100"
                         title="我已知道，收起这个提示"
-                      >
+                    >
                         ×
                     </button>
                 )}
