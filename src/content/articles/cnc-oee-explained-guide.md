@@ -106,7 +106,7 @@ sourceId: 7499
   <img decoding="async" src="https://media.cennetic.com/images/2026/06/cnc-oee-explained-2.webp" alt="Cennetic CNC machine operator with CNC OEE explained display showing 85%" width="1200" height="686" loading="lazy">
 
   <div class="qf-highlight">
-    <strong>Why Choose Cennetic?</strong> Based in Dalingshan Town, Dongguan City, we have been manufacturing premium CNC machines since 2010. We offer a solid <strong>2-year warranty</strong> on our machines. We stand by our quality: we support refunds for any confirmed quality issues (no-reason returns are not supported).
+    <strong>Why Choose Cennetic?</strong> Based in Dalingshan Town, Dongguan City, we have been manufacturing premium CNC machines since 2010. We offer a solid <strong>1-year warranty</strong> on our machines. We stand by our quality: we support refunds for any confirmed quality issues (no-reason returns are not supported).
   </div>
 
   <h3 id="faq-cnc-oee-explained-for-beginners">FAQ: CNC OEE Explained for Beginners</h3>

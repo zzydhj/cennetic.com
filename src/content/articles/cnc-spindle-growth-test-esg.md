@@ -100,7 +100,7 @@ sourceId: 7304
   </div>
 
   <div class="qf-highlight">
-    <strong>The Cennetic Quality Promise:</strong> Every machine we build is backed by a solid <strong>2-year warranty</strong>. We stand behind our rigorous factory testing. Please note: while we do not support no-reason refunds, we are fully committed to providing refunds or comprehensive technical solutions for any verified quality issues.
+    <strong>The Cennetic Quality Promise:</strong> Every machine we build is backed by a solid <strong>1-year warranty</strong>. We stand behind our rigorous factory testing. Please note: while we do not support no-reason refunds, we are fully committed to providing refunds or comprehensive technical solutions for any verified quality issues.
   </div>
 
   <h3 id="frequently-asked-questions">Frequently Asked Questions</h3>

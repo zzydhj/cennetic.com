@@ -211,7 +211,7 @@ sourceId: 7281
   <p>Samples should be taken from a representative live zone where possible, using clean and compatible bottles, documented sampling points, and repeatable procedures. Avoid collecting from tank bottoms, drain plugs, or recently topped-up fluid unless the purpose is specifically to investigate those locations.</p>
 
   <h3 id="what-warranty-and-refund-policy-does-cennetic-provide">What warranty and refund policy does Cennetic provide?</h3>
-  <p>Cennetic provides a <strong>2-year warranty</strong> for applicable products, subject to the agreed warranty terms. Returns or refunds are not supported for non-quality reasons. Where a confirmed product quality issue exists, Cennetic will assess the case and provide an appropriate solution according to the applicable agreement and policy.</p>
+  <p>Cennetic provides a <strong>1-year warranty</strong> for applicable products, subject to the agreed warranty terms. Returns or refunds are not supported for non-quality reasons. Where a confirmed product quality issue exists, Cennetic will assess the case and provide an appropriate solution according to the applicable agreement and policy.</p>
 
   <div class="qf-cta-box">
     <h2 id="protect-your-cnc-machine-health-with-cennetic">Protect Your CNC Machine Health With Cennetic</h2>

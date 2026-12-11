@@ -30,7 +30,7 @@ faq:
   - q: How does a 5-axis CNC toolpath differ from a 3-axis toolpath?
     a: 'A 3-axis CNC toolpath moves the tool in X, Y, and Z only — the tool always points straight down (or at a fixed angle). A 5-axis toolpath adds two rotary axes (typically A and B, or B and C) that allow the tool to tilt and rotate relative to the workpiece. This enables: machining undercuts impossible on 3-axis machines, maintaining optimal tool-to-surface contact angle on complex curved surfaces, using shorter tools (better rigidity, less chatter), and completing complex parts in a single setup rather than multiple setups. Cennetic’s 5-axis machining centers support full simultaneous 5-axis toolpaths on Heidenhain TNC 640 and Siemens 840D controllers.'
   - q: What is Cennetic’s warranty and refund policy?
-    a: All Cennetic CNC machines come with a 2-year warranty covering manufacturing defects and quality issues. If a verified quality problem is confirmed, we support full refunds or replacement. We do not offer no-reason returns for correctly functioning machines. Our team also provides post-delivery toolpath strategy consultation, CAM setup guidance, and operator training resources. Contact us for full warranty terms and a free consultation.
+    a: All Cennetic CNC machines come with a 1-year warranty covering manufacturing defects and quality issues. If a verified quality problem is confirmed, we support full refunds or replacement. We do not offer no-reason returns for correctly functioning machines. Our team also provides post-delivery toolpath strategy consultation, CAM setup guidance, and operator training resources. Contact us for full warranty terms and a free consultation.
 sourceId: 7467
 ---
 
@@ -281,7 +281,7 @@ sourceId: 7467
 
   <!-- 9. Highlight Box -->
   <div class="qf-highlight-box">
-    🏭 <strong>About Cennetic CNC:</strong> Founded in <strong>2010</strong> in Daling Mountain Town, Dongguan, Guangdong, Cennetic has 15 years of CNC manufacturing and applications experience, serving <strong>750+ customers</strong> across Europe, North America, and Southeast Asia. All machines come with a <strong>2-year warranty</strong>. Quality issues are fully covered under our refund policy. Our engineering team provides toolpath strategy consultation and CAM setup support for every machine we deliver.
+    🏭 <strong>About Cennetic CNC:</strong> Founded in <strong>2010</strong> in Daling Mountain Town, Dongguan, Guangdong, Cennetic has 15 years of CNC manufacturing and applications experience, serving <strong>750+ customers</strong> across Europe, North America, and Southeast Asia. All machines come with a <strong>1-year warranty</strong>. Quality issues are fully covered under our refund policy. Our engineering team provides toolpath strategy consultation and CAM setup support for every machine we deliver.
   </div>
 
   <img decoding="async" src="https://media.cennetic.com/images/2026/06/cnc-toolpath-explained-3.webp" alt="CNC toolpath simulation in CAM software showing adaptive clearing strategy for beginners" width="1200" height="686" loading="lazy">
@@ -321,13 +321,13 @@ sourceId: 7467
 
   <div class="qf-faq-item">
     <h3 id="what-is-cennetics-warranty-and-refund-policy">What is Cennetic’s warranty and refund policy?</h3>
-    <p>All Cennetic CNC machines come with a <strong>2-year warranty</strong> covering manufacturing defects and quality issues. If a verified quality problem is confirmed, we support full refunds or replacement. We do not offer no-reason returns for correctly functioning machines. Our team also provides post-delivery toolpath strategy consultation, CAM setup guidance, and operator training resources. <a href="/contact-us/" rel="noopener">Contact us</a> for full warranty terms and a free consultation.</p>
+    <p>All Cennetic CNC machines come with a <strong>1-year warranty</strong> covering manufacturing defects and quality issues. If a verified quality problem is confirmed, we support full refunds or replacement. We do not offer no-reason returns for correctly functioning machines. Our team also provides post-delivery toolpath strategy consultation, CAM setup guidance, and operator training resources. <a href="/contact-us/" rel="noopener">Contact us</a> for full warranty terms and a free consultation.</p>
   </div>
 
   <!-- 11. CTA Box -->
   <div class="qf-cta-box">
     <h3 id="ready-to-optimize-your-cnc-toolpath-strategy">Ready to Optimize Your CNC Toolpath Strategy?</h3>
-    <p>Get a machining center built for advanced toolpath performance — rigid construction, high-speed spindles, and full 5-axis capability. Backed by 15 years of experience, 750+ global customers, and a 2-year warranty. Free consultation included.</p>
+    <p>Get a machining center built for advanced toolpath performance — rigid construction, high-speed spindles, and full 5-axis capability. Backed by 15 years of experience, 750+ global customers, and a 1-year warranty. Free consultation included.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Toolpath%20Explained%3A%20Beginner's%20Guide%20to%20Efficient%20Machining%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-toolpath-explained%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get Free Consultation</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>

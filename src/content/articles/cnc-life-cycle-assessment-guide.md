@@ -77,7 +77,7 @@ sourceId: 7312
 
   <div class="qf-testimonial"><blockquote>“Finding a CNC partner in China who truly understands sustainability is rare. Cennetic not only delivers flawless aerospace components but also utilizes green machining practices that align with our corporate ESG reporting.”</blockquote></div>
 
-  <div class="qf-testimonial"><blockquote>“The efficiency of Cennetic’s optimized machining processes directly translated to cost savings for us. Their reliable quality and standard 2-year warranty make them our most trusted supplier in the region.”</blockquote></div>
+  <div class="qf-testimonial"><blockquote>“The efficiency of Cennetic’s optimized machining processes directly translated to cost savings for us. Their reliable quality and standard 1-year warranty make them our most trusted supplier in the region.”</blockquote></div>
 
   <p><img decoding="async" src="https://media.cennetic.com/images/2026/06/cnc-life-cycle-assessment-3.webp" alt="CNC machine life cycle assessment environmental impact comparison" width="1200" height="686" loading="lazy"></p>
 
@@ -103,7 +103,7 @@ sourceId: 7312
   </div>
 
   <div class="qf-highlight">
-    <strong>The Cennetic Advantage:</strong> Located in Dongguan, the heart of global manufacturing, Cennetic brings 15 years of expertise to every project. We offer a standard <strong>2-year warranty</strong> on our machines and stand behind the quality of our OEM parts. With over <strong>750+ satisfied clients</strong>, we prove that precision machining and environmental responsibility can go hand in hand.
+    <strong>The Cennetic Advantage:</strong> Located in Dongguan, the heart of global manufacturing, Cennetic brings 15 years of expertise to every project. We offer a standard <strong>1-year warranty</strong> on our machines and stand behind the quality of our OEM parts. With over <strong>750+ satisfied clients</strong>, we prove that precision machining and environmental responsibility can go hand in hand.
   </div>
 
   <h2 id="frequently-asked-questions-faq">Frequently Asked Questions (FAQ)</h2>
@@ -115,7 +115,7 @@ sourceId: 7312
   <p>We use LCA principles internally to optimize our machining parameters. By reducing energy consumption and maximizing material yield on our factory floor, we lower our production costs and carbon footprint—benefits we pass directly to you in the form of competitive pricing and greener components.</p>
 
   <h3 id="3-what-is-your-warranty-and-refund-policy">3. What is your warranty and refund policy?</h3>
-  <p>Cennetic provides a solid <strong>2-year warranty</strong> on our CNC equipment. For custom machined parts, we strictly follow your engineering drawings. While we do not support returns for “no reason” (due to the custom nature of CNC parts), we <strong>fully support refunds or remakes if there are any quality issues</strong> or deviations from the agreed tolerances.</p>
+  <p>Cennetic provides a solid <strong>1-year warranty</strong> on our CNC equipment. For custom machined parts, we strictly follow your engineering drawings. While we do not support returns for “no reason” (due to the custom nature of CNC parts), we <strong>fully support refunds or remakes if there are any quality issues</strong> or deviations from the agreed tolerances.</p>
 
   <h3 id="4-do-you-export-to-my-country">4. Do you export to my country?</h3>
   <p>Yes. Since 2010, we have built a robust export network, primarily serving clients in Europe, North America, and Southeast Asia. We are highly familiar with international shipping and quality standards.</p>

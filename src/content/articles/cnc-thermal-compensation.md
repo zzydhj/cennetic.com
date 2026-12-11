@@ -203,7 +203,7 @@ sourceId: 7285
   <p>Validation may use on-machine probing, laser interferometer testing, ballbar testing, calibrated artifacts, or finished-part inspection. The method should be agreed before implementation so that performance is measured against repeatable conditions and meaningful acceptance criteria.</p>
 
   <h3 id="what-warranty-and-refund-policy-applies">What warranty and refund policy applies?</h3>
-  <p>Applicable Cennetic hardware is covered by a <strong>2-year warranty</strong> under the relevant warranty terms. Refund support may be available for verified product quality issues. Returns due to change of mind or other non-quality reasons are not supported. Please contact Cennetic before purchase to confirm the applicable technical scope, warranty, and service conditions.</p>
+  <p>Applicable Cennetic hardware is covered by a <strong>1-year warranty</strong> under the relevant warranty terms. Refund support may be available for verified product quality issues. Returns due to change of mind or other non-quality reasons are not supported. Please contact Cennetic before purchase to confirm the applicable technical scope, warranty, and service conditions.</p>
 
   <div class="qf-cta-box">
     <h2 id="discuss-your-cnc-thermal-compensation-project">Discuss Your CNC Thermal Compensation Project</h2>

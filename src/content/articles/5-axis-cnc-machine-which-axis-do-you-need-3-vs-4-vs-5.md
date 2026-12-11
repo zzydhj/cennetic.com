@@ -143,7 +143,7 @@ The machine base is made of Meehanite cast iron, stress-relieved for stability. 
 <ul>
 <li><strong>Higher initial cost:</strong> While 5-axis machines are more expensive, the ROI is typically achieved within 12–18 months due to increased throughput. <a href="/contact-us/">Cennetic offers flexible financing options</a> — contact us to discuss.</li>
 <li><strong>Complex programming:</strong> Modern CAM software (Mastercam, Hypermill, NX) with simulation reduces the learning curve significantly. We provide <strong>free on-site or remote training</strong> for your team upon purchase.</li>
-<li><strong>Maintenance complexity:</strong> More axes mean more wear points. Our machines use sealed bearings and automatic lubrication systems to minimize unplanned downtime. We back every machine with a <strong>2-year parts and labor warranty</strong>.</li>
+<li><strong>Maintenance complexity:</strong> More axes mean more wear points. Our machines use sealed bearings and automatic lubrication systems to minimize unplanned downtime. We back every machine with a <strong>1-year parts and labor warranty</strong>.</li>
 </ul>
 <p>In summary, the pros far outweigh the cons for shops that regularly machine complex parts. The key is matching the machine to your typical work envelope and production volume.</p>
 <p><!-- ========== FAQ ========== --></p>
@@ -165,7 +165,7 @@ The machine base is made of Meehanite cast iron, stress-relieved for stability. 
 <p style="margin:0;font-size:15px;">💰 <strong>Want a detailed quote with ROI breakdown?</strong> <a href="/contact-us/" style="color:#1a3c8f;font-weight:600;">Request a free quote →</a></p>
 </div>
 <h3 id="what-certifications-does-cennetic-offer">What certifications does Cennetic offer?</h3>
-<p>All Cennetic machines are <strong>CE, ISO 9001, and SGS certified</strong>. We provide a <strong>2-year warranty</strong> on parts and labor. Founded in 2010 and headquartered in Daliang Mountain Town, Dongguan, Guangdong, China, we have over <strong>15 years of manufacturing experience</strong> serving <strong>750+ customers</strong> across Europe, North America, and Southeast Asia.</p>
+<p>All Cennetic machines are <strong>CE, ISO 9001, and SGS certified</strong>. We provide a <strong>1-year warranty</strong> on parts and labor. Founded in 2010 and headquartered in Daliang Mountain Town, Dongguan, Guangdong, China, we have over <strong>15 years of manufacturing experience</strong> serving <strong>750+ customers</strong> across Europe, North America, and Southeast Asia.</p>
 <p><!-- ========== FINAL CTA ========== --></p>
 <h2 id="call-to-action-choose-your-axis-boost-your-production">Call to Action: Choose Your Axis, Boost Your Production</h2>
 <p>Ready to upgrade your machining capabilities? Contact Cennetic today for a <strong>free consultation and ROI analysis</strong>. Our engineers — led by Bella, with 15 years in the industry — will help you select the perfect <strong>5-axis CNC machine</strong> for your shop’s specific requirements.</p>

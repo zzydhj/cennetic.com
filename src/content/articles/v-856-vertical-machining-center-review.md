@@ -25,7 +25,7 @@ sourceId: 7939
   <p>You’ve shortlisted the <strong>CENNETIC V-856 vertical machining center</strong> — but before you commit, you want to know: how does it actually compare against China’s other major VMC brands? This independent review puts the V-856 head-to-head against <strong>SMTCL VMC850</strong>, <strong>DMTG VMC850L</strong>, and <strong>BYJC VMC850</strong> across six dimensions that matter most to overseas buyers: specifications, accuracy, after-sales support, export readiness, lead time, and total cost of ownership. No fluff — just the data.</p>
 
   <div class="qf-highlight">
-    ⚡ <strong>Bottom Line Up Front:</strong> The V-856 leads this comparison class on spindle speed (12,000 RPM), positioning accuracy (±0.003mm), rapid traverse (36 m/min), export certification, and warranty length. SMTCL is the strongest domestic-market alternative but lags on export support. DMTG carries financial risk. BYJC is entry-level only.
+    ⚡ <strong>Bottom Line Up Front:</strong> The V-856 leads this comparison class on spindle speed (12,000 RPM), positioning accuracy (±0.003mm), rapid traverse (36 m/min), export certification. SMTCL is the strongest domestic-market alternative but lags on export support. DMTG carries financial risk. BYJC is entry-level only.
   </div>
 
   <!-- Section 1 -->
@@ -53,7 +53,7 @@ sourceId: 7939
             <ul>
               <li>CE + ISO 9001 + SGS certified</li>
               <li>24/7 English technical support</li>
-              <li>2-year warranty (industry-leading)</li>
+              <li>1-year machine warranty</li>
               <li>30–45 day lead time</li>
               <li>100% ballbar + laser tested</li>
             </ul>
@@ -94,7 +94,7 @@ sourceId: 7939
               <li>Domestic-first production priority</li>
               <li>Limited English technical support</li>
               <li>60–90 day lead time for export</li>
-              <li>1-year warranty only</li>
+              <li>1-year warranty</li>
             </ul>
           </div>
         </div>
@@ -294,10 +294,10 @@ sourceId: 7939
       </tr>
       <tr>
         <td>Warranty</td>
-        <td class="qf-winner-col qf-best">2 Years</td>
-        <td class="qf-low">1 Year</td>
-        <td class="qf-low">1 Year</td>
-        <td class="qf-low">1 Year</td>
+        <td>1 Year</td>
+        <td>1 Year</td>
+        <td>1 Year</td>
+        <td>1 Year</td>
       </tr>
     </tbody>
   </table>
@@ -364,7 +364,7 @@ sourceId: 7939
         <li>±0.003mm accuracy, 100% laser verified</li>
         <li>36 m/min rapid traverse — fastest in class</li>
         <li>CE + ISO 9001 + SGS certified</li>
-        <li>2-year warranty — double the competition</li>
+        <li>1-year machine warranty</li>
         <li>24/7 English engineering support</li>
         <li>30–45 day lead time</li>
         <li>Factory-direct pricing — no markup</li>
@@ -389,7 +389,7 @@ sourceId: 7939
     <li>You produce <strong>precision mold components</strong> requiring ±0.003mm or better positioning accuracy</li>
     <li>Your facility is in the <strong>EU, UK, or any market requiring CE certification</strong></li>
     <li>You need <strong>English-language technical support</strong> you can actually reach after the sale</li>
-    <li>You want a <strong>2-year warranty</strong> backed by a manufacturer with 750+ export customers</li>
+    <li>You want <strong>warranty terms in writing</strong> backed by a manufacturer with 750+ export customers</li>
     <li>You need the machine <strong>within 45 days</strong>, not 90</li>
   </ul>
 
@@ -407,7 +407,7 @@ sourceId: 7939
   <h2 id="8-frequently-asked-questions">8. Frequently Asked Questions</h2>
 
   <h3 id="is-the-cennetic-v-856-better-than-smtcl-for-export-buyers">Is the CENNETIC V-856 better than SMTCL for export buyers?</h3>
-  <p>For international buyers, yes — primarily because of CE certification, 24/7 English support, 2-year warranty, and 30–45 day lead time. SMTCL is a stronger domestic China brand but is not optimised for export service requirements.</p>
+  <p>For international buyers, yes — primarily because of CE certification, 24/7 English support, and 30–45 day lead time. SMTCL is a stronger domestic China brand but is not optimised for export service requirements.</p>
 
   <h3 id="what-does-bbt40-mean-and-why-does-it-matter">What does BBT40 mean and why does it matter?</h3>
   <p>BBT40 (Big-Plus BT40) is a dual-contact spindle taper system that contacts simultaneously at the taper and the flange face. Standard BT40 contacts only at the taper. The result is significantly higher spindle rigidity — especially important at high RPM and under radial cutting loads on hardened steel or during high-speed aluminum finishing.</p>

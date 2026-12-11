@@ -104,7 +104,7 @@ sourceId: 7387
   </div>
 
   <div class="qf-highlight">
-    <strong>The Cennetic Quality Promise:</strong> We stand firmly behind the reliability of our machines. All Cennetic CNC centers come with a solid <strong>2-year warranty</strong>. Please note: we do not support no-reason refunds, but we are fully committed to providing refunds or comprehensive solutions for any verified quality issues.
+    <strong>The Cennetic Quality Promise:</strong> We stand firmly behind the reliability of our machines. All Cennetic CNC centers come with a solid <strong>1-year warranty</strong>. Please note: we do not support no-reason refunds, but we are fully committed to providing refunds or comprehensive solutions for any verified quality issues.
   </div>
 
   <h3 id="frequently-asked-questions">Frequently Asked Questions</h3>

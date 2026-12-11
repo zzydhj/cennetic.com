@@ -139,7 +139,7 @@ sourceId: 7941
       <tr><td>Machine Weight (T)</td><td>5.0</td><td class="qf-best">8.0</td><td>4.5</td></tr>
       <tr><td>Controller Options</td><td>Fanuc / Siemens / Mitsubishi</td><td>Fanuc / Siemens / Mitsubishi</td><td>Customer-supplied</td></tr>
       <tr><td>Certifications</td><td>CE / ISO 9001 / SGS</td><td>CE / ISO 9001 / SGS</td><td>CE / ISO 9001 / SGS</td></tr>
-      <tr><td>Warranty</td><td>2 Years</td><td>2 Years</td><td>2 Years</td></tr>
+      <tr><td>Warranty</td><td>1 Year</td><td>1 Year</td><td>1 Year</td></tr>
     </tbody>
   </table>
 
@@ -186,7 +186,7 @@ sourceId: 7941
       <ul>
         <li>30–50% lower cost vs. Mazak / DMG Mori / Haas</li>
         <li>Same Taiwan spindles &amp; HIWIN/THK rails</li>
-        <li>Factory-direct with 2-year warranty</li>
+        <li>Factory-direct with 1-year warranty</li>
         <li>30–45 day production lead time</li>
         <li>100% laser interferometer &amp; ballbar tested before delivery</li>
         <li>CE / ISO 9001 / SGS certified</li>
@@ -213,7 +213,7 @@ sourceId: 7941
     <li><strong>Check your floor load capacity:</strong> The L-1060 weighs 8T — confirm your workshop floor can support it before ordering.</li>
     <li><strong>Choose your CNC controller:</strong> FANUC is the global standard for serviceability. Siemens is preferred in Europe. Mitsubishi is popular across Asia.</li>
     <li><strong>Request a pre-delivery QC report:</strong> Always ask for the laser interferometer and ballbar test report. CENNETIC provides full QC documentation with every machine.</li>
-    <li><strong>Confirm warranty and support terms:</strong> All CENNETIC vertical machining centers carry a <strong>2-year warranty</strong> with lifetime technical support and 24/7 remote assistance.</li>
+    <li><strong>Confirm warranty and support terms:</strong> All CENNETIC vertical machining centers carry a <strong>1-year warranty</strong> with lifetime technical support and 24/7 remote assistance.</li>
   </ol>
 
   <!-- CTA Mid -->

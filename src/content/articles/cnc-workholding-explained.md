@@ -115,7 +115,7 @@ sourceId: 7475
     </tr>
     <tr>
       <td>Warranty</td>
-      <td>2 years</td>
+      <td>1 year</td>
       <td>Typically 6–12 months</td>
       <td>Typically 6–12 months</td>
     </tr>
@@ -181,7 +181,7 @@ sourceId: 7475
       <li>440C stainless steel body resists coolant, cutting fluid, and corrosion — extends service life significantly versus cast iron.</li>
       <li>±0.01 mm positional repeatability supports multi-operation workflows and reduces re-indicating time to near zero.</li>
       <li>Tool-free quick-change jaw system reduces setup time by up to 40% compared to bolt-on jaw systems.</li>
-      <li>2-year warranty and free technical support from Cennetic’s engineering team.</li>
+      <li>1-year warranty and free technical support from Cennetic’s engineering team.</li>
       <li>Standard T-slot and zero-point mounting options compatible with most CNC mills and machining centers.</li>
     </ul>
   </div>
@@ -199,7 +199,7 @@ sourceId: 7475
      8. HIGHLIGHT BOX
      ══════════════════════════════════════════════════ -->
 <div class="qf-highlight">
-  <strong>Key Takeaway:</strong> For most beginners and small-batch shops, a quality <strong>CNC vise</strong> with ±0.01 mm or better repeatability is the highest-ROI workholding investment you can make. Pair it with a zero-point base plate and you unlock fast changeovers as your job variety grows. <strong>Cennetic has been supplying precision workholding solutions since 2010</strong> and serves 750+ customers across Europe, North America, and Southeast Asia — all backed by a 2-year warranty and free technical support.
+  <strong>Key Takeaway:</strong> For most beginners and small-batch shops, a quality <strong>CNC vise</strong> with ±0.01 mm or better repeatability is the highest-ROI workholding investment you can make. Pair it with a zero-point base plate and you unlock fast changeovers as your job variety grows. <strong>Cennetic has been supplying precision workholding solutions since 2010</strong> and serves 750+ customers across Europe, North America, and Southeast Asia — all backed by a 1-year warranty and free technical support.
 </div>
 
 <!-- ══════════════════════════════════════════════════
@@ -220,7 +220,7 @@ sourceId: 7475
 <p>Three things: (1) clean chips and swarf from the jaw ways and lead screw after every shift using a brush and compressed air; (2) lubricate the lead screw and sliding surfaces every 40–60 hours of use with a quality machine-tool way oil or EP grease; (3) periodically check jaw wear and flatness — worn jaws introduce angular error that cannot be compensated by re-indicating the vise itself. Cennetic includes a detailed maintenance checklist and torque specifications with every product, and replacement jaw sets are available separately.</p>
 
 <h3 id="what-does-cennetics-warranty-and-return-policy-cover">What does Cennetic’s warranty and return policy cover?</h3>
-<p>All Cennetic CNC workholding products carry a <strong>2-year warranty</strong> covering manufacturing defects in materials and workmanship. If a product fails due to a confirmed quality issue, Cennetic will arrange a replacement or refund. Returns are accepted for quality-related issues; the warranty does not cover damage caused by improper use, lack of maintenance, or modification of the product.</p>
+<p>All Cennetic CNC workholding products carry a <strong>1-year warranty</strong> covering manufacturing defects in materials and workmanship. If a product fails due to a confirmed quality issue, Cennetic will arrange a replacement or refund. Returns are accepted for quality-related issues; the warranty does not cover damage caused by improper use, lack of maintenance, or modification of the product.</p>
 
 <h3 id="which-industries-and-regions-does-cennetic-primarily-serve">Which industries and regions does Cennetic primarily serve?</h3>
 <p>Cennetic has shipped workholding solutions to customers in Germany, the UK, the United States, Canada, Vietnam, Thailand, Malaysia, and Singapore, among others. Primary industries served include automotive component machining, aerospace prototyping, electronics enclosure manufacturing, medical device parts, and general job-shop work. The company has been operating from Dalingshan Town, Dongguan, Guangdong since 2010 and holds ISO 9001 certification.</p>
@@ -230,7 +230,7 @@ sourceId: 7475
      ══════════════════════════════════════════════════ -->
 <div class="qf-cta-box">
   <p class="qf-cta-title">Ready to Upgrade Your CNC Workholding?</p>
-  <p class="qf-cta-sub">Get a free application assessment from Cennetic’s engineering team. 750+ customers across Europe, North America, and Southeast Asia trust our solutions — backed by a 2-year warranty and free technical support.</p>
+  <p class="qf-cta-sub">Get a free application assessment from Cennetic’s engineering team. 750+ customers across Europe, North America, and Southeast Asia trust our solutions — backed by a 1-year warranty and free technical support.</p>
   <div class="qf-cta-btns">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Workholding%20Explained%3A%20A%20Beginner's%20Guide%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-workholding-explained%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Assessment</a>
     <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>

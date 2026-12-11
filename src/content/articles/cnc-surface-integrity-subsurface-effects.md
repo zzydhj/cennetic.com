@@ -117,7 +117,7 @@ sourceId: 7229
 <p>Yes. Shot peening, laser shock peening, and low-plasticity burnishing can introduce compressive residual stress and mitigate minor subsurface damage. These are secondary processes, though — the most cost-effective approach is to get integrity right during machining.</p>
 
 <h3 id="what-guarantee-does-cennetic-offer-on-machined-parts">What guarantee does Cennetic offer on machined parts?</h3>
-<p>Cennetic backs its work with a 2-year warranty. Where there is a genuine quality defect, we support replacement or refund; we do not offer no-reason refunds in the absence of a quality issue. This keeps expectations clear for our customers across Europe, the Americas, and Southeast Asia.</p>
+<p>Cennetic backs its work with a 1-year warranty. Where there is a genuine quality defect, we support replacement or refund; we do not offer no-reason refunds in the absence of a quality issue. This keeps expectations clear for our customers across Europe, the Americas, and Southeast Asia.</p>
 
 <div class="qf-cta">
 <h2 id="take-control-of-your-surface-integrity-today">Take Control of Your Surface Integrity Today</h2>

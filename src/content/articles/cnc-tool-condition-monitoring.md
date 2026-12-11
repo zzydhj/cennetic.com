@@ -207,7 +207,7 @@ sourceId: 7269
   <p>Sensor condition, mounting integrity, cables, connectors, and signal quality should be checked periodically. Recommended calibration and verification intervals depend on the sensor type, operating environment, and production criticality. The monitoring plan should be included in the facility’s preventive maintenance procedure.</p>
 
   <h3 id="what-warranty-and-refund-policy-does-cennetic-offer">What warranty and refund policy does Cennetic offer?</h3>
-  <p>Cennetic provides a <strong>2-year warranty</strong> for applicable hardware, subject to the agreed warranty terms. Returns or refunds are not offered for non-quality reasons; where a confirmed product quality issue exists, Cennetic will assess and support an appropriate remedy according to the applicable agreement and policy.</p>
+  <p>Cennetic provides a <strong>1-year warranty</strong> for applicable hardware, subject to the agreed warranty terms. Returns or refunds are not offered for non-quality reasons; where a confirmed product quality issue exists, Cennetic will assess and support an appropriate remedy according to the applicable agreement and policy.</p>
 
   <div class="qf-cta-box">
     <h2 id="optimize-your-tool-monitoring-strategy-with-cennetic">Optimize Your Tool Monitoring Strategy With Cennetic</h2>

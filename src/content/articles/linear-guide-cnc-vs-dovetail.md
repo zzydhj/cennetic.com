@@ -131,7 +131,7 @@ sourceId: 2883
       </tr>
       <tr>
         <td>Warranty (Cennetic)</td>
-        <td colspan="2" style="text-align:center;">2-Year Warranty on all Cennetic linear guide CNC systems</td>
+        <td colspan="2" style="text-align:center;">1-Year Warranty on all Cennetic linear guide CNC systems</td>
       </tr>
     </tbody>
   </table>
@@ -156,7 +156,7 @@ sourceId: 2883
   <!-- 7. Testimonials -->
   <h2 id="6-what-our-customers-say-about-linear-guide-cnc-performance">6. What Our Customers Say About Linear Guide CNC Performance</h2>
 
-  <div class="qf-testimonial"><blockquote>“We run a 12-person precision parts shop in Stuttgart and had been using dovetail machines for years. After installing Cennetic linear guide CNC machines, our tolerance rejection rate on steel components dropped from 4.5% to under 0.8% within the first month. The rigidity difference when cutting hardened tool steel is immediately obvious — no chatter, no drift. The 2-year warranty gave us the confidence to commit to a full line upgrade.”</blockquote><figcaption>— Klaus M., Production Manager, KM Präzisionsteile GmbH, Stuttgart, Germany</figcaption></div>
+  <div class="qf-testimonial"><blockquote>“We run a 12-person precision parts shop in Stuttgart and had been using dovetail machines for years. After installing Cennetic linear guide CNC machines, our tolerance rejection rate on steel components dropped from 4.5% to under 0.8% within the first month. The rigidity difference when cutting hardened tool steel is immediately obvious — no chatter, no drift. The 1-year warranty gave us the confidence to commit to a full line upgrade.”</blockquote><figcaption>— Klaus M., Production Manager, KM Präzisionsteile GmbH, Stuttgart, Germany</figcaption></div>
 
   <div class="qf-testimonial"><blockquote>“Our shop in Michigan produces aluminum brackets for the automotive aftermarket. We were losing 6–8% of parts to dimensional failures caused by step loss and guide wear on our old dovetail machines. Cennetic’s linear guide CNC retrofit kit was straightforward — our technician completed the installation in two days. Six months later, our scrap rate is essentially zero and our throughput is up 28%. The ROI was faster than any capital equipment investment we’ve made.”</blockquote><figcaption>— David R., Owner, Great Lakes Precision Machining, Michigan, USA</figcaption></div>
 
@@ -196,7 +196,7 @@ sourceId: 2883
 
   <!-- 9. Highlight 总结框 -->
   <div class="qf-highlight">
-    <strong>Bottom Line:</strong> For any B2B application involving metals, hardwoods, composites, or production volumes — <strong>linear guide CNC</strong> machines deliver measurably superior rigidity, accuracy, and long-term reliability. Cennetic has deployed <strong>750+ linear guide CNC systems</strong> across Europe, North America, and Southeast Asia since 2010. All systems carry a <strong>2-year warranty</strong> covering manufacturing defects and component failures, and are CE certified for international deployment.
+    <strong>Bottom Line:</strong> For any B2B application involving metals, hardwoods, composites, or production volumes — <strong>linear guide CNC</strong> machines deliver measurably superior rigidity, accuracy, and long-term reliability. Cennetic has deployed <strong>750+ linear guide CNC systems</strong> across Europe, North America, and Southeast Asia since 2010. All systems carry a <strong>1-year warranty</strong> covering manufacturing defects and component failures, and are CE certified for international deployment.
     <br><br>
     <strong>Refund Policy:</strong> Cennetic supports refunds for verified quality issues. We stand behind every system we ship and our technical team is available to resolve any performance concern before a return is considered.
   </div>
@@ -223,7 +223,7 @@ sourceId: 2883
   <p>Absolutely. Modern linear guide carriages have dynamic load capacities exceeding 35 kN, which surpasses most dovetail guide systems. The recirculating ball design distributes cutting loads across multiple bearing rows simultaneously, and preloading eliminates play under shock loads. Cennetic linear guide CNC machines are actively used for heavy roughing of steel, cast iron, and titanium alloys in automotive die shops and aerospace subcontract facilities.</p>
 
   <h3 id="q7-what-is-cennetics-warranty-and-return-policy">Q7: What is Cennetic’s warranty and return policy?</h3>
-  <p>All Cennetic CNC systems carry a <strong>2-year warranty</strong> covering manufacturing defects and component failures. Refunds are supported for verified quality issues. We do not offer no-reason returns, but our technical team is available to resolve any performance concern before a return is considered. Contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
+  <p>All Cennetic CNC systems carry a <strong>1-year warranty</strong> covering manufacturing defects and component failures. Refunds are supported for verified quality issues. We do not offer no-reason returns, but our technical team is available to resolve any performance concern before a return is considered. Contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
 
   <!-- 11. CTA Box -->
   <div class="qf-cta-box">

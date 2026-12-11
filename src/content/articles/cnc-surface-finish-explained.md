@@ -293,9 +293,9 @@ sourceId: 7483
       </tr>
       <tr>
         <td><strong>Warranty</strong></td>
-        <td>2 years</td>
+        <td>1 year</td>
         <td>Varies (typically 1 year)</td>
-        <td>Longer coverage</td>
+        <td>Consistent written terms</td>
       </tr>
     </tbody>
   </table>
@@ -494,7 +494,7 @@ sourceId: 7483
 
   <h3 id="what-warranty-does-cennetic-offer">What warranty does Cennetic offer?</h3>
   <p>
-    Cennetic provides a <strong>2-year warranty</strong> on all CNC
+    Cennetic provides a <strong>1-year warranty</strong> on all CNC
     machined components and machine systems against quality-related
     defects. Parts with documented surface finish non-conformances
     are replaced or reworked at no charge. Contact

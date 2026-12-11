@@ -108,10 +108,10 @@ sourceId: 7352
   <p>Absolutely. Because physics-informed models require far less training data than pure machine learning, they are ideal for high-mix, low-volume environments. You can train the model on as few as 50–100 parts and still achieve reliable optimization. This significantly reduces setup time and scrap on custom or prototype jobs — a key advantage for job shops and contract manufacturers.</p>
 
   <h3 id="what-certifications-does-cennetics-solution-hold">What certifications does Cennetic’s solution hold?</h3>
-  <p>Cennetic’s manufacturing operations are <strong>ISO 9001:2015 certified</strong>, and our CNC machines comply with <strong>CE</strong> and <strong>RoHS</strong> directives. All machines are backed by a <strong>2-year warranty</strong>. Our physics-informed algorithms are benchmarked against published NIST machining simulation standards for accuracy validation.</p>
+  <p>Cennetic’s manufacturing operations are <strong>ISO 9001:2015 certified</strong>, and our CNC machines comply with <strong>CE</strong> and <strong>RoHS</strong> directives. All machines are backed by a <strong>1-year warranty</strong>. Our physics-informed algorithms are benchmarked against published NIST machining simulation standards for accuracy validation.</p>
 
   <h3 id="what-is-cennetics-refund-and-warranty-policy">What is Cennetic’s refund and warranty policy?</h3>
-  <p>Cennetic offers a <strong>2-year warranty</strong> on all CNC machines. Refunds are supported in cases of verified quality issues. Returns without a quality-related reason are not accepted. Our after-sales team in Dongguan provides remote diagnostics and on-site support to resolve issues efficiently.</p>
+  <p>Cennetic offers a <strong>1-year warranty</strong> on all CNC machines. Refunds are supported in cases of verified quality issues. Returns without a quality-related reason are not accepted. Our after-sales team in Dongguan provides remote diagnostics and on-site support to resolve issues efficiently.</p>
 
   <h3 id="how-long-does-implementation-take">How long does implementation take?</h3>
   <p>Typical deployment takes <strong>2–4 weeks</strong>, including sensor installation, model training, and production validation. Cennetic’s engineers provide full on-site support and operator training. Most clients realize measurable ROI within <strong>3 months</strong> through reduced scrap, longer tool life, and increased throughput.</p>

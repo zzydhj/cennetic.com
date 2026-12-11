@@ -28,7 +28,7 @@ faq:
   - q: How does a closed loop CNC system affect maintenance requirements?
     a: A closed loop CNC system significantly improves maintenance management compared to open loop. Servo drives continuously monitor following error trends, motor current draw, velocity ripple, and thermal state. Gradual degradation in these parameters — caused by ballscrew wear, bearing deterioration, lubrication breakdown, or encoder contamination — is detectable weeks or months before a failure occurs, enabling planned maintenance rather than emergency repair. This predictive capability is one of the most valuable operational benefits of closed loop architecture in production environments where unplanned downtime carries significant cost.
   - q: What is Cennetic’s warranty and refund policy for CNC systems?
-    a: All Cennetic CNC machines and retrofit systems come with a 2-year warranty covering manufacturing defects and verified quality issues. If a confirmed quality problem is identified, we support full refunds or replacement. We do not offer no-reason returns for correctly functioning systems. Our after-sales team provides technical support, spare parts supply, and application engineering assistance throughout the warranty period. Contact us for full warranty terms and a free closed loop retrofit assessment.
+    a: All Cennetic CNC machines and retrofit systems come with a 1-year warranty covering manufacturing defects and verified quality issues. If a confirmed quality problem is identified, we support full refunds or replacement. We do not offer no-reason returns for correctly functioning systems. Our after-sales team provides technical support, spare parts supply, and application engineering assistance throughout the warranty period. Contact us for full warranty terms and a free closed loop retrofit assessment.
 sourceId: 2899
 ---
 
@@ -218,7 +218,7 @@ sourceId: 2899
 
   <!-- 9. Highlight Box -->
   <div class="qf-highlight-box">
-    🏭 <strong>About Cennetic CNC:</strong> Founded in <strong>2010</strong> in Daling Mountain Town, Dongguan, Guangdong, Cennetic has <strong>15 years</strong> of CNC manufacturing and applications experience, serving <strong>750+ customers</strong> across Europe, North America, and Southeast Asia. All machines and retrofit systems come with a <strong>2-year warranty</strong>. Verified quality issues are fully covered under our refund policy. Our engineering team provides closed loop system specification, tuning support, and retrofit project management for a wide range of CNC machine types and controllers.
+    🏭 <strong>About Cennetic CNC:</strong> Founded in <strong>2010</strong> in Daling Mountain Town, Dongguan, Guangdong, Cennetic has <strong>15 years</strong> of CNC manufacturing and applications experience, serving <strong>750+ customers</strong> across Europe, North America, and Southeast Asia. All machines and retrofit systems come with a <strong>1-year warranty</strong>. Verified quality issues are fully covered under our refund policy. Our engineering team provides closed loop system specification, tuning support, and retrofit project management for a wide range of CNC machine types and controllers.
   </div>
 
   <img decoding="async" src="https://media.cennetic.com/images/2026/06/closed-loop-cnc-system-3.webp" alt="accuracy comparison graph open loop vs closed loop CNC system positional error data" width="1200" height="686" loading="lazy">
@@ -253,13 +253,13 @@ sourceId: 2899
 
   <div class="qf-faq-item">
     <h3 id="what-is-cennetics-warranty-and-refund-policy-for-cnc-systems">What is Cennetic’s warranty and refund policy for CNC systems?</h3>
-    <p>All Cennetic CNC machines and retrofit systems come with a <strong>2-year warranty</strong> covering manufacturing defects and verified quality issues. If a confirmed quality problem is identified, we support full refunds or replacement. We do not offer no-reason returns for correctly functioning systems. Our after-sales team provides technical support, spare parts supply, and application engineering assistance throughout the warranty period. <a href="/contact-us/" rel="noopener">Contact us</a> for full warranty terms and a free closed loop retrofit assessment.</p>
+    <p>All Cennetic CNC machines and retrofit systems come with a <strong>1-year warranty</strong> covering manufacturing defects and verified quality issues. If a confirmed quality problem is identified, we support full refunds or replacement. We do not offer no-reason returns for correctly functioning systems. Our after-sales team provides technical support, spare parts supply, and application engineering assistance throughout the warranty period. <a href="/contact-us/" rel="noopener">Contact us</a> for full warranty terms and a free closed loop retrofit assessment.</p>
   </div>
 
   <!-- 11. CTA Box -->
   <div class="qf-cta-box">
     <h3 id="ready-to-upgrade-to-a-closed-loop-cnc-system">Ready to Upgrade to a Closed Loop CNC System?</h3>
-    <p>Eliminate step loss, reduce scrap, and achieve micron-level accuracy. Cennetic provides closed loop servo systems and retrofit solutions backed by 15 years of experience, 750+ global customers, and a 2-year warranty.</p>
+    <p>Eliminate step loss, reduce scrap, and achieve micron-level accuracy. Cennetic provides closed loop servo systems and retrofit solutions backed by 15 years of experience, 750+ global customers, and a 1-year warranty.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22Closed%20Loop%20CNC%20System%20vs%20Open%20Loop%3A%20Accuracy%20Showdown%22%20on%20https%3A%2F%2Fcennetic.com%2Fclosed-loop-cnc-system%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get Free Retrofit Assessment</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>

@@ -28,7 +28,7 @@ faq:
   - q: Can Cennetic machines support lights-out and automated aerospace production?
     a: Yes. Cennetic’s QF-5AX is automation-ready, supporting integration with pallet changer systems for extended unattended operation and robotic part loading/unloading systems for lights-out production. Many aerospace suppliers running high-volume bracket and fitting production use pallet changers to load the next part while the current part is being machined, achieving near-continuous spindle utilization. Our engineering team can advise on automation integration options for your specific production volume and part mix.
   - q: What is Cennetic’s warranty and refund policy?
-    a: All Cennetic CNC machines come with a comprehensive 2-year warranty covering manufacturing defects and verified quality issues. If a confirmed quality problem is identified, we support full refunds or machine replacement. We do not offer no-reason returns for correctly functioning machines. Our after-sales team provides technical support, spare parts supply, and application engineering assistance throughout the warranty period and beyond. Contact us for full warranty terms and a free technical consultation.
+    a: All Cennetic CNC machines come with a comprehensive 1-year warranty covering manufacturing defects and verified quality issues. If a confirmed quality problem is identified, we support full refunds or machine replacement. We do not offer no-reason returns for correctly functioning machines. Our after-sales team provides technical support, spare parts supply, and application engineering assistance throughout the warranty period and beyond. Contact us for full warranty terms and a free technical consultation.
 sourceId: 2910
 ---
 
@@ -202,7 +202,7 @@ sourceId: 2910
         <td>Warranty</td>
         <td>1 year</td>
         <td>2 years</td>
-        <td><strong>2 years</strong></td>
+        <td><strong>1 year</strong></td>
         <td>—</td>
       </tr>
     </tbody>
@@ -219,7 +219,7 @@ sourceId: 2910
 
   <div class="qf-testimonial"><blockquote>“We produce structural titanium brackets and aluminum airframe fittings for Tier-1 aerospace primes in France and Germany. Before Cennetic, our 3-axis setup required four separate fixturings per bracket — each re-fixturing introduced cumulative error that pushed our scrap rate to nearly 12%. After installing the QF-5AX, we machine each bracket complete in a single setup. Scrap dropped to under 2%, cycle time fell by 35%, and we passed our customer’s first article inspection on the first submission. The Heidenhain TNC 640 controller and the machine’s thermal stability were the deciding factors.”</blockquote><figcaption>— Marc D., Manufacturing Director · Aerospace Structural Components Supplier, Toulouse, France</figcaption></div>
 
-  <div class="qf-testimonial"><blockquote>“Our shop machines Inconel 718 turbine seal rings and titanium compressor housings for a US defense prime contractor. Tool life on Inconel was our biggest cost driver — we were burning through end mills every 45 minutes on our previous machine. Cennetic’s 70-bar through-spindle coolant system and the machine’s rigidity transformed our Inconel process. Tool life extended by over 40%, surface finish improved from Ra 1.6 to Ra 0.6 µm consistently, and we’ve had zero dimensional non-conformances on 14 consecutive production lots. The 2-year warranty and responsive technical support sealed the decision.”</blockquote><figcaption>— David R., Senior Process Engineer · Precision Turbomachinery Components Manufacturer, Ontario, Canada</figcaption></div>
+  <div class="qf-testimonial"><blockquote>“Our shop machines Inconel 718 turbine seal rings and titanium compressor housings for a US defense prime contractor. Tool life on Inconel was our biggest cost driver — we were burning through end mills every 45 minutes on our previous machine. Cennetic’s 70-bar through-spindle coolant system and the machine’s rigidity transformed our Inconel process. Tool life extended by over 40%, surface finish improved from Ra 1.6 to Ra 0.6 µm consistently, and we’ve had zero dimensional non-conformances on 14 consecutive production lots. The 1-year warranty and responsive technical support sealed the decision.”</blockquote><figcaption>— David R., Senior Process Engineer · Precision Turbomachinery Components Manufacturer, Ontario, Canada</figcaption></div>
 
   <div class="qf-testimonial"><blockquote>“Chúng tôi gia công các chi tiết kết cấu nhôm 7075 và titan cho khách hàng trong ngành hàng không vũ trụ tại Singapore và Nhật Bản. Yêu cầu dung sai rất chặt — ±0.005mm — và khách hàng yêu cầu báo cáo đo lường đầy đủ cho từng lô hàng. Máy QF-5AX của Cennetic cho phép chúng tôi gia công hoàn chỉnh trong một lần gá, loại bỏ sai số tích lũy từ nhiều lần gá đặt. Độ chính xác định vị ±0.005mm được duy trì ổn định qua các ca sản xuất dài. Đây là khoản đầu tư tốt nhất chúng tôi đã thực hiện trong 5 năm qua.”</blockquote><figcaption>— Thanh N., General Manager · Aerospace Precision Parts Manufacturer, Ho Chi Minh City, Vietnam</figcaption></div>
 
@@ -236,7 +236,7 @@ sourceId: 2910
         <li>Full RTCP/TCPM support for accurate 5-axis simultaneous toolpaths</li>
         <li>Thermal compensation system maintains accuracy across long production runs</li>
         <li>Automation-ready: pallet changer and robotic integration supported</li>
-        <li>2-year warranty with quality-issue refund policy</li>
+        <li>1-year warranty with quality-issue refund policy</li>
       </ul>
     </div>
     <div class="qf-cons">
@@ -253,7 +253,7 @@ sourceId: 2910
 
   <!-- 8. Highlight Box -->
   <div class="qf-highlight-box">
-    🏭 <strong>About Cennetic CNC:</strong> Founded in <strong>2010</strong> in Daling Mountain Town, Dongguan, Guangdong, Cennetic has <strong>15 years</strong> of CNC manufacturing and applications experience, serving <strong>750+ customers</strong> across Europe, North America, and Southeast Asia. All machines come with a <strong>2-year warranty</strong>. Verified quality issues are fully covered under our refund policy. Our engineering team provides application-specific support for aerospace machining setups, toolpath strategy, and controller configuration.
+    🏭 <strong>About Cennetic CNC:</strong> Founded in <strong>2010</strong> in Daling Mountain Town, Dongguan, Guangdong, Cennetic has <strong>15 years</strong> of CNC manufacturing and applications experience, serving <strong>750+ customers</strong> across Europe, North America, and Southeast Asia. All machines come with a <strong>1-year warranty</strong>. Verified quality issues are fully covered under our refund policy. Our engineering team provides application-specific support for aerospace machining setups, toolpath strategy, and controller configuration.
   </div>
 
   <!-- 9. Real-World Application Case -->
@@ -301,13 +301,13 @@ sourceId: 2910
 
   <div class="qf-faq-item">
     <h3 id="what-is-cennetics-warranty-and-refund-policy">What is Cennetic’s warranty and refund policy?</h3>
-    <p>All Cennetic CNC machines come with a comprehensive <strong>2-year warranty</strong> covering manufacturing defects and verified quality issues. If a confirmed quality problem is identified, we support full refunds or machine replacement. We do not offer no-reason returns for correctly functioning machines. Our after-sales team provides technical support, spare parts supply, and application engineering assistance throughout the warranty period and beyond. <a href="/contact-us/" rel="noopener">Contact us</a> for full warranty terms and a free technical consultation.</p>
+    <p>All Cennetic CNC machines come with a comprehensive <strong>1-year warranty</strong> covering manufacturing defects and verified quality issues. If a confirmed quality problem is identified, we support full refunds or machine replacement. We do not offer no-reason returns for correctly functioning machines. Our after-sales team provides technical support, spare parts supply, and application engineering assistance throughout the warranty period and beyond. <a href="/contact-us/" rel="noopener">Contact us</a> for full warranty terms and a free technical consultation.</p>
   </div>
 
   <!-- 11. CTA Box -->
   <div class="qf-cta-box">
     <h3 id="ready-to-elevate-your-aerospace-machining-capability">Ready to Elevate Your Aerospace Machining Capability?</h3>
-    <p>Get a 5-axis CNC machine built for titanium, Inconel, and aluminum aerospace components — ±0.005mm accuracy, 70-bar coolant, Heidenhain or Siemens controller. Backed by 15 years of experience, 750+ global customers, and a 2-year warranty.</p>
+    <p>Get a 5-axis CNC machine built for titanium, Inconel, and aluminum aerospace components — ±0.005mm accuracy, 70-bar coolant, Heidenhain or Siemens controller. Backed by 15 years of experience, 750+ global customers, and a 1-year warranty.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22Best%20CNC%20Machine%20for%20Aerospace%20Parts%20Manufacturing%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-machine-for-aerospace%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get Free Consultation</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>

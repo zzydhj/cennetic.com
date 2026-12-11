@@ -259,7 +259,7 @@ sourceId: 7546
 <!-- ⑪ CTA Box -->
 <div class="qf-cta-box">
   <h3 id="ready-to-boost-your-cnc-efficiency">Ready to Boost Your CNC Efficiency?</h3>
-  <p>Cennetic has helped 750+ manufacturers across Europe, North America, and Southeast Asia master CNC subprogram programming and cut programming time by up to 40%. Founded in 2010 and based in Daling Mountain, Dongguan, Guangdong — we combine 15 years of hands-on CNC expertise with world-class machine quality and a 2-year warranty on every machine.</p>
+  <p>Cennetic has helped 750+ manufacturers across Europe, North America, and Southeast Asia master CNC subprogram programming and cut programming time by up to 40%. Founded in 2010 and based in Daling Mountain, Dongguan, Guangdong — we combine 15 years of hands-on CNC expertise with world-class machine quality and a 1-year warranty on every machine.</p>
   <div class="qf-cta-buttons">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Subprogram%20M98%20M99%3A%20Complete%20Beginner's%20Guide%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-subprogram-m98-m99%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Consultation</a>
     <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>

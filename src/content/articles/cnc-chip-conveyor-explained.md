@@ -142,7 +142,7 @@ sourceId: 7566
 
 <div class="qf-testimonial"><blockquote>“We run a high-mix job shop in the Netherlands machining aluminium and stainless steel. Before installing the Cennetic hinged belt conveyor, our operators were spending 30–40 minutes per shift manually clearing chips. Now the machine runs lights-out from Friday evening to Monday morning without any chip-related stoppages. The ROI was under four months.”</blockquote></div>
 
-<div class="qf-testimonial"><blockquote>“We manufacture orthopedic implant components in titanium and cobalt-chrome. Chip management was our biggest headache — stringy titanium was jamming our old conveyor twice a shift. Cennetic’s engineering team analysed our chip morphology and specified a custom hinged belt configuration. We’ve had zero jams in seven months. The 2-year warranty gave us confidence in the investment.”</blockquote></div>
+<div class="qf-testimonial"><blockquote>“We manufacture orthopedic implant components in titanium and cobalt-chrome. Chip management was our biggest headache — stringy titanium was jamming our old conveyor twice a shift. Cennetic’s engineering team analysed our chip morphology and specified a custom hinged belt configuration. We’ve had zero jams in seven months. The 1-year warranty gave us confidence in the investment.”</blockquote></div>
 
 <div class="qf-testimonial"><blockquote>“เราผลิตชิ้นส่วนยานยนต์จากเหล็กกล้าในปริมาณสูง การสะสมของเศษโลหะทำให้เครื่องจักรหยุดทำงานบ่อยครั้ง หลังจากติดตั้งระบบสายพานลำเลียงของ Cennetic สายการผลิตของเราทำงานได้อย่างต่อเนื่องตลอด 3 กะโดยไม่มีการหยุดชะงัก ทีมสนับสนุนตอบสนองรวดเร็วและเป็นมืออาชีพมาก”
   (“We produce high-volume automotive steel components. Chip accumulation was causing frequent machine stoppages. After installing Cennetic’s conveyor system, our production line runs continuously across all 3 shifts without interruption. The support team is fast and highly professional.”)</blockquote></div>
@@ -162,7 +162,7 @@ sourceId: 7566
       <li>Enables unattended and lights-out manufacturing cycles</li>
       <li>Perforated belt design recovers and recirculates coolant</li>
       <li>Compatible with all major CNC control platforms</li>
-      <li>Cennetic systems carry a 2-year warranty with quality-backed return policy</li>
+      <li>Cennetic systems carry a 1-year warranty with quality-backed return policy</li>
     </ul>
   </div>
   <div class="qf-cons">
@@ -200,7 +200,7 @@ sourceId: 7566
 <p>Yes. Cennetic’s hinged belt conveyors feature a perforated belt that allows coolant to drain back into the machine sump during chip transport. For high-pressure or high-volume coolant applications, we offer an integrated drum filter or paper band filtration system that removes fine swarf particles before the coolant is recirculated — extending coolant service life and protecting pump components.</p>
 
 <h3 id="what-is-cennetics-warranty-and-return-policy">What is Cennetic’s warranty and return policy?</h3>
-<p>All Cennetic chip conveyors carry a <strong>2-year warranty</strong> covering manufacturing defects and component failures under normal operating conditions. Returns are supported for confirmed quality issues — we do not accept no-reason returns for correctly specified and undamaged units. For warranty claims or technical support, contact <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a>.</p>
+<p>All Cennetic chip conveyors carry a <strong>1-year warranty</strong> covering manufacturing defects and component failures under normal operating conditions. Returns are supported for confirmed quality issues — we do not accept no-reason returns for correctly specified and undamaged units. For warranty claims or technical support, contact <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a>.</p>
 
 <!-- 11. CTA -->
 <div class="qf-cta-box">

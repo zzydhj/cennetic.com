@@ -218,11 +218,11 @@ sourceId: 7503
     inspection room.
   </p>
 
-  <h3 id="35-iso-90012015-certified-2-year-warranty">3.5 ISO 9001:2015 Certified — 2-Year Warranty</h3>
+  <h3 id="35-iso-90012015-certified-2-year-warranty">3.5 ISO 9001:2015 Certified — 1-Year Warranty</h3>
   <p>
     All Cennetic <strong>CNC CMM</strong> systems are manufactured under
     <strong>ISO 9001:2015</strong> certified processes and carry a
-    <strong>2-year warranty</strong> covering mechanical structure, probe
+    <strong>1-year warranty</strong> covering mechanical structure, probe
     system, drive motors, and control electronics. Quality-related issues
     are supported with remote diagnostics, replacement parts, and on-site
     service in covered regions.
@@ -386,7 +386,7 @@ sourceId: 7503
         <li>Generates traceable reports for ISO, AS9100, FDA compliance</li>
         <li>Reduces scrap and rework — typical ROI within 12–18 months</li>
         <li>Supports all four CMM types for any part size or application</li>
-        <li>2-year warranty, ISO 9001:2015 certified manufacturing</li>
+        <li>1-year warranty, ISO 9001:2015 certified manufacturing</li>
       </ul>
     </div>
     <div class="qf-cons">
@@ -411,7 +411,7 @@ sourceId: 7503
     <strong>12–18 months</strong>. Cennetic has delivered this outcome to
     <strong>750+ customers</strong> across the USA, Europe, and Southeast
     Asia since <strong>2010</strong>. All systems carry a
-    <strong>2-year warranty</strong> and full on-site commissioning support.
+    <strong>1-year warranty</strong> and full on-site commissioning support.
   </div>
 
   <!-- ⑩ FAQ -->
@@ -472,7 +472,7 @@ sourceId: 7503
 
   <h3 id="what-warranty-does-cennetic-offer-on-cnc-cmm-systems">What warranty does Cennetic offer on CNC CMM systems?</h3>
   <p>
-    Cennetic provides a <strong>2-year warranty</strong> on all
+    Cennetic provides a <strong>1-year warranty</strong> on all
     <strong>CNC CMM</strong> systems, covering the mechanical structure,
     probe system, drive motors, and control electronics. Warranty support
     includes remote diagnostics, replacement parts dispatch, and on-site

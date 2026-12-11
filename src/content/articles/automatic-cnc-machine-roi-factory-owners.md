@@ -22,7 +22,7 @@ faq:
   - q: How long can an automatic CNC machine run unattended?
     a: Cennetic’s automatic CNC machines with ATC and robotic part loading can run unattended for up to 8 hours, enabling true lights-out manufacturing overnight.
   - q: What warranty does Cennetic offer on automatic CNC machines?
-    a: All Cennetic automatic CNC machines come with a 2-year warranty covering all major components.
+    a: All Cennetic automatic CNC machines come with a 1-year warranty covering all major components.
   - q: Which industries benefit most from automatic CNC machines?
     a: The highest ROI is typically seen in automotive parts production, medical device manufacturing, aerospace components, and high-volume job shops.
   - q: Does Cennetic support customers in Europe and Southeast Asia?
@@ -45,7 +45,7 @@ sourceId: 2852
 
 <h2 id="2-why-automatic-cnc-machines-outperform-manual">2. Why Automatic CNC Machines Outperform Manual</h2>
 <p>Manual CNC machines require constant operator attention for tool changes, part loading, and adjustments. An <strong>automatic CNC machine</strong>, equipped with automatic tool changers (ATC) and robotic part handling, can run unattended for hours — even overnight in lights-out mode. The performance gap is significant across every key metric: throughput, scrap rate, labor cost, and consistency.</p>
-<p>Cennetic’s automatic CNC machines are <strong>CE and ISO 9001 certified</strong>, backed by a <strong>2-year warranty</strong> on all components, and have been trusted by 750+ factories across Europe, North America, and Southeast Asia since our founding in 2010 in Daling Mountain Town, Dongguan, Guangdong.</p>
+<p>Cennetic’s automatic CNC machines are <strong>CE and ISO 9001 certified</strong>, backed by a <strong>1-year warranty</strong> on all components, and have been trusted by 750+ factories across Europe, North America, and Southeast Asia since our founding in 2010 in Daling Mountain Town, Dongguan, Guangdong.</p>
 
 <h2 id="3-real-world-case-study-precision-auto-parts-co">3. Real-World Case Study: Precision Auto Parts Co.</h2>
 <p>Precision Auto Parts Co., a factory owner in Ohio, USA, was struggling with inconsistent quality and high labor costs. They operated 10 manual CNC machines, each requiring one operator per shift. After evaluating automatic CNC vs manual CNC, they replaced 5 manual machines with 3 Cennetic automatic CNC machines with ATC. The results after 12 months:</p>
@@ -69,7 +69,7 @@ sourceId: 2852
     <tr><td>Scrap Rate</td><td>&lt;2%</td><td>5–10%</td></tr>
     <tr><td>Annual Maintenance Cost</td><td>~$2,000 (reference only)</td><td>~$1,500 (reference only)</td></tr>
     <tr><td>Initial Investment</td><td>~$80,000 (reference only)</td><td>~$40,000 (reference only)</td></tr>
-    <tr><td>Warranty</td><td>2-year full warranty</td><td>Varies by brand</td></tr>
+    <tr><td>Warranty</td><td>1-year full warranty</td><td>Varies by brand</td></tr>
     <tr><td>Certification</td><td>CE + ISO 9001</td><td>Varies</td></tr>
   </tbody>
 </table>
@@ -105,7 +105,7 @@ sourceId: 2852
 
 <h2 id="7-what-our-customers-say">7. What Our Customers Say</h2>
 <div class="qf-testimonial"><blockquote>“We replaced four aging manual machines with two Cennetic automatic CNC units at our Michigan facility. Within eight months, our per-part labor cost dropped by 55% and our reject rate went from 7% to under 2%. The ROI was faster than any capital investment we’ve made in the past decade.”</blockquote><figcaption>— James R., Production Manager, Tier-2 Automotive Supplier, Michigan, USA</figcaption></div>
-<div class="qf-testimonial"><blockquote>“As a precision engineering workshop in Stuttgart, quality consistency is non-negotiable for our aerospace clients. Cennetic’s ATC system and real-time monitoring dashboard gave us the traceability and repeatability we needed. We’ve since ordered three more machines — the 2-year warranty and responsive after-sales support sealed the deal.”</blockquote><figcaption>— Klaus M., Workshop Director, Precision Engineering GmbH, Stuttgart, Germany</figcaption></div>
+<div class="qf-testimonial"><blockquote>“As a precision engineering workshop in Stuttgart, quality consistency is non-negotiable for our aerospace clients. Cennetic’s ATC system and real-time monitoring dashboard gave us the traceability and repeatability we needed. We’ve since ordered three more machines — the 1-year warranty and responsive after-sales support sealed the deal.”</blockquote><figcaption>— Klaus M., Workshop Director, Precision Engineering GmbH, Stuttgart, Germany</figcaption></div>
 <div class="qf-testimonial"><blockquote>“We run a mid-sized CNC job shop in Ho Chi Minh City serving electronics and consumer goods manufacturers. Switching to Cennetic automatic CNC machines helped us cut changeover time dramatically and win larger contracts we couldn’t handle before.”</blockquote><figcaption>— Nguyen T.H., Owner, Precision Parts Workshop, Ho Chi Minh City, Vietnam</figcaption></div>
 
 <h2 id="8-pros-and-cons-automatic-cnc-vs-manual-cnc">8. Pros and Cons: Automatic CNC vs Manual CNC</h2>
@@ -119,7 +119,7 @@ sourceId: 2852
       <li>Scrap rate consistently below 2%</li>
       <li>IoT real-time monitoring &amp; remote alerts</li>
       <li>Faster ROI: typically 12–18 months</li>
-      <li>CE + ISO 9001 certified; 2-year warranty</li>
+      <li>CE + ISO 9001 certified; 1-year warranty</li>
     </ul>
   </div>
   <div class="qf-cons">
@@ -137,7 +137,7 @@ sourceId: 2852
 <h2 id="9-industry-expert-insight">9. Industry Expert Insight</h2>
 <blockquote><em>“The shift from manual to automatic CNC machines is not just about speed; it’s about consistency and the ability to run lights-out. Factory owners who hesitate risk falling behind competitors who can produce more with fewer errors.”</em><br>— <strong>John Miller</strong>, Independent Manufacturing Consultant, 20+ years in CNC automation</blockquote>
 
-<div class="qf-highlight"><strong>Bottom Line:</strong> An automatic CNC machine from Cennetic typically pays for itself in <strong>12–18 months</strong> through labor savings, scrap reduction, and throughput gains. With a <strong>2-year warranty</strong>, <strong>CE + ISO 9001 certification</strong>, and support from a team with <strong>15 years of CNC industry experience</strong>, the risk of switching is lower than the risk of staying still.</div>
+<div class="qf-highlight"><strong>Bottom Line:</strong> An automatic CNC machine from Cennetic typically pays for itself in <strong>12–18 months</strong> through labor savings, scrap reduction, and throughput gains. With a <strong>1-year warranty</strong>, <strong>CE + ISO 9001 certification</strong>, and support from a team with <strong>15 years of CNC industry experience</strong>, the risk of switching is lower than the risk of staying still.</div>
 
 <h2 id="10-frequently-asked-questions">10. Frequently Asked Questions</h2>
 <div class="qf-faq-item">
@@ -150,7 +150,7 @@ sourceId: 2852
 </div>
 <div class="qf-faq-item">
   <h3 id="what-warranty-does-cennetic-offer-on-automatic-cnc-machines">What warranty does Cennetic offer on automatic CNC machines?</h3>
-  <p>All Cennetic automatic CNC machines come with a <strong>2-year warranty</strong> covering all major components.</p>
+  <p>All Cennetic automatic CNC machines come with a <strong>1-year warranty</strong> covering all major components.</p>
 </div>
 <div class="qf-faq-item">
   <h3 id="which-industries-benefit-most-from-automatic-cnc-machines">Which industries benefit most from automatic CNC machines?</h3>

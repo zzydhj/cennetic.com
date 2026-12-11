@@ -132,7 +132,7 @@ sourceId: 7316
   </div>
 
   <div class="qf-highlight">
-    <strong>Cennetic Service Guarantee:</strong> We stand by the quality of our machining and cost modeling services. We offer a solid <strong>2-year warranty</strong> on our manufactured parts. <strong>Refund Policy:</strong> While we do not support unconditional returns without reason, we fully support refunds or remakes for any confirmed quality issues. Your investment is safe with us.
+    <strong>Cennetic Service Guarantee:</strong> We stand by the quality of our machining and cost modeling services. We offer a solid <strong>1-year warranty</strong> on our manufactured parts. <strong>Refund Policy:</strong> While we do not support unconditional returns without reason, we fully support refunds or remakes for any confirmed quality issues. Your investment is safe with us.
   </div>
 
   <h2 id="faq-cnc-cost-modeling">FAQ: CNC Cost Modeling</h2>

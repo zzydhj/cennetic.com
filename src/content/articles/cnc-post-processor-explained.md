@@ -30,7 +30,7 @@ faq:
   - q: Does Cennetic provide post processors for machines they didn’t manufacture?
     a: Yes. While we specialize in posts for Cennetic machining centers, our engineering team also develops custom posts for third-party machines. We support all major controllers including Fanuc, Heidenhain TNC 320/530/640, Siemens 828D/840D, Mitsubishi M70/M80, Mazatrol, and Haas. Contact us with your machine spec sheet for a free assessment.
   - q: What is Cennetic’s refund and warranty policy for post processors?
-    a: All Cennetic custom post processors come with a 2-year warranty. If the post has a verified quality issue (e.g., incorrect G-code output for a documented operation), we will fix it at no charge or issue a full refund. We do not support no-reason returns for correctly functioning posts. Lifetime free updates are included for all customers.
+    a: All Cennetic custom post processors come with a 1-year warranty. If the post has a verified quality issue (e.g., incorrect G-code output for a documented operation), we will fix it at no charge or issue a full refund. We do not support no-reason returns for correctly functioning posts. Lifetime free updates are included for all customers.
 sourceId: 7510
 ---
 
@@ -203,7 +203,7 @@ END PGM DRILL_PROG MM</code></pre>
       <tr>
         <td>Warranty</td>
         <td>None</td>
-        <td>2-year warranty on all Cennetic posts</td>
+        <td>1-year warranty on all Cennetic posts</td>
       </tr>
       <tr>
         <td>Best For</td>
@@ -270,7 +270,7 @@ END PGM DRILL_PROG MM</code></pre>
 
   <!-- 9. Highlight Box -->
   <div class="qf-highlight-box">
-    🏭 <strong>About Cennetic CNC:</strong> Founded in 2010 in <strong>Daling Mountain Town, Dongguan, Guangdong</strong>, Cennetic has 15 years of CNC post processor development experience, with <strong>750+ customers</strong> served across Europe, North America, and Southeast Asia. All custom posts come with a <strong>2-year warranty</strong> and <strong>lifetime free updates</strong>. Quality issues are fully covered under our refund policy.
+    🏭 <strong>About Cennetic CNC:</strong> Founded in 2010 in <strong>Daling Mountain Town, Dongguan, Guangdong</strong>, Cennetic has 15 years of CNC post processor development experience, with <strong>750+ customers</strong> served across Europe, North America, and Southeast Asia. All custom posts come with a <strong>1-year warranty</strong> and <strong>lifetime free updates</strong>. Quality issues are fully covered under our refund policy.
   </div>
 
   <!-- 10. FAQ -->
@@ -308,13 +308,13 @@ END PGM DRILL_PROG MM</code></pre>
 
   <div class="qf-faq-item">
     <h3 id="what-is-cennetics-refund-and-warranty-policy-for-post-proces">What is Cennetic’s refund and warranty policy for post processors?</h3>
-    <p>All Cennetic custom post processors come with a <strong>2-year warranty</strong>. If the post has a verified quality issue (e.g., incorrect G-code output for a documented operation), we will fix it at no charge or issue a full refund. We do not support no-reason returns for correctly functioning posts. Lifetime free updates are included for all customers.</p>
+    <p>All Cennetic custom post processors come with a <strong>1-year warranty</strong>. If the post has a verified quality issue (e.g., incorrect G-code output for a documented operation), we will fix it at no charge or issue a full refund. We do not support no-reason returns for correctly functioning posts. Lifetime free updates are included for all customers.</p>
   </div>
 
   <!-- 11. CTA Box -->
   <div class="qf-cta-box">
     <h3 id="ready-to-eliminate-post-processor-problems-for-good">Ready to Eliminate Post Processor Problems for Good?</h3>
-    <p>Get a custom CNC post processor built specifically for your machine and controller — backed by 15 years of experience, 750+ global customers, and a 2-year warranty. Free consultation and post verification for new customers.</p>
+    <p>Get a custom CNC post processor built specifically for your machine and controller — backed by 15 years of experience, 750+ global customers, and a 1-year warranty. Free consultation and post verification for new customers.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Post%20Processor%20Explained%3A%20Beginner's%20Complete%20Guide%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-post-processor-explained%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get Free Consultation</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>

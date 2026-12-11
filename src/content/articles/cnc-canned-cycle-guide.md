@@ -186,7 +186,7 @@ sourceId: 7542
 
   <div class="qf-testimonial"><blockquote>“We run a high-mix, low-volume shop in Stuttgart, Germany, producing hydraulic manifold blocks. After switching to CENNETIC vertical machining centers and adopting G83 peck drilling and G84 tapping cycles, our programming time dropped by nearly half. The consistency across 200+ hole patterns per batch is something we couldn’t achieve before. Bella’s team walked us through the setup remotely — excellent support.”</blockquote><figcaption>— Markus R., Production Manager, Precision Hydraulics GmbH, Stuttgart, Germany</figcaption></div>
 
-  <div class="qf-testimonial"><blockquote>“We manufacture aluminum structural brackets for the aerospace supply chain in California. The G81 and G82 canned cycles on our CENNETIC VMC cut our per-part programming time from 35 minutes to under 8 minutes. The 2-year warranty and responsive after-sales team gave us the confidence to standardize on CENNETIC across three of our cells.”</blockquote><figcaption>— David L., CNC Programming Lead, Pacific Aero Components, Los Angeles, USA</figcaption></div>
+  <div class="qf-testimonial"><blockquote>“We manufacture aluminum structural brackets for the aerospace supply chain in California. The G81 and G82 canned cycles on our CENNETIC VMC cut our per-part programming time from 35 minutes to under 8 minutes. The 1-year warranty and responsive after-sales team gave us the confidence to standardize on CENNETIC across three of our cells.”</blockquote><figcaption>— David L., CNC Programming Lead, Pacific Aero Components, Los Angeles, USA</figcaption></div>
 
   <div class="qf-testimonial"><blockquote>“Kami memproduksi komponen otomotif di Rayong, Thailand, dan sebelumnya menghabiskan banyak waktu untuk pemrograman manual. Dengan siklus G83 dan G84 di mesin CENNETIC, waktu pemrograman kami berkurang 60% dan tingkat cacat turun drastis. Tim Bella sangat responsif dan profesional — kami sudah memesan mesin kedua.”</blockquote><figcaption>— Somchai P., Factory Director, Thai Precision Auto Parts Co., Ltd., Rayong, Thailand</figcaption></div>
 
@@ -249,7 +249,7 @@ sourceId: 7542
   <!-- 11. CTA -->
   <div class="qf-cta-box">
     <h3 id="ready-to-master-cnc-canned-cycles">Ready to Master CNC Canned Cycles?</h3>
-    <p>Talk to our application engineers at CENNETIC — 15 years of CNC expertise, 750+ machines installed worldwide, 2-year warranty on every machine. Get a free consultation today.</p>
+    <p>Talk to our application engineers at CENNETIC — 15 years of CNC expertise, 750+ machines installed worldwide, 1-year warranty on every machine. Get a free consultation today.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Canned%20Cycle%3A%20Master%20Fixed%20Cycles%20for%20Beginners%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-canned-cycle-guide%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Consultation</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>

@@ -180,7 +180,7 @@ sourceId: 7411
         <li>Compatible with all major CAM software (Fusion 360, Mastercam, SolidCAM)</li>
         <li>Portable across multiple machines via rolling cart</li>
         <li>Sealed laser module rated for <strong>20,000 hours</strong> — minimal maintenance</li>
-        <li>2-year warranty + lifetime technical support from CENNETIC</li>
+        <li>1-year warranty + lifetime technical support from CENNETIC</li>
       </ul>
     </div>
     <div class="qf-pros-cons-box qf-cons-box">
@@ -206,7 +206,7 @@ sourceId: 7411
   <p>Yes. Cennetic’s display supports all major CAM platforms including <strong>Fusion 360, Mastercam, and SolidCAM</strong> via standard USB or Ethernet connection. It reads STL, STEP, and IGES file formats. Setup takes under 30 minutes with our guided wizard, and no additional drivers are required for most modern workstations.</p>
 
   <h3 id="what-maintenance-does-the-holographic-display-require">What maintenance does the holographic display require?</h3>
-  <p>Very little. The projector uses a <strong>sealed laser module rated for 20,000 hours</strong>. Simply clean the lens with a microfiber cloth monthly. The system self-calibrates every time you power on. CENNETIC provides a <strong>2-year warranty</strong> and lifetime technical support. Note: our warranty covers manufacturing defects and quality issues; returns without a quality-related reason are not supported under our standard policy.</p>
+  <p>Very little. The projector uses a <strong>sealed laser module rated for 20,000 hours</strong>. Simply clean the lens with a microfiber cloth monthly. The system self-calibrates every time you power on. CENNETIC provides a <strong>1-year warranty</strong> and lifetime technical support. Note: our warranty covers manufacturing defects and quality issues; returns without a quality-related reason are not supported under our standard policy.</p>
 
   <h3 id="can-i-use-the-display-across-multiple-cnc-machines">Can I use the display across multiple CNC machines?</h3>
   <p>Absolutely. The portable unit moves between machines via a rolling cart (sold separately). It automatically detects the connected machine model and adjusts hologram scale accordingly — ideal for shops running 2–3 machines of different sizes or configurations.</p>
@@ -215,7 +215,7 @@ sourceId: 7411
   <p>The dedicated <strong>Beginner Mode</strong> strips the interface down to three steps: Load Part → View → Simulate. Potential issues are flagged in plain language rather than cryptic alarm codes. Most users report successfully running their first job after just <strong>one hour of guided practice</strong>. CENNETIC also includes free onboarding sessions for every buyer.</p>
 
   <h3 id="what-is-the-warranty-and-return-policy">What is the warranty and return policy?</h3>
-  <p>All Cennetic CNC holographic displays come with a <strong>2-year manufacturer’s warranty</strong> covering defects in materials and workmanship. Returns are supported for confirmed quality issues. We do not support no-reason returns without a verified quality defect. For any concerns, contact our team at <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or call <a href="tel:+8615118243737" rel="noopener">+86 151 1824 3737</a>.</p>
+  <p>All Cennetic CNC holographic displays come with a <strong>1-year manufacturer’s warranty</strong> covering defects in materials and workmanship. Returns are supported for confirmed quality issues. We do not support no-reason returns without a verified quality defect. For any concerns, contact our team at <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or call <a href="tel:+8615118243737" rel="noopener">+86 151 1824 3737</a>.</p>
 
   <h3 id="where-is-cennetic-located-and-how-long-have-you-been-in-">Where is CENNETIC located and how long have you been in business?</h3>
   <p>CENNETIC (Guangdong Cennetic Intelligent Equipment Co., Ltd.) has been manufacturing precision CNC equipment since <strong>2010</strong>, with our factory located in <strong>Dalingshan Town, Dongguan, Guangdong, China</strong>. We export primarily to Europe, North America, and Southeast Asia, and have served <strong>750+ customers</strong> globally across automotive, aerospace, mold &amp; die, and electronics industries.</p>

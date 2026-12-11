@@ -180,7 +180,7 @@ sourceId: 7265
       <li>Extends average tool life by enabling condition-based rather than interval-based tool changes — tools are changed when worn, not when the cycle count says so.</li>
       <li>Enables confident lights-out and unattended machining with automatic cycle-stop on overload detection.</li>
       <li>Plug-and-play integration with Fanuc, Siemens, and Heidenhain controllers with pre-configured templates — no PLC programming required for standard setups.</li>
-      <li>2-year product warranty with free technical support from Cennetic’s engineering team, including remote commissioning assistance.</li>
+      <li>1-year product warranty with free technical support from Cennetic’s engineering team, including remote commissioning assistance.</li>
     </ul>
   </div>
   <div class="qf-cons">
@@ -199,7 +199,7 @@ sourceId: 7265
      8. HIGHLIGHT BOX
      ══════════════════════════════════════════════════ -->
 <div class="qf-highlight">
-  <strong>Key Takeaway:</strong> <strong>CNC in-process monitoring</strong> is not a luxury reserved for aerospace or automotive tier-1 suppliers. Any shop running high-value materials, lights-out shifts, or multi-hour cycle times on expensive machines has a compelling ROI case. The technology has matured to the point where installation is measured in hours rather than days, and the data interpretation tools are accessible to maintenance engineers without data science backgrounds. <strong>Cennetic has been delivering monitoring solutions since 2010</strong>, with 750+ installations across Europe, North America, and Southeast Asia — all backed by a 2-year warranty and a free pre-sale ROI analysis using your own cost data.
+  <strong>Key Takeaway:</strong> <strong>CNC in-process monitoring</strong> is not a luxury reserved for aerospace or automotive tier-1 suppliers. Any shop running high-value materials, lights-out shifts, or multi-hour cycle times on expensive machines has a compelling ROI case. The technology has matured to the point where installation is measured in hours rather than days, and the data interpretation tools are accessible to maintenance engineers without data science backgrounds. <strong>Cennetic has been delivering monitoring solutions since 2010</strong>, with 750+ installations across Europe, North America, and Southeast Asia — all backed by a 1-year warranty and a free pre-sale ROI analysis using your own cost data.
 </div>
 
 <!-- ══════════════════════════════════════════════════
@@ -225,14 +225,14 @@ sourceId: 7265
 <p>The two most common sources of false alarms in a new installation are (1) setting fixed thresholds without a proper baseline — if the baseline is measured on a worn tool rather than a new one, the threshold is set too high and misses genuine wear events, or too low and triggers on normal process variation; and (2) not accounting for programmed feed-rate changes within the cycle — a deliberate feed reduction for a finishing pass looks exactly like a sudden power drop, which some systems interpret as a breakage event. Cennetic’s adaptive mode addresses both issues by building a statistical baseline from multiple cycles and by correlating sensor data with the controller’s feed-rate override signal. During commissioning, the Cennetic technical team walks through threshold validation using the first 20 cycles — this single step eliminates the majority of false-alarm issues before they frustrate the maintenance team.</p>
 
 <h3 id="what-is-cennetics-warranty-and-returns-policy-for-monitoring">What is Cennetic’s warranty and returns policy for monitoring systems?</h3>
-<p>All Cennetic CNC in-process monitoring hardware — sensors, data acquisition units, and cabling — carries a <strong>2-year warranty</strong> covering manufacturing defects in materials and workmanship. If a hardware failure is confirmed to be a quality defect within the warranty period, Cennetic will replace or refund the affected component. Returns for quality-confirmed defects are accepted; the warranty does not cover damage caused by incorrect installation, physical damage, or modification of the hardware. Free remote technical support is included for the lifetime of the product; on-site commissioning support is available at cost.</p>
+<p>All Cennetic CNC in-process monitoring hardware — sensors, data acquisition units, and cabling — carries a <strong>1-year warranty</strong> covering manufacturing defects in materials and workmanship. If a hardware failure is confirmed to be a quality defect within the warranty period, Cennetic will replace or refund the affected component. Returns for quality-confirmed defects are accepted; the warranty does not cover damage caused by incorrect installation, physical damage, or modification of the hardware. Free remote technical support is included for the lifetime of the product; on-site commissioning support is available at cost.</p>
 
 <!-- ══════════════════════════════════════════════════
      10. CTA BOX (3 buttons)
      ══════════════════════════════════════════════════ -->
 <div class="qf-cta-box">
   <p class="qf-cta-title">Ready to Eliminate Unplanned Downtime?</p>
-  <p class="qf-cta-sub">Get a free ROI analysis and sensor selection consultation from Cennetic’s engineering team — based on your actual scrap rates, machine costs, and tooling spend. 750+ customers across Europe, North America, and Southeast Asia trust our monitoring systems, backed by a 2-year warranty and lifetime technical support.</p>
+  <p class="qf-cta-sub">Get a free ROI analysis and sensor selection consultation from Cennetic’s engineering team — based on your actual scrap rates, machine costs, and tooling spend. 750+ customers across Europe, North America, and Southeast Asia trust our monitoring systems, backed by a 1-year warranty and lifetime technical support.</p>
   <div class="qf-cta-btns">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20In-Process%20Monitoring%3A%20Predictive%20Maintenance%20Guide%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-in-process-monitoring%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Request Free ROI Analysis</a>
     <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>

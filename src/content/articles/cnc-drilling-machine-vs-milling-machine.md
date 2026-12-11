@@ -85,8 +85,8 @@ sourceId: 2836
 </tr>
 <tr>
 <td>Warranty</td>
-<td>2 years</td>
-<td>2 years</td>
+<td>1 year</td>
+<td>1 year</td>
 </tr>
 </tbody>
 </table>
@@ -175,7 +175,7 @@ sourceId: 2836
 <h3 id="q4-how-do-i-decide-between-a-cnc-drilling-machine-and-a-cnc-">Q4: How do I decide between a CNC drilling machine and a CNC milling machine for my factory?</h3>
 <p>Start with a part-mix analysis: review your last 90 days of production orders and categorize each operation. If hole making accounts for 70% or more, a CNC drilling machine offers the best ROI. If your orders regularly require surfacing, complex profiles, or 3D work, a milling machine or combination unit is the better fit. Cennetic offers free consultations — <a href="/contact-us/">contact our team</a> for a no-obligation production analysis.</p>
 <h3 id="q5-what-certifications-do-cennetic-machines-carry-and-what-i">Q5: What certifications do Cennetic machines carry, and what is the warranty?</h3>
-<p>All Cennetic CNC machines are <strong>CE and ISO 9001 certified</strong>, meeting international safety and quality management standards. Every machine comes with a <strong>2-year warranty</strong> covering manufacturing defects and component failures. Please note: returns are supported for confirmed quality issues; we do not accept no-reason returns for machines in working condition.</p>
+<p>All Cennetic CNC machines are <strong>CE and ISO 9001 certified</strong>, meeting international safety and quality management standards. Every machine comes with a <strong>1-year warranty</strong> covering manufacturing defects and component failures. Please note: returns are supported for confirmed quality issues; we do not accept no-reason returns for machines in working condition.</p>
 <h3 id="q6-where-is-cennetic-located-and-how-long-have-you-been-in-b">Q6: Where is Cennetic located and how long have you been in business?</h3>
 <p>Cennetic has been manufacturing CNC machines since <strong>2010</strong>, operating from our factory in <strong>Daling Mountain Town, Dongguan, Guangdong, China</strong>. Over 15 years, we have supplied <strong>750+ factories</strong> in more than 40 countries across the automotive, aerospace, furniture, electronics, and medical device sectors.</p>
 <div class="qf-cta-box">

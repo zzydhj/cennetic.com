@@ -268,7 +268,7 @@ sourceId: 7438
         <li>Modern HMI reduces operator training time significantly</li>
         <li>Extends useful life of existing machine frames (retrofit option)</li>
         <li>Industry 4.0 readiness — supports smart factory integration</li>
-        <li>CENNETIC controllers: 2-year warranty + lifetime technical support</li>
+        <li>CENNETIC controllers: 1-year warranty + lifetime technical support</li>
       </ul>
     </div>
     <div class="qf-pros-cons-box qf-cons-box">
@@ -325,7 +325,7 @@ sourceId: 7438
   <p>Look-ahead is the number of upcoming G-code blocks the controller pre-reads to calculate smooth velocity transitions before corners and direction changes. A controller with 20 look-ahead blocks must decelerate sharply at every corner, leaving marks and increasing cycle time. A controller with 1,000 look-ahead blocks maintains near-constant velocity through complex contours — dramatically improving surface finish and throughput on mold and aerospace work.</p>
 
   <h3 id="what-is-cennetics-warranty-and-return-policy">What is Cennetic’s warranty and return policy?</h3>
-  <p>All CENNETIC CNC controllers and machines come with a <strong>2-year manufacturer’s warranty</strong> covering defects in materials and workmanship. Returns are supported for confirmed quality issues. We do not support no-reason returns without a verified quality defect. For after-sales support, contact <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or call <a href="tel:+8615118243737" rel="noopener">+86 151 1824 3737</a>.</p>
+  <p>All CENNETIC CNC controllers and machines come with a <strong>1-year manufacturer’s warranty</strong> covering defects in materials and workmanship. Returns are supported for confirmed quality issues. We do not support no-reason returns without a verified quality defect. For after-sales support, contact <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or call <a href="tel:+8615118243737" rel="noopener">+86 151 1824 3737</a>.</p>
 
   <!-- ===== 13. CTA BOX ===== -->
   <div class="qf-cta-box">

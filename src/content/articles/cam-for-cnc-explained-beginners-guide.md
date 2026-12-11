@@ -41,7 +41,7 @@ sourceId: 7435
 
 <p>Without CAM, programming a CNC machine requires deep knowledge of G-code syntax and geometry. CAM automates this process, allowing you to focus on design and process optimization. The benefits are measurable: shops using CAM report significantly faster programming times and fewer machining errors [[0]](#__0).</p>
 
-<p>Cennetic has served over <strong>750+ customers worldwide</strong> since 2010, with a 2-year warranty on all machines. Our clients in Europe, North America, and Southeast Asia consistently report improved productivity after implementing CAM workflows with our CNC equipment.</p>
+<p>Cennetic has served over <strong>750+ customers worldwide</strong> since 2010, with a 1-year warranty on all machines. Our clients in Europe, North America, and Southeast Asia consistently report improved productivity after implementing CAM workflows with our CNC equipment.</p>
 
 <img decoding="async" src="https://media.cennetic.com/images/2026/06/cam-for-cnc-explained-2.webp" alt="CAD model and machined bracket comparison with CAM toolpaths" width="1200" height="686" loading="lazy">
 
@@ -107,7 +107,7 @@ sourceId: 7435
 
 <div class="qf-testimonial"><blockquote>“We switched to Cennetic’s VMC-850 with Fusion 360 CAM last year. Our programming time for aluminum aerospace brackets dropped from 3.5 hours to just 25 minutes. The post-processor they provided worked flawlessly from day one. ROI achieved in under 4 months.”</blockquote></div>
 
-<div class="qf-testimonial"><blockquote>“As a small automotive parts supplier in Germany, we needed reliable CNC equipment with excellent CAM support. Cennetic’s technical team helped us integrate Mastercam with their machines. Our scrap rate decreased from 7% to below 1.5%. The 2-year warranty gave us peace of mind.”</blockquote></div>
+<div class="qf-testimonial"><blockquote>“As a small automotive parts supplier in Germany, we needed reliable CNC equipment with excellent CAM support. Cennetic’s technical team helped us integrate Mastercam with their machines. Our scrap rate decreased from 7% to below 1.5%. The 1-year warranty gave us peace of mind.”</blockquote></div>
 
 <div class="qf-testimonial"><blockquote>“We manufacture medical device components in Thailand. Cennetic’s machines combined with SolidCAM allow us to maintain tight tolerances (±0.005mm) consistently. The CAM simulation feature has eliminated costly material waste. Highly recommend for precision work.”</blockquote></div>
 

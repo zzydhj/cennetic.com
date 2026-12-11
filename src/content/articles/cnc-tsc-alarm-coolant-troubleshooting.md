@@ -78,7 +78,7 @@ sourceId: 7144
 
   <div class="qf-testimonial"><blockquote>“Before we switched to Cennetic, our operators spent hours every week dealing with a CNC TSC alarm on our older mills. The filtration system on the Cennetic machines is incredibly efficient. We just run production without worrying about pressure drops.”</blockquote></div>
 
-  <div class="qf-testimonial"><blockquote>“We push our machines hard with 1000 PSI coolant for deep drilling. The rotary unions on Cennetic’s spindles are bulletproof. Plus, their 2-year warranty gives us total confidence in our investment.”</blockquote></div>
+  <div class="qf-testimonial"><blockquote>“We push our machines hard with 1000 PSI coolant for deep drilling. The rotary unions on Cennetic’s spindles are bulletproof. Plus, their 1-year warranty gives us total confidence in our investment.”</blockquote></div>
 
   <div class="qf-testimonial"><blockquote>“The stability of the through-spindle coolant on Cennetic lathes has drastically improved our tool life when turning tough alloys. It is a game-changer for our high-volume production.”</blockquote></div>
 
@@ -103,7 +103,7 @@ sourceId: 7144
   </div>
 
   <div class="qf-highlight">
-    <strong>The Cennetic Guarantee:</strong> Manufactured in our Dongguan facility, Cennetic CNC machines are built with 15 years of engineering excellence. We equip our machines with top-tier TSC systems to maximize your productivity. Every machine includes a standard <strong>2-year warranty</strong>. Please note our refund policy: while we do not support returns without reason, we <strong>fully support refunds or remakes for any verifiable quality issues</strong>. Join our 750+ satisfied clients today.
+    <strong>The Cennetic Guarantee:</strong> Manufactured in our Dongguan facility, Cennetic CNC machines are built with 15 years of engineering excellence. We equip our machines with top-tier TSC systems to maximize your productivity. Every machine includes a standard <strong>1-year warranty</strong>. Please note our refund policy: while we do not support returns without reason, we <strong>fully support refunds or remakes for any verifiable quality issues</strong>. Join our 750+ satisfied clients today.
   </div>
 
   <h2 id="frequently-asked-questions-faq">Frequently Asked Questions (FAQ)</h2>
@@ -118,7 +118,7 @@ sourceId: 7144
   <p>The lifespan of a rotary union depends on the operating pressure and coolant cleanliness. With proper filtration, a high-quality rotary union on a Cennetic machine can last several years. If you notice coolant leaking from the top of the spindle, it is time for a replacement.</p>
 
   <h3 id="4-does-cennetic-provide-support-for-coolant-system-issues">4. Does Cennetic provide support for coolant system issues?</h3>
-  <p>Yes. All Cennetic CNC machines come with comprehensive documentation and a 2-year warranty. Our technical support team is always available to help you troubleshoot any machine alarms and optimize your machining processes.</p>
+  <p>Yes. All Cennetic CNC machines come with comprehensive documentation and a 1-year warranty. Our technical support team is always available to help you troubleshoot any machine alarms and optimize your machining processes.</p>
 
   <div class="qf-cta-box">
     <h3 id="upgrade-to-reliable-high-pressure-machining">Upgrade to Reliable High-Pressure Machining</h3>

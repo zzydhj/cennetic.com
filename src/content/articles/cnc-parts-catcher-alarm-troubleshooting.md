@@ -99,7 +99,7 @@ sourceId: 7168
   </div>
 
   <div class="qf-highlight">
-    <strong>The Cennetic Guarantee:</strong> Built in Dongguan, our CNC machines are designed for maximum uptime and seamless automation. Every machine we manufacture comes with a standard <strong>2-year warranty</strong>. Please note our refund policy: while we do not support returns without reason, we <strong>fully support refunds or remakes for any verifiable quality issues</strong>. Join our 750+ satisfied clients and experience worry-free machining.
+    <strong>The Cennetic Guarantee:</strong> Built in Dongguan, our CNC machines are designed for maximum uptime and seamless automation. Every machine we manufacture comes with a standard <strong>1-year warranty</strong>. Please note our refund policy: while we do not support returns without reason, we <strong>fully support refunds or remakes for any verifiable quality issues</strong>. Join our 750+ satisfied clients and experience worry-free machining.
   </div>
 
   <h2 id="frequently-asked-questions-faq">Frequently Asked Questions (FAQ)</h2>
@@ -114,7 +114,7 @@ sourceId: 7168
   <p>Yes. Cennetic CNC lathes feature heavy-duty pneumatic parts catchers with adjustable shock absorption. By tuning the air pressure and cushioning, the catcher can safely retrieve heavy components without bouncing or triggering a fault.</p>
 
   <h3 id="4-what-is-your-warranty-and-technical-support-policy">4. What is your warranty and technical support policy?</h3>
-  <p>All Cennetic CNC machines come with a comprehensive 2-year warranty. If you experience persistent alarms or mechanical issues, our engineering team provides rapid remote troubleshooting to get your machine back online.</p>
+  <p>All Cennetic CNC machines come with a comprehensive 1-year warranty. If you experience persistent alarms or mechanical issues, our engineering team provides rapid remote troubleshooting to get your machine back online.</p>
 
   <div class="qf-cta-box">
     <h3 id="eliminate-downtime-with-reliable-cnc-lathes">Eliminate Downtime with Reliable CNC Lathes</h3>

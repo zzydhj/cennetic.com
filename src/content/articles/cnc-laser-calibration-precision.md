@@ -100,7 +100,7 @@ sourceId: 7296
   </div>
 
   <div class="qf-highlight">
-    <strong>The Cennetic Quality Promise:</strong> We stand behind the geometric accuracy of every machine we build with a comprehensive <strong>2-year warranty</strong>. Please note: we do not support no-reason refunds, but we are fully committed to providing refunds or comprehensive technical solutions for any verified quality or accuracy issues.
+    <strong>The Cennetic Quality Promise:</strong> We stand behind the geometric accuracy of every machine we build with a comprehensive <strong>1-year warranty</strong>. Please note: we do not support no-reason refunds, but we are fully committed to providing refunds or comprehensive technical solutions for any verified quality or accuracy issues.
   </div>
 
   <h3 id="frequently-asked-questions">Frequently Asked Questions</h3>

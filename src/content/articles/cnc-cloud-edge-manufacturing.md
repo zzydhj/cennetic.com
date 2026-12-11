@@ -187,7 +187,7 @@ sourceId: 7356
         <li><strong>AI Framework Flexibility:</strong> TensorFlow Lite, ONNX Runtime, custom C++ — deploy any model via Docker with Python and C# SDKs.</li>
         <li><strong>70% Bandwidth Reduction:</strong> Fog-layer aggregation dramatically reduces WAN costs for multi-site deployments.</li>
         <li><strong>Proven ROI:</strong> 6–12 month break-even validated across 750+ global deployments since 2010.</li>
-        <li><strong>2-Year Warranty:</strong> All CENNETIC hardware covered; returns supported for confirmed quality issues.</li>
+        <li><strong>1-Year Warranty:</strong> All CENNETIC hardware covered; returns supported for confirmed quality issues.</li>
       </ul>
     </div>
     <div class="qf-cons">
@@ -203,7 +203,7 @@ sourceId: 7356
   </div>
 
   <div class="qf-highlight">
-    <strong>Bottom Line:</strong> The <strong>CNC cloud edge</strong> architecture delivers capabilities that neither traditional on-premises CNC nor cloud-only manufacturing can match: real-time AI control, privacy-preserving federated learning, offline resilience, and native multi-machine orchestration — all in a single integrated platform. With <strong>750+ global customers</strong> served since 2010, CENNETIC brings 15 years of CNC domain expertise to every <strong>CNC cloud edge</strong> deployment. All hardware is backed by a <strong>2-year warranty</strong>; returns are supported for confirmed quality issues.
+    <strong>Bottom Line:</strong> The <strong>CNC cloud edge</strong> architecture delivers capabilities that neither traditional on-premises CNC nor cloud-only manufacturing can match: real-time AI control, privacy-preserving federated learning, offline resilience, and native multi-machine orchestration — all in a single integrated platform. With <strong>750+ global customers</strong> served since 2010, CENNETIC brings 15 years of CNC domain expertise to every <strong>CNC cloud edge</strong> deployment. All hardware is backed by a <strong>1-year warranty</strong>; returns are supported for confirmed quality issues.
   </div>
 
   <h2 id="7-faq-cnc-cloud-edge-manufacturing">7. FAQ: CNC Cloud Edge Manufacturing</h2>
@@ -227,7 +227,7 @@ sourceId: 7356
   <p>Based on data from 750+ customer deployments, typical ROI metrics include: <strong>40% reduction in experiment/setup time</strong>, <strong>25% improvement in machine utilization</strong>, <strong>35%+ reduction in scrap rate</strong>, and <strong>42% reduction in unplanned downtime</strong>. Most customers achieve break-even within <strong>6–12 months</strong> of go-live, depending on deployment scale and baseline OEE.</p>
 
   <h3 id="what-is-cennetics-warranty-and-return-policy">What is Cennetic’s warranty and return policy?</h3>
-  <p>All CENNETIC hardware comes with a <strong>2-year warranty</strong>. Returns are supported for confirmed quality issues — we do not support no-reason returns for non-defective products. For any quality concerns, contact our team at <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or via WhatsApp at <a href="tel:+8615118243737" rel="noopener">+86 15118243737</a>.</p>
+  <p>All CENNETIC hardware comes with a <strong>1-year warranty</strong>. Returns are supported for confirmed quality issues — we do not support no-reason returns for non-defective products. For any quality concerns, contact our team at <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or via WhatsApp at <a href="tel:+8615118243737" rel="noopener">+86 15118243737</a>.</p>
 
   <div class="qf-cta-box">
     <p class="qf-cta-title">Ready to Deploy CNC Cloud Edge Intelligence in Your Facility?</p>

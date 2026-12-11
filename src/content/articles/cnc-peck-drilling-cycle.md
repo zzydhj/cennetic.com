@@ -141,7 +141,7 @@ sourceId: 7526
   <p>For G73: <code>G73 X___ Y___ Z___ R___ Q___ F___ ;</code> — Q is the peck depth (incremental, positive value), R is the retract plane height above the workpiece. For G83: <code>G83 X___ Y___ Z___ R___ Q___ F___ ;</code> — same parameters, but the cycle retracts to the R-plane after every peck. Always cancel the canned cycle with <code>G80</code> after the last hole. Refer to your specific Fanuc series manual for modal behavior differences.</p>
 
   <h3 id="what-are-cennetics-warranty-and-return-policies">What are Cennetic’s warranty and return policies?</h3>
-  <p>All Cennetic CNC machines come with a <strong>2-year warranty</strong> covering manufacturing defects and quality-related issues. Refunds are supported for verified quality problems. Returns without a quality-related reason are not accepted. Our after-sales engineering team in Dongguan provides remote diagnostics and on-site support throughout the warranty period.</p>
+  <p>All Cennetic CNC machines come with a <strong>1-year warranty</strong> covering manufacturing defects and quality-related issues. Refunds are supported for verified quality problems. Returns without a quality-related reason are not accepted. Our after-sales engineering team in Dongguan provides remote diagnostics and on-site support throughout the warranty period.</p>
 
   <!-- 9. CTA Box -->
   <div class="qf-cta-box">

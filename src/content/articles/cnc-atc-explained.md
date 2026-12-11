@@ -319,7 +319,7 @@ sourceId: 7558
     <strong>Key Takeaway:</strong> For most small and mid-size shops, the productivity gains
     from a CNC ATC system — <strong>faster cycle times, fewer errors, and lights-out
     capability</strong> — far outweigh the additional upfront investment. With Cennetic’s
-    <strong>2-year warranty</strong> and lifetime technical support, the risk is minimal and
+    <strong>1-year warranty</strong> and lifetime technical support, the risk is minimal and
     the ROI is typically achieved within <strong>3–6 months</strong>.
   </div>
 
@@ -354,12 +354,12 @@ sourceId: 7558
     Retrofitting is technically possible but often complex and costly, and may void the
     original machine warranty. It is generally more economical to purchase a new machine
     with an integrated ATC. Cennetic’s machines include ATC as a standard option, ensuring
-    full compatibility and 2-year warranty coverage.
+    full compatibility and 1-year warranty coverage.
   </p>
 
   <h3 id="5-what-is-cennetics-warranty-and-return-policy">5. What is Cennetic’s warranty and return policy?</h3>
   <p>
-    All Cennetic CNC machines come with a <strong>2-year warranty</strong> covering
+    All Cennetic CNC machines come with a <strong>1-year warranty</strong> covering
     manufacturing defects and component failures. Returns are supported for
     <strong>confirmed quality issues</strong>; no-reason returns without a quality defect
     are not accepted. Contact us at
@@ -381,7 +381,7 @@ sourceId: 7558
     <p>
       Get a free consultation from the Cennetic team. We’ll help you select the
       right ATC type, capacity, and controller for your production needs — backed by
-      15 years of CNC expertise and a 2-year warranty.
+      15 years of CNC expertise and a 1-year warranty.
     </p>
     <div class="qf-cta-btns">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20ATC%20Explained%3A%20A%20Beginner's%20Guide%20to%20Automatic%20Tool%20Changers%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-atc-explained%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">

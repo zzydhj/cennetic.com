@@ -206,7 +206,7 @@ sourceId: 2895
     Cennetic’s entire production process — from raw iron melting and casting
     through final inspection — is certified under <strong>ISO 9001:2015</strong>.
     Every machine ships with a full dimensional inspection report and a
-    <strong>2-year warranty</strong> on structural components.
+    <strong>1-year warranty</strong> on structural components.
   </p>
 
   <!-- 6. MODULE D — REAL-WORLD CASES + TESTIMONIALS -->
@@ -228,7 +228,7 @@ sourceId: 2895
       Within the first week on the Cennetic cast iron machine, our bore finish
       went from Ra 3.2 to Ra 0.8 — we eliminated honing completely. Tool life
       doubled. The machine runs 24/7 and we haven’t had a single vibration-related
-      scrap part since installation. The 2-year warranty gave us confidence,
+      scrap part since installation. The 1-year warranty gave us confidence,
       and the machine has more than paid for itself in tooling savings alone.”</blockquote><figcaption>— James T., Manufacturing Engineering Manager, Automotive Tier-1 Supplier,
       Michigan, USA</figcaption></div>
 
@@ -285,7 +285,7 @@ sourceId: 2895
         <li>Natural graphite lubricity reduces slideway wear</li>
         <li>Frame longevity 20–30 years with proper maintenance</li>
         <li>Stress-relief annealed — no geometric drift over time</li>
-        <li>2-year warranty on all structural components</li>
+        <li>1-year warranty on all structural components</li>
         <li>ISO 9001:2015 certified manufacturing process</li>
       </ul>
     </div>
@@ -308,7 +308,7 @@ sourceId: 2895
     fewer scrap parts, and a frame that outlasts the competition by a decade
     or more. Cennetic has delivered this performance to
     <strong>750+ customers</strong> across the USA, Europe, and Southeast Asia
-    since <strong>2010</strong>. All machines carry a <strong>2-year warranty</strong>
+    since <strong>2010</strong>. All machines carry a <strong>1-year warranty</strong>
     and are backed by 24/7 technical support.
   </div>
 
@@ -368,7 +368,7 @@ sourceId: 2895
 
   <h3 id="what-warranty-does-cennetic-offer-on-cast-iron-cnc-machines">What warranty does Cennetic offer on cast iron CNC machines?</h3>
   <p>
-    Cennetic provides a <strong>2-year warranty</strong> covering structural
+    Cennetic provides a <strong>1-year warranty</strong> covering structural
     components, spindle, and control systems. Warranty service is supported
     by remote diagnostics and on-site service in covered regions. For
     warranty claims related to quality issues, full support including

@@ -199,7 +199,7 @@ sourceId: 7452
   <p>No. Each tool diameter requires a different RPM to maintain the same SFM. A 1/8-inch tool and a 1/2-inch tool at the same RPM will have cutting speeds that differ by a factor of four. Always recalculate RPM when changing tool diameter, even if you are cutting the same material.</p>
 
   <h3 id="what-is-cennetics-warranty-and-return-policy">What is Cennetic’s warranty and return policy?</h3>
-  <p>All Cennetic CNC machines come with a <strong>2-year warranty</strong> covering manufacturing defects and component failures. Returns are supported for confirmed quality issues. We do not support no-reason returns where no quality defect is present. For warranty claims or technical support, contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or call <a href="tel:+8615118243737">+86 15118243737</a>.</p>
+  <p>All Cennetic CNC machines come with a <strong>1-year warranty</strong> covering manufacturing defects and component failures. Returns are supported for confirmed quality issues. We do not support no-reason returns where no quality defect is present. For warranty claims or technical support, contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or call <a href="tel:+8615118243737">+86 15118243737</a>.</p>
 
   <!-- 11. CTA BOX -->
   <div class="qf-cta-box">

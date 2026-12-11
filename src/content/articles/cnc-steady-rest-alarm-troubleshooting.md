@@ -74,7 +74,7 @@ sourceId: 7164
 
   <div class="qf-testimonial"><blockquote>“We run continuous shifts producing drive shafts. The CNC lathes we purchased from Cennetic have incredibly stable hydraulic steady rests. We rarely see a CNC steady rest alarm, and when we do need support, their team is incredibly responsive.”</blockquote></div>
 
-  <div class="qf-testimonial"><blockquote>“Machining aerospace components leaves no room for error. Cennetic’s machines hold tight tolerances, and their built-in alarm systems perfectly protect our expensive titanium workpieces from support arm errors. Their 2-year warranty gives us great peace of mind.”</blockquote></div>
+  <div class="qf-testimonial"><blockquote>“Machining aerospace components leaves no room for error. Cennetic’s machines hold tight tolerances, and their built-in alarm systems perfectly protect our expensive titanium workpieces from support arm errors. Their 1-year warranty gives us great peace of mind.”</blockquote></div>
 
   <div class="qf-testimonial"><blockquote>“Before switching to Cennetic, our old lathes constantly suffered from steady rest position faults. Cennetic’s robust machine design has completely eliminated these bottlenecks in our oil pipe production line.”</blockquote></div>
 
@@ -99,7 +99,7 @@ sourceId: 7164
   </div>
 
   <div class="qf-highlight">
-    <strong>The Cennetic Guarantee:</strong> Located in the manufacturing hub of Dongguan, Cennetic brings 15 years of expertise to every CNC machine we build. We equip our lathes with premium workholding solutions to minimize alarms. All our machines come with a standard <strong>2-year warranty</strong>. Please note our refund policy: while we do not support returns without reason, we <strong>fully support refunds or remakes for any verifiable quality issues</strong>. Join our 750+ satisfied clients today.
+    <strong>The Cennetic Guarantee:</strong> Located in the manufacturing hub of Dongguan, Cennetic brings 15 years of expertise to every CNC machine we build. We equip our lathes with premium workholding solutions to minimize alarms. All our machines come with a standard <strong>1-year warranty</strong>. Please note our refund policy: while we do not support returns without reason, we <strong>fully support refunds or remakes for any verifiable quality issues</strong>. Join our 750+ satisfied clients today.
   </div>
 
   <h2 id="frequently-asked-questions-faq">Frequently Asked Questions (FAQ)</h2>
@@ -114,7 +114,7 @@ sourceId: 7164
   <p>At our Dongguan facility, we integrate top-tier hydraulic and programmable steady rests into our CNC lathes. Every machine undergoes rigorous testing before shipment to ensure the control system and workholding components communicate flawlessly.</p>
 
   <h3 id="4-what-is-your-warranty-and-after-sales-policy">4. What is your warranty and after-sales policy?</h3>
-  <p>Cennetic provides a comprehensive 2-year warranty on our CNC machines. If you encounter persistent alarms or quality issues with the equipment or machined parts, we fully support troubleshooting, refunds, or remakes to ensure your production remains uninterrupted.</p>
+  <p>Cennetic provides a comprehensive 1-year warranty on our CNC machines. If you encounter persistent alarms or quality issues with the equipment or machined parts, we fully support troubleshooting, refunds, or remakes to ensure your production remains uninterrupted.</p>
 
   <div class="qf-cta-box">
     <h3 id="upgrade-to-reliable-cnc-machining-solutions">Upgrade to Reliable CNC Machining Solutions</h3>

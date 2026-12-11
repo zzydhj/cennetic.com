@@ -74,7 +74,7 @@ sourceId: 7148
 
   <div class="qf-testimonial"><blockquote>“The chip management on Cennetic lathes is phenomenal. We run lights-out shifts turning aluminum, and we haven’t had a single CNC chip auger alarm since installation. It saves our maintenance team hours every week.”</blockquote></div>
 
-  <div class="qf-testimonial"><blockquote>“We used to burn out conveyor motors constantly on our old machines. Cennetic’s intelligent overload protection stops the machine safely if a dropped part jams the auger. Their 2-year warranty is a testament to their build quality.”</blockquote></div>
+  <div class="qf-testimonial"><blockquote>“We used to burn out conveyor motors constantly on our old machines. Cennetic’s intelligent overload protection stops the machine safely if a dropped part jams the auger. Their 1-year warranty is a testament to their build quality.”</blockquote></div>
 
   <div class="qf-testimonial"><blockquote>“Excellent machine stability. Even when machining tough stainless steel, the chip conveyor handles the load effortlessly. Cennetic’s equipment has drastically reduced our unplanned downtime.”</blockquote></div>
 
@@ -98,7 +98,7 @@ sourceId: 7148
   </div>
 
   <div class="qf-highlight">
-    <strong>The Cennetic Guarantee:</strong> Manufactured in Dongguan, our CNC machines are engineered with 15 years of expertise to handle the toughest machining environments. We equip our lathes with premium chip conveyors to eliminate nuisance alarms. Every machine includes a standard <strong>2-year warranty</strong>. Please note our refund policy: while we do not support returns without reason, we <strong>fully support refunds or remakes for any verifiable quality issues</strong>. Join our 750+ satisfied clients today.
+    <strong>The Cennetic Guarantee:</strong> Manufactured in Dongguan, our CNC machines are engineered with 15 years of expertise to handle the toughest machining environments. We equip our lathes with premium chip conveyors to eliminate nuisance alarms. Every machine includes a standard <strong>1-year warranty</strong>. Please note our refund policy: while we do not support returns without reason, we <strong>fully support refunds or remakes for any verifiable quality issues</strong>. Join our 750+ satisfied clients today.
   </div>
 
   <h2 id="frequently-asked-questions-faq">Frequently Asked Questions (FAQ)</h2>
@@ -113,7 +113,7 @@ sourceId: 7148
   <p>Cennetic CNC lathes are equipped with high-torque conveyor motors, intelligent current overload sensors, and programmable auto-reverse functions. If the machine senses a jam forming, it can automatically reverse the auger slightly to break the tangle before triggering a hard alarm.</p>
 
   <h3 id="4-what-is-your-warranty-and-technical-support-policy">4. What is your warranty and technical support policy?</h3>
-  <p>All Cennetic CNC machines come with a comprehensive 2-year warranty. If you experience persistent alarms or mechanical issues, our engineering team provides rapid remote troubleshooting to ensure your production remains uninterrupted.</p>
+  <p>All Cennetic CNC machines come with a comprehensive 1-year warranty. If you experience persistent alarms or mechanical issues, our engineering team provides rapid remote troubleshooting to ensure your production remains uninterrupted.</p>
 
   <div class="qf-cta-box">
     <h3 id="upgrade-to-jam-free-cnc-machining">Upgrade to Jam-Free CNC Machining</h3>

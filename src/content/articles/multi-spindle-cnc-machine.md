@@ -53,11 +53,11 @@ sourceId: 2844
     <tr><td>Operator Ratio</td><td>1 operator : 1 machine</td><td>1 operator : 6-spindle cell</td></tr>
     <tr><td>Floor Space per Part/Hour</td><td>0.5 sq ft</td><td>0.08 sq ft</td></tr>
     <tr><td>Repeatability</td><td>±0.001″</td><td>±0.0005″</td></tr>
-    <tr><td>Warranty</td><td>Typically 1 year</td><td><strong>2 years (Cennetic standard)</strong></td></tr>
+    <tr><td>Warranty</td><td>Typically 1 year</td><td><strong>1 year (Cennetic standard)</strong></td></tr>
     <tr><td>Certification</td><td>Varies</td><td>ISO 9001 Certified</td></tr>
   </tbody>
 </table>
-<p>The comparison above highlights the stark efficiency gap. A <strong>multi-spindle CNC machine</strong> effectively delivers six machines in one footprint, slashing labor costs and floor space requirements. Cennetic machines are ISO 9001 certified and backed by a <strong>2-year warranty</strong>, ensuring long-term reliability. <em>Note: Refunds are supported for verified quality issues; please review our <a href="/contact-us/" target="_blank" rel="noopener">warranty and returns policy</a> for details.</em></p>
+<p>The comparison above highlights the stark efficiency gap. A <strong>multi-spindle CNC machine</strong> effectively delivers six machines in one footprint, slashing labor costs and floor space requirements. Cennetic machines are ISO 9001 certified and backed by a <strong>1-year warranty</strong>, ensuring long-term reliability. <em>Note: Refunds are supported for verified quality issues; please review our <a href="/contact-us/" target="_blank" rel="noopener">warranty and returns policy</a> for details.</em></p>
 
 <h2 id="4-when-to-use-a-multi-spindle-cnc-lathe">4. When to Use a Multi-Spindle CNC Lathe</h2>
 <ol>
@@ -73,7 +73,7 @@ sourceId: 2844
   <li><strong>Lower Labor Costs:</strong> One operator manages a multi-spindle cell equivalent to several single-spindle machines, reducing labor expenses by up to 60%.</li>
   <li><strong>Consistent Quality:</strong> Synchronized spindles ensure identical tolerances across every part. Cennetic’s rigid construction holds ±0.0005″ repeatability.</li>
   <li><strong>Compact Footprint:</strong> A 6-spindle machine occupies roughly the same floor space as two single-spindle machines while producing six times the parts.</li>
-  <li><strong>2-Year Warranty + Remote Diagnostics:</strong> Cennetic’s modular component design and remote support minimize unplanned downtime.</li>
+  <li><strong>1-Year Warranty + Remote Diagnostics:</strong> Cennetic’s modular component design and remote support minimize unplanned downtime.</li>
 </ul>
 
 <div class="qf-pros-cons">
@@ -85,7 +85,7 @@ sourceId: 2844
       <li>±0.0005″ repeatability across all spindles</li>
       <li>Compact footprint per part produced</li>
       <li>Ideal for high-volume, repeat-order production</li>
-      <li>2-year warranty + ISO 9001 certified</li>
+      <li>1-year warranty + ISO 9001 certified</li>
     </ul>
   </div>
   <div class="qf-cons">
@@ -112,13 +112,13 @@ sourceId: 2844
 <p>Multi-spindle machines excel in high-volume runs, but modern CNC controls allow relatively quick changeovers. For batches as low as 500 parts—especially repeat orders—the efficiency gains can still outweigh setup time. Contact Cennetic for a batch-size suitability assessment.</p>
 
 <h3 id="how-does-maintenance-compare-between-single-and-multi-spindl">How does maintenance compare between single and multi-spindle machines?</h3>
-<p>Multi-spindle machines have more moving parts, making routine maintenance more involved. However, Cennetic’s modular component design speeds up repairs, and our standard <strong>2-year warranty</strong> combined with remote diagnostics minimizes unplanned downtime. Scheduled preventive maintenance intervals are clearly documented in the machine manual.</p>
+<p>Multi-spindle machines have more moving parts, making routine maintenance more involved. However, Cennetic’s modular component design speeds up repairs, and our standard <strong>1-year warranty</strong> combined with remote diagnostics minimizes unplanned downtime. Scheduled preventive maintenance intervals are clearly documented in the machine manual.</p>
 
 <h3 id="what-industries-benefit-most-from-multi-spindle-cnc-lathes">What industries benefit most from multi-spindle CNC lathes?</h3>
 <p>Automotive, aerospace, medical device, and electronics industries see the greatest gains. Any application requiring high volumes of turned parts—from fasteners and brass fittings to complex shafts and hydraulic components—can benefit significantly.</p>
 
 <h3 id="what-is-cennetics-warranty-and-refund-policy">What is Cennetic’s warranty and refund policy?</h3>
-<p>All Cennetic multi-spindle CNC machines come with a <strong>2-year warranty</strong> covering manufacturing defects and component failures. Refunds are supported for verified quality issues. No-reason returns are not accepted. Please visit our <a href="/contact-us/" target="_blank" rel="noopener">Contact &amp; Support page</a> for full policy details.</p>
+<p>All Cennetic multi-spindle CNC machines come with a <strong>1-year warranty</strong> covering manufacturing defects and component failures. Refunds are supported for verified quality issues. No-reason returns are not accepted. Please visit our <a href="/contact-us/" target="_blank" rel="noopener">Contact &amp; Support page</a> for full policy details.</p>
 
 <div class="qf-cta-box">
   <h2 id="ready-to-revolutionize-your-production">Ready to Revolutionize Your Production?</h2>

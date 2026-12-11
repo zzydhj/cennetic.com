@@ -74,7 +74,7 @@ sourceId: 7108
   <tr><td>Overload Sensor Type</td><td>Torque monitoring + current</td><td>Current only</td><td>Torque only</td></tr>
   <tr><td>False Alarm Reduction</td><td>Dual-sensor logic (≤2% false rate)</td><td>Single sensor (≈12%)</td><td>Single sensor (≈8%)</td></tr>
   <tr><td>Auger Service Life</td><td>Up to 40% longer vs mild steel</td><td>Baseline</td><td>+15% vs mild steel</td></tr>
-  <tr><td>Warranty</td><td>2 years</td><td>1 year</td><td>2 years</td></tr>
+  <tr><td>Warranty</td><td>1 year</td><td>1 year</td><td>2 years</td></tr>
   <tr><td>Global Installations</td><td>750+ customers since 2010</td><td>N/A</td><td>N/A</td></tr>
 </tbody></table>
 

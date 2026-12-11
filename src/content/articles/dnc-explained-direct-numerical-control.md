@@ -92,7 +92,7 @@ sourceId: 7427
   </div>
 </div>
 
-<div class="qf-highlight-box"><strong>Bottom Line:</strong> Having <strong>DNC explained</strong> clearly shows that while it requires an upfront investment, the ROI is typically achieved within 6–12 months through reduced setup time, lower scrap rates, and increased machine utilization. Cennetic offers comprehensive training and support to ease this transition. All our CNC machines come with a standard <strong>2-year warranty</strong>. Refunds are fully supported for verified quality issues; no-reason returns are not accepted.</div>
+<div class="qf-highlight-box"><strong>Bottom Line:</strong> Having <strong>DNC explained</strong> clearly shows that while it requires an upfront investment, the ROI is typically achieved within 6–12 months through reduced setup time, lower scrap rates, and increased machine utilization. Cennetic offers comprehensive training and support to ease this transition. All our CNC machines come with a standard <strong>1-year warranty</strong>. Refunds are fully supported for verified quality issues; no-reason returns are not accepted.</div>
 
 <img decoding="async" src="https://media.cennetic.com/images/2026/06/dnc-explained-3.webp" alt="DNC network diagram connecting server to CNC machines" width="1200" height="686" loading="lazy">
 
@@ -101,7 +101,7 @@ sourceId: 7427
 <p>Yes, most DNC systems support legacy machines through RS-232 serial ports or Ethernet adapters. We have successfully integrated DNC with Fanuc, Siemens, Mitsubishi, and Heidenhain controllers. Cennetic’s team can assess your existing machine fleet and recommend the right connectivity solution.</p>
 
 <h3 id="what-is-cennetics-warranty-and-refund-policy">What is Cennetic’s warranty and refund policy?</h3>
-<p>Cennetic provides a standard <strong>2-year warranty</strong> on all our CNC machines. Regarding refunds, we do not support returns without a valid reason. However, if there is a verified quality issue, we fully support refunds and replacements to protect your investment. Please visit our <a href="/contact-us/" target="_blank" rel="noopener">Contact &amp; Support page</a> for full policy details.</p>
+<p>Cennetic provides a standard <strong>1-year warranty</strong> on all our CNC machines. Regarding refunds, we do not support returns without a valid reason. However, if there is a verified quality issue, we fully support refunds and replacements to protect your investment. Please visit our <a href="/contact-us/" target="_blank" rel="noopener">Contact &amp; Support page</a> for full policy details.</p>
 
 <h3 id="do-i-need-special-software-on-each-cnc-machine">Do I need special software on each CNC machine?</h3>
 <p>No. The DNC software runs on the central computer server. Each CNC machine only needs a communication port (RS-232 or Ethernet) and a compatible protocol. Most modern CNC controllers support DNC communication out of the box.</p>

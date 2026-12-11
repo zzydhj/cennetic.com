@@ -172,7 +172,7 @@ sourceId: 2875
   <p>Wire EDM uses a continuously fed wire electrode to cut through-profiles and 2D contours — it cannot produce blind (closed-bottom) cavities. Sinker EDM (die-sinking EDM) uses a shaped electrode to erode 3D cavities with closed ends, making it the standard process for mold cavity production. For complex mold work, sinker EDM is almost always the relevant technology.</p>
 
   <h3 id="5-what-warranty-and-support-does-cennetic-provide">5. What warranty and support does Cennetic provide?</h3>
-  <p>All Cennetic CNC EDM machines are covered by a <strong>2-year manufacturer’s warranty</strong> on mechanical and electrical components. Post-warranty support is available through our technical team based in Dalingshan, Dongguan, Guangdong. Remote diagnostics, spare parts dispatch, and on-site service are available for customers across Europe, North America, and Southeast Asia. Note: warranty does not cover damage resulting from misuse or unauthorized modification; returns are supported only in cases of verified manufacturing defects.</p>
+  <p>All Cennetic CNC EDM machines are covered by a <strong>1-year manufacturer’s warranty</strong> on mechanical and electrical components. Post-warranty support is available through our technical team based in Dalingshan, Dongguan, Guangdong. Remote diagnostics, spare parts dispatch, and on-site service are available for customers across Europe, North America, and Southeast Asia. Note: warranty does not cover damage resulting from misuse or unauthorized modification; returns are supported only in cases of verified manufacturing defects.</p>
 
   <!-- ══ 9. CTA Box ══ -->
   <div class="qf-cta-box">

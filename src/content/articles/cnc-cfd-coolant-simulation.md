@@ -198,7 +198,7 @@ sourceId: 7336
 
   <!-- ⑦ HIGHLIGHT BOX -->
   <div class="qf-highlight">
-    <strong>Key Takeaway:</strong> <strong>CNC CFD coolant</strong> simulation transforms coolant from a passive flood into an active, precision-engineered process variable. For manufacturers machining titanium, Inconel, hardened steel, or other thermally challenging materials, the combination of simulation-validated nozzle design, real-time monitoring, and multi-zone delivery delivers measurable ROI — typically within 6–8 weeks of implementation. Cennetic backs every system with a <strong>2-year warranty</strong> and supports refunds for any confirmed quality issues, ensuring your investment is fully protected.
+    <strong>Key Takeaway:</strong> <strong>CNC CFD coolant</strong> simulation transforms coolant from a passive flood into an active, precision-engineered process variable. For manufacturers machining titanium, Inconel, hardened steel, or other thermally challenging materials, the combination of simulation-validated nozzle design, real-time monitoring, and multi-zone delivery delivers measurable ROI — typically within 6–8 weeks of implementation. Cennetic backs every system with a <strong>1-year warranty</strong> and supports refunds for any confirmed quality issues, ensuring your investment is fully protected.
   </div>
 
   <!-- ⑧ FAQ -->
@@ -233,7 +233,7 @@ sourceId: 7336
   <div class="qf-cta-box">
     <h3 id="ready-to-optimize-your-cnc-cfd-coolant-system">Ready to Optimize Your CNC CFD Coolant System?</h3>
     <p>
-      Partner with Cennetic — <strong>750+ manufacturers served since 2010</strong>, with a <strong>2-Year Warranty</strong> on all equipment and full support for quality-related concerns. Let our engineering team design a CFD-validated coolant solution that delivers cooler cuts, longer tool life, and higher productivity.
+      Partner with Cennetic — <strong>750+ manufacturers served since 2010</strong>, with a <strong>1-Year Warranty</strong> on all equipment and full support for quality-related concerns. Let our engineering team design a CFD-validated coolant solution that delivers cooler cuts, longer tool life, and higher productivity.
     </p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20CFD%20Coolant%20Simulation%3A%20Precision%20Cooling%20Guide%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-cfd-coolant-simulation%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get a Free Assessment</a>

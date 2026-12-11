@@ -195,7 +195,7 @@ sourceId: 7364
       <li>Compatible with legacy CNC machines via retrofit gateway</li>
       <li>Reduces unplanned downtime by up to 40%</li>
       <li>Open-standard stack (TensorFlow Federated, PyTorch) — no vendor lock-in</li>
-      <li>2-year warranty and 24/7 technical support included</li>
+      <li>1-year warranty and 24/7 technical support included</li>
     </ul>
   </div>
   <div class="qf-cons">
@@ -210,7 +210,7 @@ sourceId: 7364
   </div>
 </div>
 <p style="font-size:13.5px; color:#666;">
-  <em>Refund policy: Cennetic does not support no-reason returns for non-quality issues. Refunds are fully supported for verified quality defects. All deployments carry a <strong>2-year warranty</strong>.</em>
+  <em>Refund policy: Cennetic does not support no-reason returns for non-quality issues. Refunds are fully supported for verified quality defects. All deployments carry a <strong>1-year warranty</strong>.</em>
 </p>
 
 <!-- ⑦ Highlight 总结框 -->
@@ -248,7 +248,7 @@ sourceId: 7364
 
 <h3 id="q6-what-is-cennetics-warranty-and-refund-policy">Q6: What is Cennetic’s warranty and refund policy?</h3>
 <p>
-  All Cennetic <strong>CNC federated learning</strong> deployments carry a <strong>2-year warranty</strong> covering hardware (edge gateways, sensors) and software platform updates. Refunds are supported for verified quality defects. We do not support no-reason returns for non-quality issues. For enterprise deployments, custom SLA agreements with guaranteed uptime are available — contact us to discuss your requirements.
+  All Cennetic <strong>CNC federated learning</strong> deployments carry a <strong>1-year warranty</strong> covering hardware (edge gateways, sensors) and software platform updates. Refunds are supported for verified quality defects. We do not support no-reason returns for non-quality issues. For enterprise deployments, custom SLA agreements with guaranteed uptime are available — contact us to discuss your requirements.
 </p>
 
 <!-- ⑨ CTA Box -->

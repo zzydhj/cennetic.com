@@ -100,7 +100,7 @@ sourceId: 7340
   <img decoding="async" src="https://media.cennetic.com/images/2026/06/cnc-molecular-dynamics-2.webp" alt="CNC molecular dynamics cutting surface finish comparison showing superior smoothness" width="1200" height="686" loading="lazy">
 
   <div class="qf-highlight">
-    <strong>Why Choose Cennetic CNC?</strong> Located in Dalingshan Town, Dongguan City, we have been a trusted CNC manufacturer since 2010. We stand behind our quality with a comprehensive <strong>2-year warranty</strong>. Please note: to maintain our high standards, we do not support no-reason refunds, but we fully support returns or solutions for any verified quality issues.
+    <strong>Why Choose Cennetic CNC?</strong> Located in Dalingshan Town, Dongguan City, we have been a trusted CNC manufacturer since 2010. We stand behind our quality with a comprehensive <strong>1-year warranty</strong>. Please note: to maintain our high standards, we do not support no-reason refunds, but we fully support returns or solutions for any verified quality issues.
   </div>
 
   <h3 id="frequently-asked-questions">Frequently Asked Questions</h3>

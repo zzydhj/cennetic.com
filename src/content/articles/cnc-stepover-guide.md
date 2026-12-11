@@ -203,7 +203,7 @@ sourceId: 7459
   <p>
     A US-based injection mould maker machining H13 tool steel (48 HRC) cavities needed Ra ≤ 0.4 µm without hand-polishing. Using a 3-stage strategy — roughing at 40% stepover, semi-finishing at 20%, finishing at 5% — on a QF-1060 vertical machining center with TiAlN-coated 6 mm ball-nose end mills, the customer achieved Ra 0.35 µm directly off the machine, eliminating one polishing shift per week.
   </p>
-  <div class="qf-testimonial"><blockquote>“The combination of the right stepover strategy and Cennetic’s rigid spindle gave us mirror-quality cavities straight off the machine. We eliminated hand-polishing on 80% of our moulds. The 2-year warranty gave us confidence to commit to a multi-machine order.”</blockquote><figcaption>— David R., Operations Manager, Precision Mould &amp; Die, Michigan, USA</figcaption></div>
+  <div class="qf-testimonial"><blockquote>“The combination of the right stepover strategy and Cennetic’s rigid spindle gave us mirror-quality cavities straight off the machine. We eliminated hand-polishing on 80% of our moulds. The 1-year warranty gave us confidence to commit to a multi-machine order.”</blockquote><figcaption>— David R., Operations Manager, Precision Mould &amp; Die, Michigan, USA</figcaption></div>
 
   <h3 id="63-medical-implant-grade-components-southeast-asia">6.3 Medical — Implant Grade Components (Southeast Asia)</h3>
   <p>
@@ -296,7 +296,7 @@ sourceId: 7459
   <!-- 11. CTA BOX -->
   <div class="qf-cta-box">
     <h3 id="ready-to-optimise-your-cnc-stepover-strategy">Ready to Optimise Your CNC Stepover Strategy?</h3>
-    <p>Our engineering team — with 15+ years of CNC machining experience — can help you select the right machine and cutting parameters for your specific material and tolerance requirements. 750+ customers across Europe, North America, and Southeast Asia trust CENNETIC for precision results. All machines come with a <strong>2-year warranty</strong>.</p>
+    <p>Our engineering team — with 15+ years of CNC machining experience — can help you select the right machine and cutting parameters for your specific material and tolerance requirements. 750+ customers across Europe, North America, and Southeast Asia trust CENNETIC for precision results. All machines come with a <strong>1-year warranty</strong>.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Stepover%3A%20Complete%20Guide%20to%20Roughing%20%26%20Finishing%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-stepover-guide%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Consultation</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>

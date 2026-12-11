@@ -114,7 +114,7 @@ sourceId: 2879
       </tr>
       <tr>
         <td>Warranty (Cennetic)</td>
-        <td colspan="2" style="text-align:center;">2-Year Warranty on all Cennetic servo &amp; stepper systems</td>
+        <td colspan="2" style="text-align:center;">1-Year Warranty on all Cennetic servo &amp; stepper systems</td>
       </tr>
     </tbody>
   </table>
@@ -174,7 +174,7 @@ sourceId: 2879
 
   <!-- 8. Highlight 总结框 -->
   <div class="qf-highlight">
-    <strong>Bottom Line:</strong> If you’re cutting aluminum, hardwood, or acrylic — or running any kind of production volume — a <strong>servo motor CNC</strong> will pay for itself through reduced scrap, faster cycle times, and lower energy bills. Cennetic has installed <strong>750+ servo CNC systems</strong> worldwide since 2010, with an average 90%+ reduction in positioning errors versus open-loop stepper setups. All systems carry a <strong>2-year warranty</strong> and are CE certified.
+    <strong>Bottom Line:</strong> If you’re cutting aluminum, hardwood, or acrylic — or running any kind of production volume — a <strong>servo motor CNC</strong> will pay for itself through reduced scrap, faster cycle times, and lower energy bills. Cennetic has installed <strong>750+ servo CNC systems</strong> worldwide since 2010, with an average 90%+ reduction in positioning errors versus open-loop stepper setups. All systems carry a <strong>1-year warranty</strong> and are CE certified.
     <br><br>
     <strong>Refund Policy Note:</strong> Cennetic supports refunds for verified quality issues. We stand behind every system we ship.
   </div>
@@ -198,7 +198,7 @@ sourceId: 2879
   <p>For large-format routers, servo motors are strongly recommended. The longer travel distances amplify any step-loss errors, and the higher inertia of a large gantry demands consistent torque that steppers cannot maintain at speed. The majority of industrial 4×8 production routers use servo systems exclusively for this reason.</p>
 
   <h3 id="q6-what-is-cennetics-warranty-and-return-policy">Q6: What is Cennetic’s warranty and return policy?</h3>
-  <p>All Cennetic CNC systems come with a <strong>2-year warranty</strong> covering manufacturing defects and component failures. Refunds are supported for verified quality issues. We do not offer no-reason returns, but our technical team is available to resolve any performance concerns before a return is considered. Contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
+  <p>All Cennetic CNC systems come with a <strong>1-year warranty</strong> covering manufacturing defects and component failures. Refunds are supported for verified quality issues. We do not offer no-reason returns, but our technical team is available to resolve any performance concerns before a return is considered. Contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
 
   <!-- 10. CTA Box -->
   <div class="qf-cta-box">

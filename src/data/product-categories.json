@@ -22,7 +22,7 @@
     "trail": [
       "cnc-lathes"
     ],
-    "robots": "follow, noindex",
+    "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
     "title": "CNC Lathes, Swiss-Type & Automatic Lathes"
   },
   {

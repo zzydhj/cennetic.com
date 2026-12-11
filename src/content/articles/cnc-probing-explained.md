@@ -226,7 +226,7 @@ M99
   <p>A <strong>touch-trigger probe</strong> fires a discrete signal at the moment of contact — ideal for workpiece setting, tool length measurement, and discrete point inspection. A <strong>scanning probe</strong> measures continuously along a surface path — used for complex surface profiling and reverse engineering. For most beginners and production shops, a touch-trigger probe covers 95% of use cases.</p>
 
   <h3 id="q4-what-maintenance-does-a-cnc-touch-probe-require">Q4: What maintenance does a CNC touch probe require?</h3>
-  <p>Very little. Keep the stylus tip clean and free from coolant residue. Replace the battery on wireless models approximately once per year (or when the low-battery indicator triggers). The IP68-sealed body requires no internal cleaning. Cennetic machines come with a <strong>2-year warranty</strong> covering manufacturing defects — quality issues are fully supported for repair or replacement.</p>
+  <p>Very little. Keep the stylus tip clean and free from coolant residue. Replace the battery on wireless models approximately once per year (or when the low-battery indicator triggers). The IP68-sealed body requires no internal cleaning. Cennetic machines come with a <strong>1-year warranty</strong> covering manufacturing defects — quality issues are fully supported for repair or replacement.</p>
 
   <h3 id="q5-can-probing-be-used-for-in-process-measurement-during-cut">Q5: Can probing be used for in-process measurement during cutting?</h3>
   <p>Absolutely. This is called <strong>adaptive machining</strong> or in-cycle gauging. The probe measures a feature mid-program, stores the result in a variable, and the macro calculates the required offset correction — all without stopping the machine. This is particularly valuable for tight-tolerance bores, shaft diameters, and thin-wall features where thermal growth affects dimensions.</p>
@@ -239,7 +239,7 @@ M99
   <!-- ⑨ CTA Box -->
   <div class="qf-cta-box">
     <h3 id="ready-to-eliminate-setup-errors-with-cnc-probing">Ready to Eliminate Setup Errors with CNC Probing?</h3>
-    <p>Cennetic has been helping 750+ manufacturers across Europe, North America, and Southeast Asia automate their CNC processes since 2010. Our team will help you select the right probing solution and integrate it into your workflow — with 2-year warranty and full technical support included.</p>
+    <p>Cennetic has been helping 750+ manufacturers across Europe, North America, and Southeast Asia automate their CNC processes since 2010. Our team will help you select the right probing solution and integrate it into your workflow — with 1-year warranty and full technical support included.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Probing%20Explained%3A%20A%20Beginner's%20Guide%20to%20Touch%20Probe%20Systems%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-probing-explained%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get Free Consultation</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email: sales@cenneticcnc.com</a>

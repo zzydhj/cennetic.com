@@ -236,7 +236,7 @@ sourceId: 2812
 <h3 id="6-does-cennetic-support-international-customers">6. Does Cennetic support international customers?</h3>
 <p>Yes. Cennetic has been exporting CNC lathes and turning centers since 2010 and currently serves 750+ customers across North America, Europe, and Southeast Asia. We provide English-language technical documentation, remote commissioning support, and direct after-sales contact for customers in the USA, Germany, Vietnam, Thailand, and other key markets.</p>
 <h2 id="call-to-action-upgrade-your-workshop-with-cennetic">Call to Action: Upgrade Your Workshop with Cennetic</h2>
-<p>Whether you need a robust CNC lathe for high-volume simple parts or a versatile turning center for complex multitasking, Cennetic offers a proven range of machines backed by <strong>15 years of CNC industry experience</strong> and trusted by <strong>750+ customers worldwide</strong>. All machines come with a 2-year warranty and CE certification.</p>
+<p>Whether you need a robust CNC lathe for high-volume simple parts or a versatile turning center for complex multitasking, Cennetic offers a proven range of machines backed by <strong>15 years of CNC industry experience</strong> and trusted by <strong>750+ customers worldwide</strong>. All machines come with a 1-year warranty and CE certification.</p>
 <ul>
 <li>📧 Email: <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a></li>
 <li>📞 Phone / WhatsApp: <a href="tel:+8615118243737">+86 151 1824 3737</a></li>

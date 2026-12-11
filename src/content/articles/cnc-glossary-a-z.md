@@ -640,7 +640,7 @@ sourceId: 7415
   <p>Yes. While designed with beginners in mind, this glossary includes advanced terms such as <strong>GD&amp;T, Kinematic Model, Probing, Nesting, Post-Processor,</strong> and <strong>Pallet Changers</strong> that even experienced machinists and engineers reference regularly. It serves as a comprehensive quick-reference for all skill levels.</p>
 
   <h3 id="what-is-cennetics-warranty-and-return-policy">What is Cennetic’s warranty and return policy?</h3>
-  <p>All CENNETIC equipment comes with a <strong>2-year manufacturer’s warranty</strong> covering defects in materials and workmanship. Returns are supported for confirmed quality issues. We do not support no-reason returns without a verified quality defect. Contact us at <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or <a href="tel:+8615118243737" rel="noopener">+86 151 1824 3737</a> for any after-sales support.</p>
+  <p>All CENNETIC equipment comes with a <strong>1-year manufacturer’s warranty</strong> covering defects in materials and workmanship. Returns are supported for confirmed quality issues. We do not support no-reason returns without a verified quality defect. Contact us at <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or <a href="tel:+8615118243737" rel="noopener">+86 151 1824 3737</a> for any after-sales support.</p>
 
   <!-- ===== 11. CTA BOX ===== -->
   <div class="qf-cta-box">

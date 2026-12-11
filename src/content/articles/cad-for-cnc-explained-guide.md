@@ -101,7 +101,7 @@ sourceId: 7431
   <img decoding="async" src="https://media.cennetic.com/images/2026/06/cad-for-cnc-explained-3.webp" alt="CNC machine cutting aluminum part with CAD software overlay" width="1200" height="686" loading="lazy">
 
   <div class="qf-highlight">
-    <strong>Why Partner with Cennetic?</strong> Located in Dalingshan Town, Dongguan City, we have been a leading CNC manufacturer since 2010. All our machines come with a solid <strong>2-year warranty</strong>. We stand firmly behind our quality: while we do not support no-reason returns, we fully support refunds or replacements for any confirmed quality issues.
+    <strong>Why Partner with Cennetic?</strong> Located in Dalingshan Town, Dongguan City, we have been a leading CNC manufacturer since 2010. All our machines come with a solid <strong>1-year warranty</strong>. We stand firmly behind our quality: while we do not support no-reason returns, we fully support refunds or replacements for any confirmed quality issues.
   </div>
 
   <h3 id="faq-cad-for-cnc-explained-for-beginners">FAQ: CAD for CNC Explained for Beginners</h3>

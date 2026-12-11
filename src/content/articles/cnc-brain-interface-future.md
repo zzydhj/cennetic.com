@@ -104,7 +104,7 @@ sourceId: 7407
   </div>
 
   <div class="qf-highlight">
-    <strong>About Cennetic CNC:</strong> Established in 2010 and located in Dalingshan Town, Dongguan City, Cennetic is a premier manufacturer of high-precision CNC machines. We back our equipment with a solid <strong>2-year warranty</strong>. Please note: to ensure the highest standards, we do not support no-reason refunds, but we fully support returns or replacements for any confirmed quality issues.
+    <strong>About Cennetic CNC:</strong> Established in 2010 and located in Dalingshan Town, Dongguan City, Cennetic is a premier manufacturer of high-precision CNC machines. We back our equipment with a solid <strong>1-year warranty</strong>. Please note: to ensure the highest standards, we do not support no-reason refunds, but we fully support returns or replacements for any confirmed quality issues.
   </div>
 
   <h3 id="frequently-asked-questions">Frequently Asked Questions</h3>

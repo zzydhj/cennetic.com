@@ -142,7 +142,7 @@ sourceId: 7277
     </div>
 
     <div class="qf-highlight">
-        <strong>CENNETIC at a Glance:</strong> Founded in <strong>2010</strong> and located in <strong>Dalingshan Town, Dongguan, Guangdong, China</strong>, CENNETIC has served <strong>750+ customers</strong> across Europe, North America, and Southeast Asia. Our team helps manufacturers evaluate practical CNC monitoring and automation solutions, supported by a <strong>2-year warranty</strong> for applicable products.
+        <strong>CENNETIC at a Glance:</strong> Founded in <strong>2010</strong> and located in <strong>Dalingshan Town, Dongguan, Guangdong, China</strong>, CENNETIC has served <strong>750+ customers</strong> across Europe, North America, and Southeast Asia. Our team helps manufacturers evaluate practical CNC monitoring and automation solutions, supported by a <strong>1-year warranty</strong> for applicable products.
     </div>
 
     <h2 id="7-cnc-spindle-health-monitoring-faq">7. CNC Spindle Health Monitoring FAQ</h2>
@@ -163,7 +163,7 @@ sourceId: 7277
     <p>ROI varies substantially by spindle replacement cost, production utilization, downtime cost, maintenance practices, and the condition of existing equipment. For this reason, we recommend evaluating ROI using your actual machine data and maintenance history rather than relying on a generic payback estimate.</p>
 
     <h3 id="what-warranty-and-refund-policy-does-cennetic-provide">What warranty and refund policy does CENNETIC provide?</h3>
-    <p>Applicable CENNETIC products are supplied with a <strong>2-year warranty</strong>. We do not provide no-reason returns for products without quality issues. If a verified product quality issue occurs, we will support an appropriate refund or replacement process in accordance with the order terms and technical assessment.</p>
+    <p>Applicable CENNETIC products are supplied with a <strong>1-year warranty</strong>. We do not provide no-reason returns for products without quality issues. If a verified product quality issue occurs, we will support an appropriate refund or replacement process in accordance with the order terms and technical assessment.</p>
 
     <div class="qf-cta-box">
         <h3 id="assess-your-cnc-spindle-health-strategy">Assess Your CNC Spindle Health Strategy</h3>

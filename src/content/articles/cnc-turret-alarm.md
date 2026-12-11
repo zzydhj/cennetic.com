@@ -219,7 +219,7 @@ sourceId: 7156
 
   <div class="qf-cta-box">
     <p class="qf-cta-title">Stop Losing Production Time to Turret Alarms</p>
-    <p class="qf-cta-subtitle">CENNETIC has supported 750+ machine shops worldwide since 2010. Get a free consultation from our 15-year CNC experts — remote support, spare parts, and on-site service available for Europe, Americas &amp; Southeast Asia. 2-Year Warranty on all machines.</p>
+    <p class="qf-cta-subtitle">CENNETIC has supported 750+ machine shops worldwide since 2010. Get a free consultation from our 15-year CNC experts — remote support, spare parts, and on-site service available for Europe, Americas &amp; Southeast Asia. 1-Year Warranty on all machines.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Turret%20Alarm%3A%20Diagnose%20%26%20Fix%20Tool%20Indexing%20Errors%20Fast%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-turret-alarm%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get Free Consultation</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>

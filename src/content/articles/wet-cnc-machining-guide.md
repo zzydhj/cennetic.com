@@ -28,7 +28,7 @@ faq:
   - q: Can I retrofit my existing CNC machine for wet machining?
     a: Yes — most CNC machines can be retrofitted with a coolant system. You’ll need a coolant pump, sump tank, plumbing, nozzle holders, and compatible way covers or chip guards. Before retrofitting, verify that the machine’s way covers and seals are rated for coolant exposure to prevent corrosion of linear guides and ball screws. Contact Cennetic for retrofit guidance specific to your machine model.
   - q: What is Cennetic’s warranty and support policy on CNC machines?
-    a: All Cennetic CNC machines come with a 2-year warranty covering all major components. Our team works closely with each client before purchase to ensure the right machine and coolant configuration is matched to their specific application — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims or technical support, contact us at sales@cenneticcnc.com or call +86 151 1824 3737.
+    a: All Cennetic CNC machines come with a 1-year warranty covering all major components. Our team works closely with each client before purchase to ensure the right machine and coolant configuration is matched to their specific application — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims or technical support, contact us at sales@cenneticcnc.com or call +86 151 1824 3737.
 sourceId: 2859
 ---
 
@@ -177,7 +177,7 @@ sourceId: 2859
 
 <div class="qf-testimonial"><blockquote>“We switched from dry to wet CNC machining for all our 4140 steel components two years ago. The improvement in tool life was immediate — end mill usage dropped by 50% within the first month. More importantly, our scrap rate fell from 3% to under 0.5% because thermal expansion was no longer an issue. The coolant cost is trivial compared to what we save on tooling and rework alone.”</blockquote><figcaption>— James R., Senior Machining Technician, Precision Components LLC, Detroit, Michigan, USA</figcaption></div>
 
-<div class="qf-testimonial"><blockquote>“Our aerospace subcontracting shop in Toulouse machines titanium and Inconel parts for tier-1 suppliers. We installed Cennetic CNC machines with high-pressure through-spindle coolant systems and the difference in tool life and surface consistency has been remarkable. We now hold Ra 0.8 μm on titanium without secondary finishing — something we couldn’t achieve reliably with dry methods. The 2-year warranty and fast European spare parts support gave us confidence in the investment.”</blockquote><figcaption>— Pierre D., Production Manager, Aerospace Machining SARL, Toulouse, France</figcaption></div>
+<div class="qf-testimonial"><blockquote>“Our aerospace subcontracting shop in Toulouse machines titanium and Inconel parts for tier-1 suppliers. We installed Cennetic CNC machines with high-pressure through-spindle coolant systems and the difference in tool life and surface consistency has been remarkable. We now hold Ra 0.8 μm on titanium without secondary finishing — something we couldn’t achieve reliably with dry methods. The 1-year warranty and fast European spare parts support gave us confidence in the investment.”</blockquote><figcaption>— Pierre D., Production Manager, Aerospace Machining SARL, Toulouse, France</figcaption></div>
 
 <div class="qf-testimonial"><blockquote>“We run a precision machining shop in Johor Bahru serving the electronics and medical device sectors. Wet CNC machining was a game-changer for our stainless steel implant components — scrap dropped from 6% to under 1% and we passed our ISO 13485 audit without issues. Cennetic’s support team in Dongguan is responsive and the retrofit coolant kit they recommended was straightforward to install.”</blockquote><figcaption>— Ahmad F., Operations Director, Precision Med Parts Sdn Bhd, Johor Bahru, Malaysia</figcaption></div>
 
@@ -212,7 +212,7 @@ sourceId: 2859
 </div>
 
 <!-- ===== 7. HIGHLIGHT ===== -->
-<div class="qf-highlight"><strong>Bottom Line:</strong> For the vast majority of metal-cutting applications — especially steel, stainless, titanium, and aluminum — <strong>wet CNC machining delivers a clear ROI</strong> through reduced tooling costs, lower scrap rates, and higher throughput. The coolant investment is typically recovered within weeks on any medium-to-high volume production run. Cennetic’s CNC machines, backed by <strong>15 years of process expertise</strong> and a <strong>2-year warranty</strong>, are engineered to maximize the benefits of wet machining for B2B operations worldwide.</div>
+<div class="qf-highlight"><strong>Bottom Line:</strong> For the vast majority of metal-cutting applications — especially steel, stainless, titanium, and aluminum — <strong>wet CNC machining delivers a clear ROI</strong> through reduced tooling costs, lower scrap rates, and higher throughput. The coolant investment is typically recovered within weeks on any medium-to-high volume production run. Cennetic’s CNC machines, backed by <strong>15 years of process expertise</strong> and a <strong>1-year warranty</strong>, are engineered to maximize the benefits of wet machining for B2B operations worldwide.</div>
 
 <img decoding="async" src="https://media.cennetic.com/images/2026/06/wet-cnc-machining-3.webp" alt="machining technician measuring surface finish of wet CNC machined part with coolant system" width="1200" height="686" loading="lazy">
 
@@ -246,7 +246,7 @@ sourceId: 2859
 
 <div class="qf-faq-item">
   <h3 id="what-is-cennetics-warranty-and-support-policy-on-cnc-machine">What is Cennetic’s warranty and support policy on CNC machines?</h3>
-  <p>All Cennetic CNC machines come with a <strong>2-year warranty</strong> covering all major components. Our team works closely with each client before purchase to ensure the right machine and coolant configuration is matched to their specific application — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims or technical support, contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or call <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
+  <p>All Cennetic CNC machines come with a <strong>1-year warranty</strong> covering all major components. Our team works closely with each client before purchase to ensure the right machine and coolant configuration is matched to their specific application — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims or technical support, contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or call <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
 </div>
 
 <!-- ===== 9. FINAL CTA ===== -->

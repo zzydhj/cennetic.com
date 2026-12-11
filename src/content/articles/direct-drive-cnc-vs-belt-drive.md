@@ -236,13 +236,13 @@ sourceId: 2891
     improvement</strong> across their four-machine cell.
   </p>
 
-  <h3 id="35-iso-90012015-certified-with-2-year-warranty">3.5 ISO 9001:2015 Certified with 2-Year Warranty</h3>
+  <h3 id="35-iso-90012015-certified-with-2-year-warranty">3.5 ISO 9001:2015 Certified with 1-Year Warranty</h3>
   <p>
     Every Cennetic direct drive CNC spindle is manufactured under
     <strong>ISO 9001:2015</strong> and <strong>CE</strong> certified processes,
     with sealed hybrid ceramic bearings rated for <strong>8,000+ operating
     hours</strong> without lubrication service. All spindles carry a
-    <strong>2-year warranty</strong> covering motor, bearings, and housing.
+    <strong>1-year warranty</strong> covering motor, bearings, and housing.
   </p>
 
   <!-- ⑥ SECTION 3 — USE CASES + TESTIMONIALS -->
@@ -266,7 +266,7 @@ sourceId: 2891
       spindles, our finish variation dropped from ±0.5 µm to ±0.1 µm —
       and we haven’t touched a belt since installation. The $1,200 annual
       belt cost per machine is gone, and our cycle times are down 18%.
-      The 2-year warranty gave us confidence to make the switch across all
+      The 1-year warranty gave us confidence to make the switch across all
       four machines at once.”</blockquote><figcaption>— Brian K., Maintenance Supervisor, Automotive Parts Supplier, Ohio, USA</figcaption></div>
 
   <h3 id="42-hardened-steel-mold-machining-germany">4.2 Hardened Steel Mold Machining — Germany</h3>
@@ -334,7 +334,7 @@ sourceId: 2891
         <li>~15% energy savings vs belt drive at equivalent load</li>
         <li>Cleanroom compatible — zero belt particulate</li>
         <li>8,000+ hour bearing life with sealed hybrid ceramic bearings</li>
-        <li>2-year warranty, ISO 9001:2015 &amp; CE certified</li>
+        <li>1-year warranty, ISO 9001:2015 &amp; CE certified</li>
       </ul>
     </div>
     <div class="qf-cons">
@@ -359,7 +359,7 @@ sourceId: 2891
     and higher throughput. Cennetic has delivered this performance to
     <strong>750+ customers</strong> across the USA, Europe, and Southeast Asia
     since <strong>2010</strong>. All spindles carry a
-    <strong>2-year warranty</strong> and are backed by 24/7 technical support
+    <strong>1-year warranty</strong> and are backed by 24/7 technical support
     from our Dongguan engineering team.
   </div>
 
@@ -423,7 +423,7 @@ sourceId: 2891
 
   <h3 id="what-warranty-does-cennetic-offer-on-direct-drive-cnc-spindl">What warranty does Cennetic offer on direct drive CNC spindles?</h3>
   <p>
-    Cennetic provides a <strong>2-year warranty</strong> on all direct drive
+    Cennetic provides a <strong>1-year warranty</strong> on all direct drive
     CNC spindles, covering the motor, bearings, housing, and electrical
     interfaces. Warranty support includes remote diagnostics, replacement
     parts, and on-site service in covered regions for quality-related issues.

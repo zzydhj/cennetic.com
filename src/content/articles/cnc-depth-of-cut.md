@@ -222,8 +222,8 @@ sourceId: 7456
   <h3 id="does-machine-rigidity-affect-the-maximum-depth-of-cut-i-can-">Does machine rigidity affect the maximum depth of cut I can use?</h3>
   <p>Absolutely. Machine rigidity — including spindle bearing preload, guideway type (linear vs. box way), and workholding stiffness — sets the upper limit for practical DOC. A rigid box-way VMC can typically handle 20–30% deeper cuts than a linear-guideway machine at the same spindle power. Cennetic’s VMC series uses premium cast iron beds with precision-scraped surfaces to maximize rigidity and allow aggressive DOC settings. Always start conservatively on any new machine and build up parameters through systematic testing.</p>
 
-  <h3 id="what-is-the-2-year-warranty-coverage-on-cennetic-equipme">What is the 2-year warranty coverage on CENNETIC equipment?</h3>
-  <p>All CENNETIC CNC machines come with a <strong>2-year warranty</strong> covering manufacturing defects and component failures under normal operating conditions. Warranty claims are supported by our technical team with remote diagnostics, spare parts dispatch, and on-site engineer visits where required. Note: warranty applies to quality-related issues; consumable items (tooling, filters, coolant) are not covered. For full warranty terms, please <a href="/contact-us/" rel="noopener">contact us directly</a>.</p>
+  <h3 id="what-is-the-2-year-warranty-coverage-on-cennetic-equipme">What is the 1-year warranty coverage on CENNETIC equipment?</h3>
+  <p>All CENNETIC CNC machines come with a <strong>1-year warranty</strong> covering manufacturing defects and component failures under normal operating conditions. Warranty claims are supported by our technical team with remote diagnostics, spare parts dispatch, and on-site engineer visits where required. Note: warranty applies to quality-related issues; consumable items (tooling, filters, coolant) are not covered. For full warranty terms, please <a href="/contact-us/" rel="noopener">contact us directly</a>.</p>
 
   <!-- 8. CTA BOX -->
   <div class="qf-cta-box">

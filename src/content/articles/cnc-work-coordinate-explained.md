@@ -30,7 +30,7 @@ faq:
   - q: What is G53 and how is it different from G54?
     a: G53 is a special non-modal G-code that commands the machine to move in Machine Coordinate System (MCS) coordinates — bypassing all work offsets entirely. It is typically used to move to a safe tool change position or machine home position that is defined in absolute machine coordinates. Unlike G54–G59, G53 is non-modal (it only applies to the single block it appears in) and does not change the active work offset. After a G53 move, the machine reverts to whichever work offset (G54, G55, etc.) was active before. Use G53 for tool changes and safe retracts; use G54–G59 for all part-relative positioning.
   - q: What is Cennetic’s warranty and refund policy for CNC machines?
-    a: All Cennetic CNC machines come with a comprehensive 2-year warranty covering manufacturing defects and quality issues. If a verified quality problem arises, we support full refunds or replacement. We do not offer no-reason returns for correctly functioning machines. Our engineering team provides post-delivery support including work coordinate setup guidance, post processor configuration, and operator training resources. Contact us for full warranty terms.
+    a: All Cennetic CNC machines come with a comprehensive 1-year warranty covering manufacturing defects and quality issues. If a verified quality problem arises, we support full refunds or replacement. We do not offer no-reason returns for correctly functioning machines. Our engineering team provides post-delivery support including work coordinate setup guidance, post processor configuration, and operator training resources. Contact us for full warranty terms.
 sourceId: 7514
 ---
 
@@ -286,7 +286,7 @@ M99                          (Return to main program)</code></pre>
 
   <!-- 9. Highlight Box -->
   <div class="qf-highlight-box">
-    🏭 <strong>About Cennetic CNC:</strong> Founded in <strong>2010</strong> in Daling Mountain Town, Dongguan, Guangdong, Cennetic has 15 years of CNC manufacturing and applications experience, serving <strong>750+ customers</strong> across Europe, North America, and Southeast Asia. All machines come with a <strong>2-year warranty</strong>. Quality issues are fully covered under our refund policy. Our engineering team provides hands-on work coordinate setup support for every machine we deliver.
+    🏭 <strong>About Cennetic CNC:</strong> Founded in <strong>2010</strong> in Daling Mountain Town, Dongguan, Guangdong, Cennetic has 15 years of CNC manufacturing and applications experience, serving <strong>750+ customers</strong> across Europe, North America, and Southeast Asia. All machines come with a <strong>1-year warranty</strong>. Quality issues are fully covered under our refund policy. Our engineering team provides hands-on work coordinate setup support for every machine we deliver.
   </div>
 
   <img decoding="async" src="https://media.cennetic.com/images/2026/06/cnc-work-coordinate-explained-3.webp" alt="CNC work coordinate setup using dial indicator to measure part zero on machine table" width="1200" height="686" loading="lazy">
@@ -326,13 +326,13 @@ M99                          (Return to main program)</code></pre>
 
   <div class="qf-faq-item">
     <h3 id="what-is-cennetics-warranty-and-refund-policy-for-cnc-machine">What is Cennetic’s warranty and refund policy for CNC machines?</h3>
-    <p>All Cennetic CNC machines come with a comprehensive <strong>2-year warranty</strong> covering manufacturing defects and quality issues. If a verified quality problem arises, we support full refunds or replacement. We do not offer no-reason returns for correctly functioning machines. Our engineering team provides post-delivery support including work coordinate setup guidance, post processor configuration, and operator training resources. <a href="/contact-us/" rel="noopener">Contact us</a> for full warranty terms.</p>
+    <p>All Cennetic CNC machines come with a comprehensive <strong>1-year warranty</strong> covering manufacturing defects and quality issues. If a verified quality problem arises, we support full refunds or replacement. We do not offer no-reason returns for correctly functioning machines. Our engineering team provides post-delivery support including work coordinate setup guidance, post processor configuration, and operator training resources. <a href="/contact-us/" rel="noopener">Contact us</a> for full warranty terms.</p>
   </div>
 
   <!-- 11. CTA Box -->
   <div class="qf-cta-box">
     <h3 id="ready-to-master-cnc-work-coordinates-on-a-cennetic-machine">Ready to Master CNC Work Coordinates on a Cennetic Machine?</h3>
-    <p>Get a CNC machining center built for precision, reliability, and ease of setup — backed by 15 years of experience, 750+ global customers, and a 2-year warranty. Free consultation and setup support included for all new customers.</p>
+    <p>Get a CNC machining center built for precision, reliability, and ease of setup — backed by 15 years of experience, 750+ global customers, and a 1-year warranty. Free consultation and setup support included for all new customers.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Work%20Coordinate%20Explained%3A%20Beginner's%20Guide%20to%20G54%E2%80%93G59%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-work-coordinate-explained%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get Free Consultation</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>

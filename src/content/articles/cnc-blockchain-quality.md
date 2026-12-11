@@ -194,7 +194,7 @@ sourceId: 7360
         <li><strong>Counterfeit Prevention:</strong> Cryptographic part authentication makes it impossible to introduce counterfeit components without detection.</li>
         <li><strong>Enhanced Buyer Trust:</strong> Transparent, verifiable provenance data builds long-term OEM and Tier 1 partnerships and supports premium pricing for certified-traceable parts.</li>
         <li><strong>Scalable for Any Size:</strong> SaaS deployment option makes CNC blockchain quality accessible for small shops as well as large enterprises.</li>
-        <li><strong>2-Year Warranty:</strong> All CENNETIC hardware backed by a 2-year warranty; returns supported for confirmed quality issues.</li>
+        <li><strong>1-Year Warranty:</strong> All CENNETIC hardware backed by a 1-year warranty; returns supported for confirmed quality issues.</li>
       </ul>
     </div>
     <div class="qf-cons">
@@ -210,7 +210,7 @@ sourceId: 7360
 
   <!-- ⑧ Highlight 总结框 -->
   <div class="qf-highlight">
-    <strong>Bottom Line:</strong> <strong>CNC blockchain quality</strong> delivers a level of part traceability, compliance automation, and counterfeit prevention that no paper-based or centralized database system can match. For manufacturers supplying aerospace, medical, and automotive customers, blockchain-verified provenance is rapidly becoming a contract requirement — not a differentiator. With <strong>750+ global customers</strong> served since 2010, CENNETIC brings 15 years of CNC manufacturing expertise to every <strong>CNC blockchain quality</strong> deployment. All hardware is backed by a <strong>2-year warranty</strong>; returns are supported for confirmed quality issues. Most customers achieve ROI within <strong>12 months</strong> through reduced recall costs, faster audits, and premium contract positioning.
+    <strong>Bottom Line:</strong> <strong>CNC blockchain quality</strong> delivers a level of part traceability, compliance automation, and counterfeit prevention that no paper-based or centralized database system can match. For manufacturers supplying aerospace, medical, and automotive customers, blockchain-verified provenance is rapidly becoming a contract requirement — not a differentiator. With <strong>750+ global customers</strong> served since 2010, CENNETIC brings 15 years of CNC manufacturing expertise to every <strong>CNC blockchain quality</strong> deployment. All hardware is backed by a <strong>1-year warranty</strong>; returns are supported for confirmed quality issues. Most customers achieve ROI within <strong>12 months</strong> through reduced recall costs, faster audits, and premium contract positioning.
   </div>
 
   <!-- ⑨ FAQ -->
@@ -232,7 +232,7 @@ sourceId: 7360
   <p>Cennetic’s <strong>CNC blockchain quality</strong> system is designed to support compliance with <strong>AS9100</strong> (aerospace), <strong>ISO 13485 / FDA 21 CFR Part 820</strong> (medical devices), <strong>IATF 16949</strong> (automotive), and <strong>ISO 9001:2015</strong> (general manufacturing). Smart contract templates for each standard are included, with customizable quality gate parameters to match your specific process requirements.</p>
 
   <h3 id="what-is-cennetics-warranty-and-return-policy">What is Cennetic’s warranty and return policy?</h3>
-  <p>All CENNETIC hardware comes with a <strong>2-year warranty</strong>. Returns are supported for confirmed quality issues — we do not support no-reason returns for non-defective products. For any quality concerns, contact our team at <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or via WhatsApp at <a href="tel:+8615118243737" rel="noopener">+86 15118243737</a>.</p>
+  <p>All CENNETIC hardware comes with a <strong>1-year warranty</strong>. Returns are supported for confirmed quality issues — we do not support no-reason returns for non-defective products. For any quality concerns, contact our team at <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or via WhatsApp at <a href="tel:+8615118243737" rel="noopener">+86 15118243737</a>.</p>
 
   <!-- ⑩ CTA Box -->
   <div class="qf-cta-box">

@@ -216,7 +216,7 @@ sourceId: 7463
   <p>
     A Malaysian tooling manufacturer producing aluminium die-cast moulds needed to reduce roughing cycle times without increasing tool wear. They were running conservative chip loads of 0.002 IPT on a legacy machine. After upgrading to a QF-1060 high-speed machining center and increasing roughing chip load to 0.006 IPT (within the tool manufacturer’s recommended range for 6061 aluminium), cycle time per mould dropped by <strong>38%</strong> while tool life remained stable at 90+ minutes per edge.
   </p>
-  <div class="qf-testimonial"><blockquote>“We were leaving a lot of productivity on the table with our old chip load settings. The Cennetic application engineer showed us that our conservative parameters were actually hurting our tools, not protecting them. Doubling our chip load in aluminium roughing cut our cycle time by more than a third — that’s an extra two moulds per shift. The 2-year warranty gave us full confidence in the investment.”</blockquote><figcaption>— Hafiz R., Production Manager, Precision Tooling Manufacturer, Penang, Malaysia</figcaption></div>
+  <div class="qf-testimonial"><blockquote>“We were leaving a lot of productivity on the table with our old chip load settings. The Cennetic application engineer showed us that our conservative parameters were actually hurting our tools, not protecting them. Doubling our chip load in aluminium roughing cut our cycle time by more than a third — that’s an extra two moulds per shift. The 1-year warranty gave us full confidence in the investment.”</blockquote><figcaption>— Hafiz R., Production Manager, Precision Tooling Manufacturer, Penang, Malaysia</figcaption></div>
 
   <!-- 9. PROS / CONS -->
   <h2 id="8-high-vs-low-chip-load-pros-cons">8. High vs. Low Chip Load: Pros &amp; Cons</h2>
@@ -307,7 +307,7 @@ sourceId: 7463
   <!-- 12. CTA BOX -->
   <div class="qf-cta-box">
     <h3 id="ready-to-optimise-your-cnc-chip-load">Ready to Optimise Your CNC Chip Load?</h3>
-    <p>Our engineering team — with 15+ years of CNC machining experience — can help you calculate the correct chip load for your specific material, tool, and tolerance requirements. <strong>750+ customers</strong> across Europe, North America, and Southeast Asia trust Cennetic for precision results. All machines come with a <strong>2-year warranty</strong> and full after-sales support.</p>
+    <p>Our engineering team — with 15+ years of CNC machining experience — can help you calculate the correct chip load for your specific material, tool, and tolerance requirements. <strong>750+ customers</strong> across Europe, North America, and Southeast Asia trust Cennetic for precision results. All machines come with a <strong>1-year warranty</strong> and full after-sales support.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Chip%20Load%3A%20Feed%20Per%20Tooth%20Guide%20for%20Beginners%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-chip-load-guide%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Consultation</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>

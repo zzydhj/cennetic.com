@@ -212,7 +212,7 @@ sourceId: 7328
   <div class="qf-cta-box">
     <h3 id="ready-to-optimize-your-cnc-process-with-doe">Ready to Optimize Your CNC Process with DOE?</h3>
     <p>
-      Partner with Cennetic — 750+ manufacturers served since 2010, with a <strong>2-Year Warranty</strong> on all equipment and full support for quality-related concerns. Let our engineers help you design and execute a CNC DOE study that delivers measurable results.
+      Partner with Cennetic — 750+ manufacturers served since 2010, with a <strong>1-Year Warranty</strong> on all equipment and full support for quality-related concerns. Let our engineers help you design and execute a CNC DOE study that delivers measurable results.
     </p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20DOE%3A%20The%20Ultimate%20Guide%20to%20Machining%20Optimization%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-doe-machining-optimization%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get a Free Consultation</a>

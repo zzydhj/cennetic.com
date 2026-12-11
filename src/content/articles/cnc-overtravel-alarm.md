@@ -286,7 +286,7 @@ sourceId: 7082
         <li>IP67-rated switches withstand coolant, chips, and humidity</li>
         <li>Built-in monthly test routine keeps switches verified</li>
         <li>Pre-warning alert at 5% of limit boundary prevents most alarms</li>
-        <li>2-year warranty on all limit switch components</li>
+        <li>1-year warranty on all limit switch components</li>
       </ul>
     </div>
     <div class="qf-cons">

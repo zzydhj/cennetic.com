@@ -252,7 +252,7 @@ sourceId: 7152
   <!-- ⑪ CTA -->
   <div class="qf-cta-box">
     <p class="qf-cta-title">Eliminate CNC Way Cover Alarms — Get Expert Help Today</p>
-    <p class="qf-cta-subtitle">CENNETIC has supported 750+ machine shops worldwide since 2010. Our 15-year CNC specialists provide free consultations, genuine spare parts, and remote or on-site support across Europe, the Americas &amp; Southeast Asia. 2-Year Warranty on all machines and components.</p>
+    <p class="qf-cta-subtitle">CENNETIC has supported 750+ machine shops worldwide since 2010. Our 15-year CNC specialists provide free consultations, genuine spare parts, and remote or on-site support across Europe, the Americas &amp; Southeast Asia. 1-Year Warranty on all machines and components.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Way%20Cover%20Alarm%3A%20How%20to%20Resolve%20Cover%20Position%20Errors%20and%20Keep%20Your%20Lathe%20Running%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-way-cover-alarm%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get Free Consultation</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>

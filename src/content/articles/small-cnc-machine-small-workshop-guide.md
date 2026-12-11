@@ -26,7 +26,7 @@ faq:
   - q: How do I maintain a small CNC machine?
     a: 'Maintenance is straightforward: keep linear ways lubricated, clean chips after each session, and periodically check belt tension and spindle runout. Many small CNCs use sealed bearings that require minimal attention. Cennetic provides a detailed maintenance guide with every purchase, and our support team is available for remote troubleshooting via email or video call.'
   - q: What is Cennetic’s warranty and return policy?
-    a: All Cennetic small CNC machines come with a 2-year warranty covering all major components. Our team works closely with each client before purchase to ensure the right machine configuration is matched to their specific needs — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims or technical issues, contact us at sales@cenneticcnc.com or call +86 151 1824 3737.
+    a: All Cennetic small CNC machines come with a 1-year warranty covering all major components. Our team works closely with each client before purchase to ensure the right machine configuration is matched to their specific needs — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims or technical issues, contact us at sales@cenneticcnc.com or call +86 151 1824 3737.
   - q: Does Cennetic ship to Europe and Southeast Asia?
     a: Yes. Cennetic, headquartered in Daling Mountain Town, Dongguan, Guangdong, China, exports primarily to Europe, North America, and Southeast Asia. We handle international logistics, provide CE-certified documentation for EU import, and offer on-site commissioning support in major markets. Spare parts are dispatched from our Dongguan facility with fast international shipping.
 sourceId: 2855
@@ -65,8 +65,8 @@ sourceId: 2855
 <h3 id="33-compact-footprint-with-rigid-cast-iron-base">3.3 Compact Footprint with Rigid Cast Iron Base</h3>
 <p>Despite its small size, the machine’s <strong>cast iron construction</strong> dampens vibration and delivers stable, repeatable cuts. This is crucial for small workshops where floor space is at a premium but quality cannot be compromised. Rigidity at this scale is what separates a professional compact CNC from a hobbyist machine.</p>
 
-<h3 id="34-ce-certified-2-year-warranty">3.4 CE Certified &amp; 2-Year Warranty</h3>
-<p>All Cennetic small CNC machines are <strong>CE certified</strong> and backed by a <strong>2-year warranty</strong> on all major components. Our after-sales support team provides remote troubleshooting and spare parts logistics to customers across Europe, North America, and Southeast Asia.</p>
+<h3 id="34-ce-certified-2-year-warranty">3.4 CE Certified &amp; 1-Year Warranty</h3>
+<p>All Cennetic small CNC machines are <strong>CE certified</strong> and backed by a <strong>1-year warranty</strong> on all major components. Our after-sales support team provides remote troubleshooting and spare parts logistics to customers across Europe, North America, and Southeast Asia.</p>
 
 <img decoding="async" src="https://media.cennetic.com/images/2026/06/small-cnc-machine-2.webp" alt="small CNC machine cutting aluminum precision workshop" width="1200" height="686" loading="lazy">
 
@@ -122,7 +122,7 @@ sourceId: 2855
     </tr>
     <tr>
       <td>Warranty (Cennetic)</td>
-      <td>2-year full warranty</td>
+      <td>1-year full warranty</td>
       <td>Varies by brand</td>
     </tr>
     <tr>
@@ -167,7 +167,7 @@ sourceId: 2855
 
 <div class="qf-testimonial"><blockquote>“We started our custom fabrication shop in Portland with just one Cennetic compact CNC. The footprint is tiny but the output is incredible — we’re cutting aluminum brackets and acrylic panels all day on a standard 110V outlet. Within six months we added a second unit. Best investment we’ve made as a startup.”</blockquote><figcaption>— Tyler M., Owner, Custom Fab Workshop, Portland, Oregon, USA</figcaption></div>
 
-<div class="qf-testimonial"><blockquote>“As a small jewelry atelier in Antwerp, precision and repeatability are everything. Cennetic’s benchtop CNC machine produces our wax molds with consistent 0.01mm accuracy. We’ve cut outsourcing costs by over 60% and can now turn around custom orders in 48 hours. The 2-year warranty and responsive support team gave us the confidence to commit.”</blockquote><figcaption>— Sophie V., Head of Production, Fine Jewelry Atelier, Antwerp, Belgium</figcaption></div>
+<div class="qf-testimonial"><blockquote>“As a small jewelry atelier in Antwerp, precision and repeatability are everything. Cennetic’s benchtop CNC machine produces our wax molds with consistent 0.01mm accuracy. We’ve cut outsourcing costs by over 60% and can now turn around custom orders in 48 hours. The 1-year warranty and responsive support team gave us the confidence to commit.”</blockquote><figcaption>— Sophie V., Head of Production, Fine Jewelry Atelier, Antwerp, Belgium</figcaption></div>
 
 <div class="qf-testimonial"><blockquote>“Our electronics enclosure prototyping shop in Penang was struggling with outsourcing delays and high per-part costs. We installed two Cennetic small CNC machines and now handle all our aluminum and acrylic work in-house. Turnaround dropped from 2 weeks to 2 days, and our clients noticed immediately. The spare parts support from Dongguan is fast and reliable.”</blockquote><figcaption>— Lim W.K., Operations Manager, Precision Enclosures Sdn Bhd, Penang, Malaysia</figcaption></div>
 
@@ -184,7 +184,7 @@ sourceId: 2855
       <li>Easy to learn and operate</li>
       <li>Low annual maintenance cost</li>
       <li>Ideal for aluminum, brass, plastics &amp; wax</li>
-      <li>CE certified; 2-year warranty included</li>
+      <li>CE certified; 1-year warranty included</li>
       <li>Fast setup — production-ready same day</li>
     </ul>
   </div>
@@ -201,7 +201,7 @@ sourceId: 2855
 </div>
 
 <!-- ===== 8. HIGHLIGHT ===== -->
-<div class="qf-highlight"><strong>Bottom Line:</strong> For small workshops, startups, and job shops focused on aluminum, plastics, and precision parts under 24 inches, a <strong>small CNC machine from Cennetic</strong> delivers the best balance of capability, cost, and space efficiency. With <strong>CE certification</strong>, a <strong>2-year warranty</strong>, and support from a team with <strong>15 years of CNC industry experience</strong>, you get professional-grade reliability without the industrial price tag.</div>
+<div class="qf-highlight"><strong>Bottom Line:</strong> For small workshops, startups, and job shops focused on aluminum, plastics, and precision parts under 24 inches, a <strong>small CNC machine from Cennetic</strong> delivers the best balance of capability, cost, and space efficiency. With <strong>CE certification</strong>, a <strong>1-year warranty</strong>, and support from a team with <strong>15 years of CNC industry experience</strong>, you get professional-grade reliability without the industrial price tag.</div>
 
 <!-- ===== 9. FAQ ===== -->
 <h2 id="8-frequently-asked-questions-about-small-cnc-machines">8. Frequently Asked Questions About Small CNC Machines</h2>
@@ -228,7 +228,7 @@ sourceId: 2855
 
 <div class="qf-faq-item">
   <h3 id="what-is-cennetics-warranty-and-return-policy">What is Cennetic’s warranty and return policy?</h3>
-  <p>All Cennetic small CNC machines come with a <strong>2-year warranty</strong> covering all major components. Our team works closely with each client before purchase to ensure the right machine configuration is matched to their specific needs — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims or technical issues, contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or call <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
+  <p>All Cennetic small CNC machines come with a <strong>1-year warranty</strong> covering all major components. Our team works closely with each client before purchase to ensure the right machine configuration is matched to their specific needs — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims or technical issues, contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or call <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
 </div>
 
 <div class="qf-faq-item">

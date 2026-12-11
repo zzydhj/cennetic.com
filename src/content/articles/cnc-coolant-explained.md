@@ -188,7 +188,7 @@ sourceId: 7471
   <p>
     A German automotive parts manufacturer was drilling 20×D holes in 4140 steel for hydraulic manifold blocks. Without through-spindle coolant, drill breakage occurred approximately once every 50 holes, causing significant scrap and downtime. After implementing TSC at 300 psi with a semi-synthetic fluid on a Cennetic vertical machining center, drill breakage dropped to fewer than <strong>1 per 500 holes</strong> — a 10× improvement. Cycle time per part also reduced by 22% due to higher achievable feed rates with improved chip evacuation.
   </p>
-  <div class="qf-testimonial"><blockquote>“Deep hole drilling was our biggest bottleneck — we were scrapping manifold blocks every day from drill breakage. The through-spindle coolant system on the Cennetic center completely changed our process. We went from dreading that operation to running it lights-out on the night shift. The 2-year warranty and Bella’s team’s support during commissioning made the whole transition smooth.”</blockquote><figcaption>— Klaus M., Production Engineer, Hydraulic Components Manufacturer, Bavaria, Germany</figcaption></div>
+  <div class="qf-testimonial"><blockquote>“Deep hole drilling was our biggest bottleneck — we were scrapping manifold blocks every day from drill breakage. The through-spindle coolant system on the Cennetic center completely changed our process. We went from dreading that operation to running it lights-out on the night shift. The 1-year warranty and Bella’s team’s support during commissioning made the whole transition smooth.”</blockquote><figcaption>— Klaus M., Production Engineer, Hydraulic Components Manufacturer, Bavaria, Germany</figcaption></div>
 
   <h3 id="63-titanium-turning-for-medical-implants-tool-life-tripled-m">6.3 Titanium Turning for Medical Implants — Tool Life Tripled (Malaysia)</h3>
   <p>
@@ -290,7 +290,7 @@ sourceId: 7471
   <!-- 11. CTA BOX -->
   <div class="qf-cta-box">
     <h3 id="need-help-choosing-the-right-cnc-coolant-system">Need Help Choosing the Right CNC Coolant System?</h3>
-    <p>Our engineering team — with <strong>15+ years of CNC machining experience</strong> — can advise on coolant type, delivery pressure, and system configuration for your specific material and operation. <strong>750+ customers</strong> across Europe, North America, and Southeast Asia trust Cennetic for precision results since 2010. All machines come with a <strong>2-year warranty</strong> and full after-sales support.</p>
+    <p>Our engineering team — with <strong>15+ years of CNC machining experience</strong> — can advise on coolant type, delivery pressure, and system configuration for your specific material and operation. <strong>750+ customers</strong> across Europe, North America, and Southeast Asia trust Cennetic for precision results since 2010. All machines come with a <strong>1-year warranty</strong> and full after-sales support.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Coolant%20Explained%3A%20Types%20and%20Purposes%20for%20Beginners%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-coolant-explained%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Consultation</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>

@@ -236,7 +236,7 @@ M99
 <!-- ⑨ CTA Box -->
 <div class="qf-cta-box">
   <h3 id="ready-to-master-cnc-macro-programming">Ready to Master CNC Macro Programming?</h3>
-  <p>Cennetic has supported 750+ manufacturers in Europe, North America &amp; Southeast Asia since 2010. Our machines come with 2-year warranty and full technical support — including macro programming guidance. Get in touch today.</p>
+  <p>Cennetic has supported 750+ manufacturers in Europe, North America &amp; Southeast Asia since 2010. Our machines come with 1-year warranty and full technical support — including macro programming guidance. Get in touch today.</p>
   <div class="qf-cta-buttons">
     <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Macro%20Programming%3A%20The%20Ultimate%20Beginner's%20Guide%20to%20Parametric%20Programming%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-macro-programming%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get Free Consultation</a>
     <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our team</a>

@@ -190,7 +190,7 @@ sourceId: 7495
   <p>If the first article fails, production is immediately halted. A nonconformance report (NCR) is raised, and root-cause analysis is performed to identify whether the issue is a program error, fixture misalignment, tool wear, material deviation, or operator error. The issue is corrected, and a new first article is produced and fully re-inspected. Only after a clean pass is production released. This process prevents any defective parts from entering the production batch.</p>
 
   <h3 id="what-is-cennetics-warranty-and-return-policy-for-machined-pa">What is Cennetic’s warranty and return policy for machined parts?</h3>
-  <p>Cennetic offers a <strong>2-year warranty</strong> on all machined parts and CNC machine tools. Returns and refunds are supported for any confirmed quality issue — if parts do not conform to the agreed drawing and inspection report, we will replace or refund at no cost to you. We do not support no-reason returns for parts that meet the specified drawing requirements.</p>
+  <p>Cennetic offers a <strong>1-year warranty</strong> on all machined parts and CNC machine tools. Returns and refunds are supported for any confirmed quality issue — if parts do not conform to the agreed drawing and inspection report, we will replace or refund at no cost to you. We do not support no-reason returns for parts that meet the specified drawing requirements.</p>
 
   <h3 id="which-industries-and-countries-does-cennetic-primarily-serve">Which industries and countries does Cennetic primarily serve?</h3>
   <p>Cennetic has served 750+ manufacturers since 2010, with primary export markets in <strong>North America, Europe (Germany, UK, France), and Southeast Asia (Vietnam, Thailand, Malaysia, Singapore)</strong>. Key industries include aerospace &amp; defense, medical devices, industrial automation, electronics, and automotive components.</p>
@@ -198,7 +198,7 @@ sourceId: 7495
   <!-- 9. CTA Box -->
   <div class="qf-cta-box">
     <h3 id="ready-to-eliminate-defects-with-professional-fair">Ready to Eliminate Defects with Professional FAIR?</h3>
-    <p>Get a free CNC first article inspection report with your first order. Our AS9102-trained team in Dongguan, Guangdong delivers precision parts with full FAIR documentation — typically within 24 hours. 750+ manufacturers trust Cennetic. 2-year warranty included.</p>
+    <p>Get a free CNC first article inspection report with your first order. Our AS9102-trained team in Dongguan, Guangdong delivers precision parts with full FAIR documentation — typically within 24 hours. 750+ manufacturers trust Cennetic. 1-year warranty included.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20First%20Article%20Inspection%20Explained%20%E2%80%93%20Complete%20FAIR%20Guide%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-first-article-inspection%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free FAIR Quote</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com">Email our sales team</a>

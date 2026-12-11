@@ -197,7 +197,7 @@ sourceId: 7344
 
   <!-- ⑦ HIGHLIGHT BOX -->
   <div class="qf-highlight">
-    <strong>Key Takeaway:</strong> <strong>CNC ML tool wear</strong> prediction transforms tool management from a reactive, schedule-driven cost center into a data-driven competitive advantage. For manufacturers running difficult alloys, tight tolerances, or high-value workpieces, the combination of real-time sensor fusion, CNN-LSTM prediction, and CNC controller integration delivers ROI that is typically recovered within 3–6 months. Cennetic backs every system with a <strong>2-year warranty</strong> and supports refunds for any confirmed quality issues — your investment is fully protected.
+    <strong>Key Takeaway:</strong> <strong>CNC ML tool wear</strong> prediction transforms tool management from a reactive, schedule-driven cost center into a data-driven competitive advantage. For manufacturers running difficult alloys, tight tolerances, or high-value workpieces, the combination of real-time sensor fusion, CNN-LSTM prediction, and CNC controller integration delivers ROI that is typically recovered within 3–6 months. Cennetic backs every system with a <strong>1-year warranty</strong> and supports refunds for any confirmed quality issues — your investment is fully protected.
   </div>
 
   <!-- ⑧ FAQ -->
@@ -220,7 +220,7 @@ sourceId: 7344
 
   <h3 id="what-is-the-warranty-and-support-coverage-for-the-system">What is the warranty and support coverage for the system?</h3>
   <p>
-    Cennetic provides a <strong>2-year warranty</strong> covering all hardware components including sensors, edge computing modules, and signal conditioning units. Technical support is available via email and phone throughout the warranty period. In the event of a confirmed quality issue with any hardware component, we support full refunds — we do not support no-reason returns for non-quality issues. On-site commissioning, operator training, and remote model update services are included in the standard deployment package.
+    Cennetic provides a <strong>1-year warranty</strong> covering all hardware components including sensors, edge computing modules, and signal conditioning units. Technical support is available via email and phone throughout the warranty period. In the event of a confirmed quality issue with any hardware component, we support full refunds — we do not support no-reason returns for non-quality issues. On-site commissioning, operator training, and remote model update services are included in the standard deployment package.
   </p>
 
   <h3 id="how-long-does-it-take-to-deploy-the-system-on-an-existing-cn">How long does it take to deploy the system on an existing CNC machine?</h3>
@@ -232,7 +232,7 @@ sourceId: 7344
   <div class="qf-cta-box">
     <h3 id="ready-to-eliminate-unplanned-tool-failures">Ready to Eliminate Unplanned Tool Failures?</h3>
     <p>
-      Partner with Cennetic — <strong>750+ manufacturers served since 2010</strong>, with a <strong>2-Year Warranty</strong> on all hardware and full support for quality-related concerns. Let our engineering team deploy a <strong>CNC ML tool wear</strong> prediction system that delivers measurable ROI from day one.
+      Partner with Cennetic — <strong>750+ manufacturers served since 2010</strong>, with a <strong>1-Year Warranty</strong> on all hardware and full support for quality-related concerns. Let our engineering team deploy a <strong>CNC ML tool wear</strong> prediction system that delivers measurable ROI from day one.
     </p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20ML%20Tool%20Wear%20Prediction%3A%20Complete%20Guide%202026%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-ml-tool-wear-prediction%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get a Free Demo</a>

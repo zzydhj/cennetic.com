@@ -107,7 +107,7 @@ sourceId: 7372
   </div>
 
   <div class="qf-highlight">
-    <strong>The Cennetic Guarantee:</strong> We build machines designed to last in the most demanding smart factories. All Cennetic CNC centers come with a comprehensive <strong>2-year warranty</strong>. Please note: while we do not support no-reason returns, we fully support refunds or complete technical resolutions for any verified quality issues.
+    <strong>The Cennetic Guarantee:</strong> We build machines designed to last in the most demanding smart factories. All Cennetic CNC centers come with a comprehensive <strong>1-year warranty</strong>. Please note: while we do not support no-reason returns, we fully support refunds or complete technical resolutions for any verified quality issues.
   </div>
 
   <h3 id="frequently-asked-questions">Frequently Asked Questions</h3>

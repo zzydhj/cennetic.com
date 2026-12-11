@@ -184,7 +184,7 @@ sourceId: 7348
 
   <!-- ⑧ Highlight 总结框 -->
   <div class="qf-highlight">
-    <strong>Bottom Line:</strong> The <strong>CNC digital twin process</strong> is no longer a “future technology” — it is a proven, deployable solution delivering measurable ROI for manufacturers in aerospace, automotive, electronics, and medical sectors across Europe, North America, and Southeast Asia. With <strong>750+ global customers</strong> served since 2010, CENNETIC has the field validation and integration expertise to make your deployment successful from day one. All hardware comes with a <strong>2-year warranty</strong>; returns supported for confirmed quality issues.
+    <strong>Bottom Line:</strong> The <strong>CNC digital twin process</strong> is no longer a “future technology” — it is a proven, deployable solution delivering measurable ROI for manufacturers in aerospace, automotive, electronics, and medical sectors across Europe, North America, and Southeast Asia. With <strong>750+ global customers</strong> served since 2010, CENNETIC has the field validation and integration expertise to make your deployment successful from day one. All hardware comes with a <strong>1-year warranty</strong>; returns supported for confirmed quality issues.
   </div>
 
   <!-- ⑨ FAQ（H3格式，覆盖长尾关键词） -->
@@ -206,7 +206,7 @@ sourceId: 7348
   <p>The CNC digital twin process is compatible with all major CNC controller brands including <strong>FANUC, Siemens, Mitsubishi, SYNTEC, and LNC</strong>. Custom controller integration is available upon request through our Dongguan engineering team.</p>
 
   <h3 id="what-is-cennetics-warranty-and-return-policy">What is Cennetic’s warranty and return policy?</h3>
-  <p>All CENNETIC equipment comes with a <strong>2-year warranty</strong>. Returns are supported for confirmed quality issues — we do not support no-reason returns for non-defective products. For any quality concerns, contact our team at <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or via WhatsApp at <a href="tel:+8615118243737" rel="noopener">+86 15118243737</a>.</p>
+  <p>All CENNETIC equipment comes with a <strong>1-year warranty</strong>. Returns are supported for confirmed quality issues — we do not support no-reason returns for non-defective products. For any quality concerns, contact our team at <a href="mailto:sales@cenneticcnc.com" rel="noopener">sales@cenneticcnc.com</a> or via WhatsApp at <a href="tel:+8615118243737" rel="noopener">+86 15118243737</a>.</p>
 
   <h3 id="which-industries-and-regions-does-cennetic-serve">Which industries and regions does CENNETIC serve?</h3>
   <p>CENNETIC serves customers across <strong>aerospace, automotive, electronics, medical devices, and precision contract manufacturing</strong> sectors. Our primary export markets include <strong>Europe</strong> (Germany, UK, Italy, France), <strong>North America</strong> (USA, Canada, Mexico), and <strong>Southeast Asia</strong> (Vietnam, Thailand, Malaysia, Indonesia). With 750+ global customers since 2010, we have deep experience in the regulatory and quality requirements of each region.</p>

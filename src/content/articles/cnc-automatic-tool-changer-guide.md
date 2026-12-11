@@ -27,7 +27,7 @@ faq:
   - q: How much does a CNC with automatic tool changer cost compared to manual?
     a: ATC-equipped CNC machining centers typically carry a 15–25% premium over equivalent manual-change machines. The exact figure depends on tool capacity, magazine type, and spindle specifications. However, the productivity gain of 30–50% in spindle utilization means the payback period is typically 6–12 months for any operation running 5+ tool changes per cycle. Contact Cennetic for current pricing and a personalized ROI calculation based on your production data.
   - q: What is Cennetic’s warranty and support policy on CNC machines with ATC?
-    a: All Cennetic CNC machines — including ATC-equipped models — come with a 2-year warranty covering all major components, including the ATC mechanism, spindle, and control system. Our team works closely with each client before purchase to ensure the right ATC configuration is matched to their specific production requirements — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims, technical support, or spare parts, contact us at sales@cenneticcnc.com or call +86 151 1824 3737.
+    a: All Cennetic CNC machines — including ATC-equipped models — come with a 1-year warranty covering all major components, including the ATC mechanism, spindle, and control system. Our team works closely with each client before purchase to ensure the right ATC configuration is matched to their specific production requirements — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims, technical support, or spare parts, contact us at sales@cenneticcnc.com or call +86 151 1824 3737.
 sourceId: 2863
 ---
 
@@ -186,7 +186,7 @@ sourceId: 2863
 
 <div class="qf-testimonial"><blockquote>“We were running 22 tool changes per job on our steel bracket line — every one of them manual, every one of them costing us 4 minutes of spindle time. After installing Cennetic’s ATC system, that 88 minutes of dead time per batch collapsed to under 2 minutes. Our OEE went from 41% to 79% in the first quarter. The payback was faster than any capital investment I’ve approved in 12 years of running this plant.”</blockquote><figcaption>— David H., Plant Manager, Tier 2 Automotive Components, Stuttgart, Germany</figcaption></div>
 
-<div class="qf-testimonial"><blockquote>“We machine complex aluminum housings for industrial automation equipment — each part needs 14 different tools. Before ATC, we had an operator standing at the machine for every tool change. Now the machine runs the full cycle unattended and our operator manages two machines simultaneously. Throughput is up 55% and labor cost per part is down 40%. Cennetic’s 2-year warranty and fast spare parts support from Dongguan gave us confidence to commit to the investment.”</blockquote><figcaption>— Michael T., Operations Director, Precision Engineering Ltd., Birmingham, United Kingdom</figcaption></div>
+<div class="qf-testimonial"><blockquote>“We machine complex aluminum housings for industrial automation equipment — each part needs 14 different tools. Before ATC, we had an operator standing at the machine for every tool change. Now the machine runs the full cycle unattended and our operator manages two machines simultaneously. Throughput is up 55% and labor cost per part is down 40%. Cennetic’s 1-year warranty and fast spare parts support from Dongguan gave us confidence to commit to the investment.”</blockquote><figcaption>— Michael T., Operations Director, Precision Engineering Ltd., Birmingham, United Kingdom</figcaption></div>
 
 <div class="qf-testimonial"><blockquote>“Our shop in Penang machines medical device components and electronics enclosures — both require tight tolerances and frequent tool changes. We installed two Cennetic VMCs with 24-tool ATC and the difference was immediate. Scrap dropped from 4.5% to 0.6%, and we now run overnight unattended production five nights a week. The automatic tool length measurement feature alone paid for the machine upgrade within four months.”</blockquote><figcaption>— Lim W.K., Production Manager, Precision Parts Manufacturing Sdn Bhd, Penang, Malaysia</figcaption></div>
 
@@ -212,7 +212,7 @@ sourceId: 2863
     <ul>
       <li>15–25% higher initial investment vs manual</li>
       <li>Requires periodic ATC alignment and lubrication</li>
-      <li>ATC jam can cause downtime (mitigated by Cennetic’s 2-year warranty &amp; remote diagnostics)</li>
+      <li>ATC jam can cause downtime (mitigated by Cennetic’s 1-year warranty &amp; remote diagnostics)</li>
       <li>Not cost-justified for very simple, single-tool jobs</li>
       <li>Retrofitting existing machines is often not cost-effective</li>
     </ul>
@@ -220,7 +220,7 @@ sourceId: 2863
 </div>
 
 <!-- ===== 8. HIGHLIGHT ===== -->
-<div class="qf-highlight"><strong>Bottom Line:</strong> For any plant running jobs with <strong>5+ tool changes per cycle</strong>, a CNC automatic tool changer delivers a clear, measurable ROI — typically within 6–12 months. The combination of near-zero tool change time, consistent repeatability, and lights-out capability makes ATC the single highest-impact upgrade available for most machining operations. Cennetic’s ATC systems, backed by <strong>15 years of manufacturing expertise</strong> and a <strong>2-year warranty</strong>, are engineered for the reliability demands of B2B production environments worldwide.</div>
+<div class="qf-highlight"><strong>Bottom Line:</strong> For any plant running jobs with <strong>5+ tool changes per cycle</strong>, a CNC automatic tool changer delivers a clear, measurable ROI — typically within 6–12 months. The combination of near-zero tool change time, consistent repeatability, and lights-out capability makes ATC the single highest-impact upgrade available for most machining operations. Cennetic’s ATC systems, backed by <strong>15 years of manufacturing expertise</strong> and a <strong>1-year warranty</strong>, are engineered for the reliability demands of B2B production environments worldwide.</div>
 
 <!-- ===== 9. FAQ ===== -->
 <h2 id="8-frequently-asked-questions-about-cnc-automatic-tool-change">8. Frequently Asked Questions About CNC Automatic Tool Changer</h2>
@@ -247,7 +247,7 @@ sourceId: 2863
 
 <div class="qf-faq-item">
   <h3 id="what-is-cennetics-warranty-and-support-policy-on-cnc-machine">What is Cennetic’s warranty and support policy on CNC machines with ATC?</h3>
-  <p>All Cennetic CNC machines — including ATC-equipped models — come with a <strong>2-year warranty</strong> covering all major components, including the ATC mechanism, spindle, and control system. Our team works closely with each client before purchase to ensure the right ATC configuration is matched to their specific production requirements — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims, technical support, or spare parts, contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or call <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
+  <p>All Cennetic CNC machines — including ATC-equipped models — come with a <strong>1-year warranty</strong> covering all major components, including the ATC mechanism, spindle, and control system. Our team works closely with each client before purchase to ensure the right ATC configuration is matched to their specific production requirements — significantly reducing the risk of mismatched expectations. Warranty support is provided for all confirmed quality defects. For warranty claims, technical support, or spare parts, contact us at <a href="mailto:sales@cenneticcnc.com">sales@cenneticcnc.com</a> or call <a href="tel:+8615118243737">+86 151 1824 3737</a>.</p>
 </div>
 
 <!-- ===== 10. FINAL CTA ===== -->

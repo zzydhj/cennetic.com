@@ -146,7 +146,7 @@ sourceId: 7273
         <tr>
           <td>Support and warranty</td>
           <td>Who supports installation, commissioning, troubleshooting, and hardware issues?</td>
-          <td>Cennetic provides project support and a 2-year hardware warranty under applicable warranty terms.</td>
+          <td>Cennetic provides project support and a 1-year hardware warranty under applicable warranty terms.</td>
         </tr>
       </tbody>
     </table>
@@ -210,7 +210,7 @@ sourceId: 7273
   <p>Users typically need training on dashboard navigation, alert interpretation, trend review, inspection workflows, and basic sensor checks. The most important requirement is not advanced data-science knowledge; it is establishing a disciplined process for reviewing alerts and recording maintenance findings.</p>
 
   <h3 id="what-are-the-warranty-and-refund-terms">What are the warranty and refund terms?</h3>
-  <p>Cennetic provides a <strong>2-year warranty</strong> for applicable hardware under the relevant warranty terms. Refund requests may be supported for verified product quality issues. Returns based solely on change of mind or non-quality reasons are not supported. Please contact our team before purchase for the applicable project, warranty, and service terms.</p>
+  <p>Cennetic provides a <strong>1-year warranty</strong> for applicable hardware under the relevant warranty terms. Refund requests may be supported for verified product quality issues. Returns based solely on change of mind or non-quality reasons are not supported. Please contact our team before purchase for the applicable project, warranty, and service terms.</p>
 
   <div class="qf-cta-box">
     <h2 id="ready-to-improve-your-cnc-maintenance-strategy">Ready to Improve Your CNC Maintenance Strategy?</h2>

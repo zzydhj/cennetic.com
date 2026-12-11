@@ -246,7 +246,7 @@ sourceId: 7518
   ============================================================ -->
   <div class="qf-cta-box">
     <h3 id="ready-to-eliminate-setup-errors-and-machine-with-confidence">Ready to Eliminate Setup Errors and Machine with Confidence?</h3>
-    <p>Cennetic CNC machines come with intuitive controllers, built-in tool measurement features, and 2-year warranty coverage. Our team in Dongguan has served 750+ customers across Europe, North America, and Southeast Asia since 2010. Get a free consultation today.</p>
+    <p>Cennetic CNC machines come with intuitive controllers, built-in tool measurement features, and 1-year warranty coverage. Our team in Dongguan has served 750+ customers across Europe, North America, and Southeast Asia since 2010. Get a free consultation today.</p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20Tool%20Length%20Offset%3A%20What%20It%20Is%20and%20How%20to%20Set%20It%20(Beginner's%20Guide)%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-tool-length-offset%2F%20and%20would%20like%20your%20recommendation." rel="noopener noreferrer" target="_blank">Get a Free Consultation</a>
       <a class="qf-cta-btn qf-cta-btn-secondary" href="mailto:sales@cenneticcnc.com" rel="noopener">✉ Email our team</a>

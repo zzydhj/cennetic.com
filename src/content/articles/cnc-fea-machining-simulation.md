@@ -185,7 +185,7 @@ sourceId: 7332
 
   <!-- ⑦ HIGHLIGHT BOX -->
   <div class="qf-highlight">
-    <strong>Key Takeaway:</strong> For manufacturers supplying aerospace, automotive, or medical components, <strong>CNC FEA machining</strong> simulation is no longer a research tool — it is a production engineering necessity. The ability to predict and eliminate defects virtually, before cutting a single part, delivers measurable ROI through reduced scrap, faster process qualification, and stronger audit documentation. Cennetic’s 2-year equipment warranty and quality-backed refund policy ensure your investment is fully protected.
+    <strong>Key Takeaway:</strong> For manufacturers supplying aerospace, automotive, or medical components, <strong>CNC FEA machining</strong> simulation is no longer a research tool — it is a production engineering necessity. The ability to predict and eliminate defects virtually, before cutting a single part, delivers measurable ROI through reduced scrap, faster process qualification, and stronger audit documentation. Cennetic’s 1-year equipment warranty and quality-backed refund policy ensure your investment is fully protected.
   </div>
 
   <!-- ⑧ FAQ -->
@@ -220,7 +220,7 @@ sourceId: 7332
   <div class="qf-cta-box">
     <h3 id="ready-to-elevate-your-process-with-cnc-fea-machining">Ready to Elevate Your Process with CNC FEA Machining?</h3>
     <p>
-      Partner with Cennetic — <strong>750+ manufacturers served since 2010</strong>, with a <strong>2-Year Warranty</strong> on all equipment and full support for quality-related concerns. Let our engineering team design a simulation plan that delivers validated, production-ready results.
+      Partner with Cennetic — <strong>750+ manufacturers served since 2010</strong>, with a <strong>1-Year Warranty</strong> on all equipment and full support for quality-related concerns. Let our engineering team design a simulation plan that delivers validated, production-ready results.
     </p>
     <div class="qf-cta-buttons">
       <a class="qf-cta-btn qf-cta-btn-primary" href="https://wa.me/8615118243737?text=Hi%20Cennetic%2C%20I%20just%20read%20%22CNC%20FEA%20Machining%3A%20Advanced%20Simulation%20%26%20Optimization%20Guide%22%20on%20https%3A%2F%2Fcennetic.com%2Fcnc-fea-machining-simulation%2F%20and%20would%20like%20your%20recommendation." target="_blank" rel="noopener noreferrer">Get a Free Consultation</a>

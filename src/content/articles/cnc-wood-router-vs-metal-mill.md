@@ -59,7 +59,7 @@ sourceId: 2848
 
 <div class="qf-testimonial"><blockquote>“As an automotive prototyping shop, we constantly switch between MDF molds and aluminum brackets. The rigidity of the Cennetic steel gantry surprised us—we are holding ±0.05 mm tolerances on aluminum parts without the vibration issues we had on our old wood router.”</blockquote><figcaption>— Stefan B., Lead Engineer, Automotive Prototypes GmbH, Munich, Germany</figcaption></div>
 
-<div class="qf-testimonial"><blockquote>“In the signage industry, we cut acrylic, wood, and aluminum daily. The dual coolant system (air blast for wood, mist for aluminum) saves our operators hours of setup time. Plus, Cennetic’s 2-year warranty and responsive support give us total peace of mind.”</blockquote><figcaption>— Tran V., Owner, Visual Displays Ltd., Ho Chi Minh City, Vietnam</figcaption></div>
+<div class="qf-testimonial"><blockquote>“In the signage industry, we cut acrylic, wood, and aluminum daily. The dual coolant system (air blast for wood, mist for aluminum) saves our operators hours of setup time. Plus, Cennetic’s 1-year warranty and responsive support give us total peace of mind.”</blockquote><figcaption>— Tran V., Owner, Visual Displays Ltd., Ho Chi Minh City, Vietnam</figcaption></div>
 
 <h2 id="4-pros-and-cons-of-a-hybrid-cnc-machine">4. Pros and Cons of a Hybrid CNC Machine</h2>
 <div class="qf-pros-cons">
@@ -83,7 +83,7 @@ sourceId: 2848
   </div>
 </div>
 
-<div class="qf-highlight-box"><strong>💡 The Cennetic Guarantee:</strong> All our hybrid CNC machines come with a standard <strong>2-year warranty</strong>. We stand by our build quality—refunds are fully supported for verified quality issues. If your shop processes a mix of wood and non-ferrous metals, this is the most cost-effective upgrade you can make.</div>
+<div class="qf-highlight-box"><strong>💡 The Cennetic Guarantee:</strong> All our hybrid CNC machines come with a standard <strong>1-year warranty</strong>. We stand by our build quality—refunds are fully supported for verified quality issues. If your shop processes a mix of wood and non-ferrous metals, this is the most cost-effective upgrade you can make.</div>
 
 <img decoding="async" src="https://media.cennetic.com/images/2026/06/cnc-wood-router-3.webp" alt="Close-up of Cennetic hybrid CNC cutting wood and aluminum simultaneously" width="1200" height="686" loading="lazy">
 

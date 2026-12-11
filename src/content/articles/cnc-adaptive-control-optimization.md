@@ -111,7 +111,7 @@ sourceId: 7261
 
     <!-- 9. Highlight总结框 -->
     <div class="qf-highlight">
-        <strong>Why Choose CENNETIC?</strong> Established in <strong>2010</strong> and located in Dalingshan Town, Dongguan City, CENNETIC has successfully served over <strong>750+ global customers</strong>. We stand behind our CNC adaptive control systems and machinery with a solid <strong>2-year warranty</strong> and lifetime technical support, ensuring your investment is fully protected.
+        <strong>Why Choose CENNETIC?</strong> Established in <strong>2010</strong> and located in Dalingshan Town, Dongguan City, CENNETIC has successfully served over <strong>750+ global customers</strong>. We stand behind our CNC adaptive control systems and machinery with a solid <strong>1-year warranty</strong> and lifetime technical support, ensuring your investment is fully protected.
     </div>
 
     <!-- 10. FAQ -->
@@ -124,7 +124,7 @@ sourceId: 7261
     <p>Yes, it is compatible with most Fanuc, Siemens, and Heidenhain controls. It requires a spindle load sensor and a small interface module. Our engineers can provide a compatibility check via remote diagnostics.</p>
 
     <h3 id="what-are-your-warranty-and-refund-policies">What are your warranty and refund policies?</h3>
-    <p>We provide a comprehensive <strong>2-year warranty</strong> on our systems. Regarding refunds: we do not support returns without a valid reason (no-questions-asked refunds are not supported). However, if there are verified quality issues with the product, we fully support refunds and replacements to guarantee your satisfaction.</p>
+    <p>We provide a comprehensive <strong>1-year warranty</strong> on our systems. Regarding refunds: we do not support returns without a valid reason (no-questions-asked refunds are not supported). However, if there are verified quality issues with the product, we fully support refunds and replacements to guarantee your satisfaction.</p>
 
     <!-- 11. CTA Box -->
     <div class="qf-cta-box">
