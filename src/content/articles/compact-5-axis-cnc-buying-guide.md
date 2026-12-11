@@ -4,8 +4,8 @@ heading: How to Choose a Compact 5-Axis CNC Machining Center
 description: Learn how to check machine footprint, delivery access, and part clearance before choosing a compact 5-axis CNC machining center.
 slug: compact-5-axis-cnc-buying-guide
 canonical: /compact-5-axis-cnc-buying-guide/
-date: '2026-09-01'
-lastmod: '2026-09-01'
+date: '2026-12-09'
+lastmod: '2026-12-09'
 categories:
   - buying-guides
 author: bella
@@ -13,6 +13,7 @@ hero: https://media.cennetic.com/uploads/2026/12/compact-5-axis-cnc-buying-guide
 heroAlt: CENNETIC C300-5 compact bridge-type 5-axis CNC machining center
 heroWidth: 1280
 heroHeight: 1280
+robots: index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1
 wordCount: 0
 readingMinutes: 1
 faq:
