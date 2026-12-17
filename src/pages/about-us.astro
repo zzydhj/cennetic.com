@@ -34,7 +34,7 @@ const img = (
   cap: string,
 ) => /* html */ `
       <figure class="pg-gitem">
-        <img src="${mediaUrl('/images/site/company/' + src + '.webp')}" alt="${alt}" width="${w}" height="${h}" loading="lazy" decoding="async" />
+        <img src="${mediaUrl("/images/site/company/" + src + ".webp")}" alt="${alt}" width="${w}" height="${h}" loading="lazy" decoding="async" />
         <figcaption>${cap}</figcaption>
       </figure>`;
 
@@ -84,7 +84,7 @@ const html = /* html */ `
       ${img("workshop-detail-1", 1037, 668, "Detail of the CENNETIC manufacturing facility", "Inside the Dongguan facility")}
       ${img("workshop-detail-2", 989, 668, "Machining in progress on the factory floor", "Machining in progress")}
       ${img("workshop-detail-3", 1037, 671, "Machine assembly detail in the workshop", "Assembly detail")}
-      ${img("workshop-detail-5", 989, 671, "Row of CNC control panels on the assembly line", "Control panels on the line")}
+      ${img("workshop-detail-5", 1037, 654, "Row of CNC control panels on the assembly line", "Control panels on the line")}
       ${img("workshop-detail-4", 989, 671, "Machines wrapped in protective film under the factory crane, ready for export", "Packed and ready to ship")}
     </div>
   </section>

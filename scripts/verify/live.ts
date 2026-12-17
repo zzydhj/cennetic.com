@@ -322,6 +322,77 @@ const pub = await postJson('/api/publish', {});
 if (pub.status === 401 && pub.json) pass('/api/publish 在线，无凭据被拒（401）');
 else fail(`/api/publish 异常：HTTP ${pub.status} ${pub.text.slice(0, 80)}`);
 
+// ── 7. 资产域引用探活 ──────────────────────────────────
+console.log('\n=== 7. 资产域引用 ===');
+/*
+ * 为什么需要这一段：2026-11-22 把图片整体归桶时，孤儿判定只认代码里的字面路径，
+ * 认不出 mediaUrl('/images/site/company/' + name) 这种拼接写法，于是 40 张在用的公司图
+ * 被当成孤儿删了。当时没有任何检查报红，直到用户自己看到破图 —— 整整三周。
+ * 第 4b 段只抽查「_redirects 指向资产域的终点」，正文引用一条不拉，所以必须在这里补齐。
+ *
+ * 引用集合取自 dist（构建产物，不依赖 CDN 缓存），可达性取自线上资产域：
+ * 前者回答「站点到底引了什么」，后者回答「那些东西到底在不在」。
+ * 资产 URL 是绝对地址，与 BASE 是 pages.dev 还是正式域无关。
+ */
+try {
+    const { readdirSync, statSync } = await import('node:fs');
+    const root = join(dirname(fileURLToPath(import.meta.url)), '../../dist');
+    const htmls: string[] = [];
+    (function walk(d: string): void {
+        for (const n of readdirSync(d)) {
+            const p = join(d, n);
+            if (statSync(p).isDirectory()) walk(p);
+            else if (/\.(html|js|css|xml)$/i.test(n)) htmls.push(p);
+        }
+    })(root);
+
+    const keys = new Map<string, string>();
+    for (const f of htmls) {
+        const t = await readFile(f, 'utf8');
+        for (const m of t.matchAll(/https:\/\/media\.cennetic\.com\/([^\s"'`)<>\\]+)/g)) {
+            const raw = m[1].replace(/&amp;/g, '&');
+            // 过滤掉非 ASCII：后台表单的帮助文案里写过举例用的完整地址，紧跟中文
+            // 说明文字，不排掉会被误报成一条坏资产
+            if (!/^[\x21-\x7e]+$/.test(raw)) continue;
+            const k = decodeURIComponent(raw.split('?')[0]);
+            if (!keys.has(k)) keys.set(k, f.slice(root.length + 1));
+        }
+    }
+
+    /** 只重试「压根没拿到响应」的；拿到 404 不算网络问题（沿用 probe 的取向） */
+    async function headAsset(k: string): Promise<{ status: number; type: string }> {
+        for (let i = 0; i < 3; i += 1) {
+            try {
+                const r = await fetch(`https://media.cennetic.com/${encodeURI(k)}`, { cache: 'no-store' });
+                const type = r.headers.get('content-type') ?? '';
+                await r.body?.cancel();
+                return { status: r.status, type };
+            } catch {
+                await new Promise((res) => setTimeout(res, 400 * (i + 1)));
+            }
+        }
+        return { status: 0, type: '' };
+    }
+
+    const allKeys = [...keys.keys()];
+    let dead = 0;
+    for (let i = 0; i < allKeys.length; i += 8) {
+        const batch = allKeys.slice(i, i + 8);
+        const rs = await Promise.all(batch.map(headAsset));
+        batch.forEach((k, j) => {
+            const r = rs[j];
+            // 必须是真图/真视频：R2 对不存在的键回 HTML 错误页，只看 200 会漏
+            if (r.status === 200 && /^(image|video)\//.test(r.type)) return;
+            dead += 1;
+            if (dead <= 20) fail(`资产取不到：${k}  HTTP ${r.status} ${r.type || '无 content-type'}（首个引用：${keys.get(k)}）`);
+        });
+    }
+    if (dead === 0) pass(`${allKeys.length} 条资产引用全部可取（200 且 content-type 为 image/video）`);
+    else fail(`共 ${allKeys.length} 条资产引用，其中 ${dead} 条取不到${dead > 20 ? '（仅列前 20 条）' : ''}`);
+} catch (e) {
+    console.log(`  ! 读不到 dist，跳过资产探活：${(e as Error).message}`);
+}
+
 // ── 汇总 ─────────────────────────────────────────────────────
 console.log(`\n${failures === 0 ? '✓ 线上验收全部通过' : `✗ 线上验收失败 ${failures} 项`}`);
 process.exit(failures === 0 ? 0 : 1);
